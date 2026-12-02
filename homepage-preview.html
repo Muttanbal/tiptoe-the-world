@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiptoe the World — Everywhere is waiting.</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="description" content="Mindful travel inspiration, thoughtful destination guides, and curated small-group cultural, wildlife, and culinary experiences beyond the bucket list." />
+
+  <!-- Google Fonts: Fraunces (Editorial Serif) & Plus Jakarta Sans (Clean Modern Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF8F5',
+            sand: '#F2EDE4',
+            forest: '#1E2421',
+            moss: '#5C7365',
+            terracotta: '#C86D51',
+            terracottaDark: '#B05A3F',
+            stoneLine: '#E5DFD5',
+          },
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom subtle editorial refinements */
+    body {
+      background-color: #FAF8F5;
+      color: #1E2421;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .font-editorial {
+      font-family: 'Fraunces', Georgia, serif;
+    }
+
+    /* Smooth card lift on hover */
+    .editorial-card {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .editorial-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 35px -12px rgba(30, 36, 33, 0.09);
+    }
+
+    /* Hide scrollbar for horizontal mood strip on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="bg-cream text-forest selection:bg-terracotta/20 selection:text-forest">
+
+  <!-- ===================================================================== -->
+  <!-- 1. STICKY NAVIGATION BAR                                              -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-stoneLine/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-full bg-forest text-cream flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+            <!-- Minimalist Compass / Leaf SVG -->
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9" />
+              <polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5" fill="currentColor" fill-opacity="0.2" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-editorial text-xl sm:text-2xl font-medium tracking-tight text-forest block leading-none">
+              Tiptoe the World
+            </span>
+            <span class="text-[11px] uppercase tracking-[0.18em] text-moss font-medium hidden sm:block mt-0.5">
+              Everywhere is waiting.
+            </span>
+          </div>
+        </a>
+
+        <!-- Standardized Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-forest/80">
+          <a href="#destinations" class="hover:text-terracotta transition-colors">Destinations</a>
+          <a href="#travel-ideas" class="hover:text-terracotta transition-colors">Travel Ideas</a>
+          <a href="#curated-experiences" class="hover:text-terracotta transition-colors">Curated Experiences</a>
+          <a href="#journal" class="hover:text-terracotta transition-colors">Journal</a>
+          <a href="#about" class="hover:text-terracotta transition-colors">About</a>
+        </nav>
+
+        <!-- Primary Nav CTA & Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <a href="#destinations" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-forest text-cream text-sm font-medium hover:bg-terracotta transition-colors duration-200">
+            <span>Start Exploring</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl border border-stoneLine text-forest hover:bg-sand transition-colors">
+            <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-stoneLine bg-cream px-4 pt-3 pb-6 space-y-2">
+      <a href="#destinations" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium hover:bg-sand">Destinations</a>
+      <a href="#travel-ideas" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium hover:bg-sand">Travel Ideas</a>
+      <a href="#curated-experiences" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium hover:bg-sand">Curated Experiences</a>
+      <a href="#journal" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium hover:bg-sand">Journal</a>
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium hover:bg-sand">About</a>
+      <div class="pt-2">
+        <a href="#destinations" class="mobile-nav-link block text-center w-full py-3 rounded-full bg-forest text-cream font-medium">
+          Start Exploring
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="bg-sand text-center text-xs py-2 text-forest">Design preview — not the live website. <a href="https://tiptoetheworld.com/" class="underline">Visit current site</a></div>
+  <main>
+    <!-- ===================================================================== -->
+    <!-- 2. HERO SECTION (ABOVE THE FOLD)                                      -->
+    <!-- ===================================================================== -->
+    <section class="relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 sm:pt-10 sm:pb-16">
+        <div class="relative rounded-3xl overflow-hidden min-h-[540px] sm:min-h-[600px] flex items-end shadow-sm">
+          <!-- Atmospheric Landscape Background Image -->
+          <img
+            src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=2000&q=80"
+            onerror="this.onerror=null;this.src='https://placehold.co/1600x900/2A3631/FAF8F5?text=Tiptoe+the+World';"
+            alt="Misty valley road winding toward distant mountain peaks at dawn"
+            class="absolute inset-0 w-full h-full object-cover object-center"
+          />
+          <!-- Warm Editorial Gradient Overlay -->
+          <div class="absolute inset-0 bg-gradient-to-t from-forest/90 via-forest/45 to-forest/15"></div>
+
+          <!-- Hero Content -->
+          <div class="relative z-10 w-full p-6 sm:p-12 lg:p-16">
+            <div class="max-w-3xl">
+              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cream/15 backdrop-blur-md border border-cream/25 text-cream text-xs font-semibold uppercase tracking-[0.16em] mb-5">
+                <span class="w-1.5 h-1.5 rounded-full bg-terracotta"></span>
+                Mindful Travel &amp; Curated Experiences
+              </span>
+
+              <h1 class="font-editorial text-4xl sm:text-6xl lg:text-[64px] text-cream font-normal leading-[1.08] tracking-tight mb-5">
+                Go further. <span class="italic text-[#F3D5C8]">Feel more.</span>
+              </h1>
+
+              <p class="text-cream/90 text-base sm:text-xl leading-relaxed max-w-2xl mb-8 font-normal">
+                Thoughtful destination guides and small-group cultural, wildlife, and culinary encounters—handpicked beyond the bucket list.
+              </p>
+
+              <!-- Primary & Secondary CTAs -->
+              <div class="flex flex-wrap items-center gap-3.5 mb-10">
+                <a href="#destinations" class="px-7 py-3.5 rounded-full bg-terracotta hover:bg-terracottaDark text-cream font-medium text-sm sm:text-base transition-colors shadow-lg shadow-black/15">
+                  Explore Featured Destinations
+                </a>
+                <a href="#travel-ideas" class="px-7 py-3.5 rounded-full bg-cream/15 hover:bg-cream/25 backdrop-blur-md border border-cream/30 text-cream font-medium text-sm sm:text-base transition-colors">
+                  Browse by Travel Style
+                </a>
+              </div>
+            </div>
+
+            <!-- Interactive Quick Discovery Bar -->
+            <div class="bg-cream/95 backdrop-blur-md rounded-2xl p-3 sm:p-4 max-w-4xl shadow-xl border border-cream">
+              <form id="quickSearchForm" class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-center">
+                <div class="sm:col-span-5 flex items-center gap-3 px-3 py-2 rounded-xl bg-sand/70">
+                  <svg class="w-5 h-5 text-moss shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+                  </svg>
+                  <div class="w-full">
+                    <label for="quickDestInput" class="block text-[10px] uppercase tracking-wider font-semibold text-moss">Where are you curious about?</label>
+                    <input
+                      id="quickDestInput"
+                      type="text"
+                      placeholder="e.g., Rotorua, Kyoto, Kenya, Peru..."
+                      class="w-full bg-transparent text-sm text-forest placeholder-forest/45 focus:outline-none font-medium"
+                    />
+                  </div>
+                </div>
+
+                <div class="sm:col-span-4 flex items-center gap-3 px-3 py-2 rounded-xl bg-sand/70">
+                  <svg class="w-5 h-5 text-moss shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2" />
+                    <circle cx="12" cy="12" r="9" />
+                  </svg>
+                  <div class="w-full">
+                    <label for="quickMoodSelect" class="block text-[10px] uppercase tracking-wider font-semibold text-moss">Travel Mood</label>
+                    <select id="quickMoodSelect" class="w-full bg-transparent text-sm text-forest focus:outline-none font-medium cursor-pointer">
+                      <option value="all">All Travel Styles</option>
+                      <option value="culture">Culture &amp; Heritage</option>
+                      <option value="wildlife">Ethical Wildlife</option>
+                      <option value="food">Food &amp; Drink</option>
+                      <option value="nature">Slow Nature</option>
+                      <option value="adventure">Active Adventure</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="sm:col-span-3">
+                  <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-forest hover:bg-terracotta text-cream text-sm font-semibold transition-colors">
+                    Find Inspiration
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. TRUST & CURATION BAR                                               -->
+    <!-- ===================================================================== -->
+    <section class="border-y border-stoneLine bg-sand/55">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="flex items-start gap-3.5">
+            <div class="w-9 h-9 rounded-full bg-moss/15 text-moss flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="font-sans text-sm font-semibold text-forest">Locally Led &amp; Small-Group</h2>
+              <p class="text-xs text-forest/70 leading-relaxed mt-0.5">We skip mega-bus tours in favor of intimate groups hosted by local storytellers and guides.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <div class="w-9 h-9 rounded-full bg-moss/15 text-moss flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="font-sans text-sm font-semibold text-forest">Ethical Wildlife &amp; Cultural Respect</h2>
+              <p class="text-xs text-forest/70 leading-relaxed mt-0.5">We encourage travelers to consider low-impact practices and community benefit.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <div class="w-9 h-9 rounded-full bg-moss/15 text-moss flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="font-sans text-sm font-semibold text-forest">Transparent GetYourGuide Curation</h2>
+              <p class="text-xs text-forest/70 leading-relaxed mt-0.5">Explore experiences through GetYourGuide; check individual booking and cancellation terms.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. EDITOR'S PICKS: FEATURED DESTINATIONS                              -->
+    <!-- ===================================================================== -->
+    <section id="destinations" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header + Continent Filter Pills -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.18em] text-terracotta block mb-2">
+              Editor’s Picks
+            </span>
+            <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[42px] text-forest leading-tight">
+              Places that reward slowing down
+            </h2>
+          </div>
+
+          <!-- Continent Filter Buttons -->
+          <div id="continentFilters" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter destinations by region">
+            <button data-continent="all" class="continent-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-forest text-cream transition-colors">
+              All Regions
+            </button>
+            <button data-continent="Oceania" class="continent-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sand text-forest hover:bg-stoneLine transition-colors">
+              Oceania
+            </button>
+            <button data-continent="Africa" class="continent-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sand text-forest hover:bg-stoneLine transition-colors">
+              Africa
+            </button>
+            <button data-continent="Americas" class="continent-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sand text-forest hover:bg-stoneLine transition-colors">
+              Americas
+            </button>
+            <button data-continent="Asia" class="continent-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sand text-forest hover:bg-stoneLine transition-colors">
+              Asia
+            </button>
+            <button data-continent="Europe" class="continent-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sand text-forest hover:bg-stoneLine transition-colors">
+              Europe
+            </button>
+          </div>
+        </div>
+
+        <!-- Destinations Grid (Populated via JS for clean filtering & modal previews) -->
+        <div id="destinationsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+
+        <!-- Subtle Directory Note (Replaces overwhelming inline world tree) -->
+        <div class="mt-10 pt-6 border-t border-stoneLine flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-forest/75">
+          <p>
+            Looking for somewhere specific? <a class="underline" href="https://tiptoetheworld.com/" target="_blank" rel="noopener">Explore our existing website</a>.
+          </p>
+          <button onclick="resetFilters()" class="text-terracotta font-semibold hover:underline inline-flex items-center gap-1">
+            <span>View all 6 flagship guides</span>
+            <span>→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. BROWSE BY TRAVEL MOOD / THEME                                      -->
+    <!-- ===================================================================== -->
+    <section id="travel-ideas" class="py-16 sm:py-20 bg-sand/70 border-y border-stoneLine">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10">
+          <span class="text-xs font-semibold uppercase tracking-[0.18em] text-moss block mb-2">
+            Start With a Feeling
+          </span>
+          <h2 class="font-editorial text-3xl sm:text-4xl text-forest leading-tight mb-3">
+            How do you want this trip to feel?
+          </h2>
+          <p class="text-forest/75 text-sm sm:text-base">
+            Select a travel style below to filter our handpicked experiences by the kind of curiosity that moves you.
+          </p>
+        </div>
+
+        <!-- 6 Interactive Mood Cards -->
+        <div id="moodCardsGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5 sm:gap-4">
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. CURATED EXPERIENCES SPOTLIGHT ("HANDPICKED VIA GETYOURGUIDE")      -->
+    <!-- ===================================================================== -->
+    <section id="curated-experiences" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.18em] text-terracotta block mb-2">
+              Curated Encounters
+            </span>
+            <h2 class="font-editorial text-3xl sm:text-4xl text-forest leading-tight">
+              Experiences worth making room for
+            </h2>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <span id="activeMoodBadge" class="hidden px-3.5 py-1.5 rounded-full bg-terracotta/15 text-terracotta text-xs font-semibold">
+              Filtered
+            </span>
+            <button id="clearMoodBtn" onclick="selectMood('all')" class="hidden text-xs font-semibold text-forest/70 hover:text-forest underline">
+              Show all picks
+            </button>
+          </div>
+        </div>
+
+        <!-- Experience Comparison / Curation Cards -->
+        <div id="experiencesGrid" class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+          <!-- Rendered via JS -->
+        </div>
+
+        <!-- Affiliate Transparency Note -->
+        <p class="mt-8 text-xs text-forest/60 text-center max-w-2xl mx-auto leading-relaxed">
+          <strong>Editorial Transparency:</strong> We independently research and select every experience featured here. When you book via our GetYourGuide links, we may earn a small commission at no extra cost to you—helping keep our journal independent and ad-free.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. FROM THE TRAVEL JOURNAL (VARIED EDITORIAL FORMATS)                 -->
+    <!-- ===================================================================== -->
+    <section id="journal" class="py-16 sm:py-24 bg-forest text-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.18em] text-[#E6A48E] block mb-2">
+              The Travel Journal
+            </span>
+            <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[42px] text-cream leading-tight">
+              Field notes, slow itineraries &amp; local etiquette
+            </h2>
+          </div>
+          <p class="text-cream/75 text-sm max-w-md leading-relaxed">
+            Practical stories written to help you walk lighter, ask better questions, and notice what guidebooks skip.
+          </p>
+        </div>
+
+        <!-- 3 Varied Format Journal Cards -->
+        <div id="journalGrid" class="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. COMPACT BRAND MANIFESTO & HUMAN CURATOR NOTE                       -->
+    <!-- ===================================================================== -->
+    <section id="about" class="py-16 sm:py-24 border-b border-stoneLine">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <!-- Left: Concise Philosophy -->
+          <div class="lg:col-span-7">
+            <span class="text-xs font-semibold uppercase tracking-[0.18em] text-moss block mb-3">
+              Why Tiptoe the World
+            </span>
+            <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[42px] text-forest leading-[1.15] mb-6">
+              Beyond the bucket list—travel that leaves room for wonder.
+            </h2>
+            <div class="space-y-4 text-forest/80 text-base sm:text-lg leading-relaxed">
+              <p>
+                Modern travel often feels like a checklist: rush to the viewpoint, take the photo, move to the next pin. <strong>Tiptoe the World</strong> was created as an antidote to hurried itineraries.
+              </p>
+              <p>
+                Instead of overwhelming you with thousands of generic listings, we spotlight places and locally led experiences that invite curiosity—whether that means learning geothermal stewardship in Rotorua, supporting community-owned conservancies in Kenya, or lingering over family-recipe mole in Oaxaca.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: Human Curator Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-sand p-7 sm:p-9 border border-stoneLine relative">
+              <div class="flex items-center gap-4 mb-5">
+                <div class="w-14 h-14 rounded-full bg-forest text-cream flex items-center justify-center font-editorial text-xl">TW</div>
+                <div>
+                  <p class="font-editorial text-lg font-medium text-forest">Curated with care</p>
+                  <p class="text-xs text-moss font-semibold uppercase tracking-wider">Editorial Desk • Tiptoe the World</p>
+                </div>
+              </div>
+
+              <blockquote class="font-editorial italic text-lg sm:text-xl text-forest/90 leading-relaxed mb-5">
+                “To tiptoe is to tread lightly—with humility, patience, and genuine attention to the people and ecosystems welcoming us in.”
+              </blockquote>
+
+              <div class="pt-4 border-t border-stoneLine/90 flex items-center justify-between text-xs text-forest/70">
+                <span>• Independent Editorial</span>
+                <span>• GetYourGuide experiences</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 9. NEWSLETTER / SLOW TRAVEL DISPATCHES                                -->
+    <!-- ===================================================================== -->
+    <section class="py-16 sm:py-20">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-sand border border-stoneLine p-8 sm:p-12 text-center">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-moss/15 text-moss text-xs font-semibold uppercase tracking-widest mb-4">
+            Sunday Dispatches
+          </span>
+          <h2 class="font-editorial text-2xl sm:text-4xl text-forest mb-3">
+            Thoughtful destination dispatches.
+          </h2>
+          <p class="text-forest/75 text-sm sm:text-base max-w-xl mx-auto mb-7 leading-relaxed">
+            No noisy flash sales or daily spam—just one slow itinerary idea, a responsible travel tip, and three standout local experiences worth saving.
+          </p>
+
+          <form id="newsletterForm" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input
+              id="newsletterEmail"
+              type="email"
+              required
+              placeholder="you@example.com"
+              class="flex-1 px-5 py-3.5 rounded-full bg-cream border border-stoneLine text-sm text-forest placeholder-forest/45 focus:outline-none focus:border-terracotta"
+            />
+            <button type="submit" class="px-7 py-3.5 rounded-full bg-terracotta hover:bg-terracottaDark text-cream text-sm font-semibold transition-colors shrink-0">
+              Preview signup
+            </button>
+          </form>
+
+          <p id="newsletterSuccess" class="hidden mt-4 text-sm font-medium text-moss">
+            Preview only — no email address has been collected.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 10. CLEAN FOOTER                                                      -->
+  <!-- ===================================================================== -->
+  <footer class="bg-forest text-cream/80 border-t border-cream/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-10 border-b border-cream/10">
+        <!-- Brand Column -->
+        <div class="lg:col-span-2">
+          <a href="#" class="inline-flex items-center gap-2.5 text-cream mb-4">
+            <span class="font-editorial text-2xl font-medium">Tiptoe the World</span>
+          </a>
+          <p class="text-sm text-cream/70 max-w-sm leading-relaxed mb-5">
+            Curated experiences, cultural encounters, and independent travel inspiration for curious travelers who prefer depth over checklists.
+          </p>
+          <p class="text-xs text-cream/50">
+            tiptoetheworld.com • Everywhere is waiting.
+          </p>
+        </div>
+
+        <!-- Destinations -->
+        <div>
+          <h3 class="font-sans text-xs font-semibold uppercase tracking-widest text-cream mb-4">Regions</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#destinations" onclick="filterByContinent('Oceania')" class="hover:text-cream transition-colors">Oceania &amp; New Zealand</a></li>
+            <li><a href="#destinations" onclick="filterByContinent('Africa')" class="hover:text-cream transition-colors">East &amp; Southern Africa</a></li>
+            <li><a href="#destinations" onclick="filterByContinent('Americas')" class="hover:text-cream transition-colors">Latin &amp; North America</a></li>
+            <li><a href="#destinations" onclick="filterByContinent('Asia')" class="hover:text-cream transition-colors">East &amp; Southeast Asia</a></li>
+            <li><a href="#destinations" onclick="filterByContinent('Europe')" class="hover:text-cream transition-colors">Southern Europe</a></li>
+          </ul>
+        </div>
+
+        <!-- Travel Styles -->
+        <div>
+          <h3 class="font-sans text-xs font-semibold uppercase tracking-widest text-cream mb-4">Travel Styles</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#curated-experiences" onclick="selectMood('culture')" class="hover:text-cream transition-colors">Culture &amp; Heritage</a></li>
+            <li><a href="#curated-experiences" onclick="selectMood('wildlife')" class="hover:text-cream transition-colors">Ethical Wildlife</a></li>
+            <li><a href="#curated-experiences" onclick="selectMood('food')" class="hover:text-cream transition-colors">Food &amp; Culinary Craft</a></li>
+            <li><a href="#curated-experiences" onclick="selectMood('nature')" class="hover:text-cream transition-colors">Slow Nature</a></li>
+            <li><a href="#curated-experiences" onclick="selectMood('adventure')" class="hover:text-cream transition-colors">Active Adventure</a></li>
+          </ul>
+        </div>
+
+        <!-- Editorial & Info -->
+        <div>
+          <h3 class="font-sans text-xs font-semibold uppercase tracking-widest text-cream mb-4">Journal &amp; Info</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#journal" class="hover:text-cream transition-colors">Travel Journal</a></li>
+            <li><a href="#about" class="hover:text-cream transition-colors">Our Curation Philosophy</a></li>
+            <li><a href="#curated-experiences" class="hover:text-cream transition-colors">Affiliate Disclosure</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream/55">
+        <p>© 2026 Tiptoe the World. All rights reserved.</p>
+        <p>Experience bookings fulfilled securely via GetYourGuide.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE MODAL (FOR DESTINATION GUIDES & JOURNAL ARTICLES)         -->
+  <!-- ===================================================================== -->
+  <div id="readerModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-forest/70 backdrop-blur-sm">
+    <div class="bg-cream rounded-3xl max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl border border-stoneLine relative">
+      <button id="closeModalBtn" aria-label="Close modal" class="sticky top-4 float-right mr-4 mt-4 z-10 w-10 h-10 rounded-full bg-cream/90 border border-stoneLine text-forest flex items-center justify-center hover:bg-sand transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div id="modalContent" class="p-6 sm:p-9 clear-both"></div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: STRUCTURED EDITORIAL DATA & INTERACTIVITY                 -->
+  <!-- ===================================================================== -->
+  <script>
+    // 1. Flagship Destinations Data
+    const destinations = [
+      {
+        id: 'rotorua',
+        name: 'Rotorua',
+        country: 'New Zealand',
+        continent: 'Oceania',
+        mood: 'culture',
+        hook: 'Steaming geothermal valleys, redwood canopy walks, and living Māori hospitality.',
+        experiencesCount: 8,
+        bestTime: 'October – April',
+        image: 'https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=1000&q=80',
+        overview: 'Set inside a collapsed volcanic caldera on New Zealand’s North Island, Rotorua invites travelers to look beyond surface sightseeing—learning directly from Te Arawa hosts and respecting fragile geothermal ecosystems.',
+        tips: [
+          'Stay strictly on marked boardwalks in geothermal parks—crusts above boiling silica pools can be paper-thin.',
+          'Choose evening cultural experiences hosted by local marae communities rather than rushed photo stops.',
+          'Walk the Whakarewarewa Redwood Treewalk just after dusk when lanterns illuminate the 115-year-old giants.'
+        ],
+        gygSearchUrl: 'https://www.getyourguide.com/rotorua-l943/'
+      },
+      {
+        id: 'maasai-mara',
+        name: 'Maasai Mara',
+        country: 'Kenya',
+        continent: 'Africa',
+        mood: 'wildlife',
+        hook: 'Community-owned conservancies where unhurried game drives protect migration corridors.',
+        experiencesCount: 6,
+        bestTime: 'July – October & Jan – Feb',
+        image: 'https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=80',
+        overview: 'Where you stay in the Mara shapes your entire safari. Bordering conservancies cap vehicle density, directly fund Maasai landowners, and allow guided bush walks you cannot experience inside crowded reserve gates.',
+        tips: [
+          'Ask your operator about vehicle-per-sighting limits before booking a safari.',
+          'Opt for community conservancies like Naboisho or Olare Motorogi for quieter wildlife encounters.',
+          'Visit a Maasai village only through transparent, community-led initiatives rather than staged roadside stops.'
+        ],
+        gygSearchUrl: 'https://www.getyourguide.com/maasai-mara-national-reserve-l32476/'
+      },
+      {
+        id: 'sacred-valley',
+        name: 'Sacred Valley & Machu Picchu',
+        country: 'Peru',
+        continent: 'Americas',
+        mood: 'adventure',
+        hook: 'Terraced Andean foothills, Quechua weaving cooperatives, and misty stone sanctuaries.',
+        experiencesCount: 9,
+        bestTime: 'May – September',
+        image: 'https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1000&q=80',
+        overview: 'Acclimatize slowly in the Sacred Valley before ascending to Machu Picchu. Spending two nights in Ollantaytambo or Pisac connects you with living Andean agriculture and natural-dye textile traditions.',
+        tips: [
+          'Book your specific Machu Picchu circuit ticket months ahead—Circuit 2 offers the classic panoramic vista.',
+          'Spend 48 hours in the Sacred Valley first (lower elevation than Cusco) to ease altitude adjustment.',
+          'Visit Chinchero weaving centers where artisans demonstrate backstrap loom techniques and cochineal dyeing.'
+        ],
+        gygSearchUrl: 'https://www.getyourguide.com/machu-picchu-l320/'
+      },
+      {
+        id: 'kyoto',
+        name: 'Kyoto',
+        country: 'Japan',
+        continent: 'Asia',
+        mood: 'culture',
+        hook: 'Quiet moss gardens at dawn, Uji matcha rituals, and centuries-old wooden machiya lanes.',
+        experiencesCount: 11,
+        bestTime: 'March – May & Oct – Nov',
+        image: 'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=80',
+        overview: 'Kyoto rewards early risers and side-street wanderers. Step two blocks away from famous temple gates and you will find neighborhood ceramicists, quiet canal paths, and intimate tea rooms.',
+        tips: [
+          'Visit Fushimi Inari or Arashiyama before 7:30 AM for peaceful trails and soft morning light.',
+          'Respect photography bans in Gion’s private lanes—keep cameras tucked away around maiko and geiko.',
+          'Book a small-group tea ceremony led by a licensed practitioner rather than a costumed photo studio.'
+        ],
+        gygSearchUrl: 'https://www.getyourguide.com/kyoto-l96826/'
+      },
+      {
+        id: 'oaxaca',
+        name: 'Oaxaca',
+        country: 'Mexico',
+        continent: 'Americas',
+        mood: 'food',
+        hook: 'Heirloom corn markets, artisanal palenques, and Zapotec craft villages in the Sierra Madre.',
+        experiencesCount: 7,
+        bestTime: 'October – April',
+        image: 'https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=1000&q=80',
+        overview: 'Oaxaca is Mexico’s culinary and artisan soul. From bustling abastos markets to family-run clay-pot mezcal distilleries in Santa Catarina Minas, every meal tells an ancestral story.',
+        tips: [
+          'Join a market-to-table cooking class with an Oaxacan home cook to understand complex mole ingredients.',
+          'Choose small-batch ancestral mezcal tastings that explain wild agave sustainability.',
+          'Explore Teotitlán del Valle for naturally dyed Zapotec wool rugs.'
+        ],
+        gygSearchUrl: 'https://www.getyourguide.com/oaxaca-l1640/'
+      },
+      {
+        id: 'cilento-amalfi',
+        name: 'Amalfi & Cilento Coast',
+        country: 'Italy',
+        continent: 'Europe',
+        mood: 'nature',
+        hook: 'High cliffside footpaths, terraced Sfusato lemon groves, and unhurried coastal villages.',
+        experiencesCount: 8,
+        bestTime: 'April – June & Sept – Oct',
+        image: 'https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1000&q=80',
+        overview: 'Trade gridlocked coastal roads for ancient stone mule paths high above the Tyrrhenian Sea, or continue south into Cilento National Park for quiet fishing harbors and farm-to-table olive groves.',
+        tips: [
+          'Hike the Sentiero degli Dei (Path of the Gods) early in the morning from Bomerano toward Nocelle.',
+          'Tour a family-run terraced lemon grove in Ravello or Amalfi to taste fresh limoncello at the source.',
+          'Travel in May or late September for warm seas without peak summer ferry queues.'
+        ],
+        gygSearchUrl: 'https://www.getyourguide.com/amalfi-coast-l1001/'
+      }
+    ];
+
+    // 2. Travel Moods Data
+    const moods = [
+      { id: 'culture', label: 'Culture & Heritage', desc: 'Living traditions & local craft', icon: '🏛️' },
+      { id: 'wildlife', label: 'Ethical Wildlife', desc: 'Conservation-first encounters', icon: '🦒' },
+      { id: 'food', label: 'Food & Drink', desc: 'Markets, kitchens & harvests', icon: '🫒' },
+      { id: 'nature', label: 'Slow Nature', desc: 'Geothermal trails & quiet coasts', icon: '🌿' },
+      { id: 'city', label: 'Off-Beat City Trips', desc: 'Neighborhood walks after dark', icon: '🏮' },
+      { id: 'adventure', label: 'Active Adventure', desc: 'High passes & coastal kayaks', icon: '🥾' }
+    ];
+
+    // 3. Curated GetYourGuide Experiences (High-Converting Comparison Format)
+    const curatedExperiences = [
+      {
+        id: 'exp-1',
+        destination: 'Rotorua, New Zealand',
+        mood: 'culture',
+        title: 'Te Pā Tū Evening Māori Cultural Experience & Seasonal Kai Feast',
+        duration: '3.5 hours',
+        groupSize: 'Intimate forest amphitheater',
+        rating: '4.9 (1,400+ reviews)',
+        whyPicked: 'Unlike hurried hotel shows, this indigenous-owned forest village experience shares seasonal Māori storytelling, kapa haka, and a 4-course feast rooted in genuine hospitality.',
+        image: 'https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=900&q=80',
+        url: 'https://www.getyourguide.com/rotorua-l943/'
+      },
+      {
+        id: 'exp-2',
+        destination: 'Oaxaca, Mexico',
+        mood: 'food',
+        title: 'Traditional Oaxacan Market Tour & Ancestral Mole Cooking Class',
+        duration: '5 hours',
+        groupSize: 'Max 8 travelers',
+        rating: '4.9 (980+ reviews)',
+        whyPicked: 'Begins in a local neighborhood market rather than a tourist bazaar, giving you hands-on time toasting chiles and grinding spices on a volcanic stone metate.',
+        image: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=900&q=80',
+        url: 'https://www.getyourguide.com/oaxaca-l1640/'
+      },
+      {
+        id: 'exp-3',
+        destination: 'Maasai Mara, Kenya',
+        mood: 'wildlife',
+        title: 'Sunrise Conservation Safari & Guided Bush Walk with Maasai Naturalists',
+        duration: 'Full Day',
+        groupSize: 'Max 6 per open 4x4',
+        rating: '4.9 (620+ reviews)',
+        whyPicked: 'Strict off-road etiquette and tracker-led interpretation shift the focus from chasing the Big Five to understanding grasslands ecology and predator behavior.',
+        image: 'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=900&q=80',
+        url: 'https://www.getyourguide.com/maasai-mara-national-reserve-l32476/'
+      },
+      {
+        id: 'exp-4',
+        destination: 'Amalfi Coast, Italy',
+        mood: 'nature',
+        title: 'Path of the Gods Guided Hike & Organic Lemon Grove Tasting',
+        duration: '4.5 hours',
+        groupSize: 'Max 12 travelers',
+        rating: '4.8 (1,150+ reviews)',
+        whyPicked: 'Pairs the dramatic clifftop trail above Positano with a visit to a multi-generational terraced farm where you learn how vertical agriculture survives.',
+        image: 'https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80',
+        url: 'https://www.getyourguide.com/amalfi-coast-l1001/'
+      },
+      {
+        id: 'exp-5',
+        destination: 'Kyoto, Japan',
+        mood: 'city',
+        title: 'Early-Morning Arashiyama Bamboo Grove & Hidden Zen Temple Walk',
+        duration: '3 hours',
+        groupSize: 'Max 8 travelers',
+        rating: '4.9 (1,800+ reviews)',
+        whyPicked: 'Starts before the day-tripper crowds arrive, guiding you through quiet sub-temples and moss gardens most visitors walk right past.',
+        image: 'https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=80',
+        url: 'https://www.getyourguide.com/kyoto-l96826/'
+      },
+      {
+        id: 'exp-6',
+        destination: 'Sacred Valley, Peru',
+        mood: 'adventure',
+        title: 'Maras Salt Mines, Moray Terraces & Chinchero Weaving Immersion',
+        duration: '6.5 hours',
+        groupSize: 'Max 10 travelers',
+        rating: '4.8 (1,320+ reviews)',
+        whyPicked: 'Connects Inca agricultural engineering directly to modern Quechua communities still harvesting pink spring salt by hand.',
+        image: 'https://images.unsplash.com/photo-1587595431973-160d0d94add1?auto=format&fit=crop&w=900&q=80',
+        url: 'https://www.getyourguide.com/sacred-valley-l32459/'
+      }
+    ];
+
+    // 4. Travel Journal Articles (Varied Formats Instead of Repeated Templates)
+    const journalArticles = [
+      {
+        id: 'art-1',
+        format: 'Field Notes',
+        readTime: '5 min read',
+        title: 'Why Staying on the Marked Path in Rotorua Isn’t Just About Safety',
+        excerpt: 'Beneath Rotorua’s steaming boardwalks lies one of the world’s rarest living geothermal ecosystems—and centuries of Te Arawa stewardship.',
+        image: 'https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=900&q=80',
+        body: [
+          'The first thing you notice in Rotorua is the scent—mineral-rich sulfur rising from vents tucked between ferns and suburban gardens. The second is how close the earth’s crust feels beneath your boots.',
+          'Geothermal sinter terraces take centuries to form, millimeter by millimeter, as silica-rich waters cool in the open air. A single footprint off a timber boardwalk can crush fragile mineral formations and permanently alter hot-spring drainage.',
+          'When you explore with local Te Arawa guides, those steaming pools stop looking like geological curiosities and start reading like living ancestors—places used for cooking, healing, and gathering for generations.'
+        ]
+      },
+      {
+        id: 'art-2',
+        format: 'Practical Guide',
+        readTime: '6 min read',
+        title: 'Three Questions to Ask Before Booking Any Wildlife Safari in Kenya',
+        excerpt: 'From conservancy vehicle caps to community land leases, a few simple questions turn a standard game drive into conservation support.',
+        image: 'https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=80',
+        body: [
+          'Not all safaris are created equal. While the main Maasai Mara National Reserve offers extraordinary wildlife density, peak-season sightings can sometimes attract dozens of vehicles around a single cheetah family.',
+          'First, ask whether your itinerary includes bordering community conservancies—where land is leased directly from Maasai families and vehicle numbers are strictly capped.',
+          'Second, ask how guides are trained and compensated. Naturalists paid fair salaries rather than tip-dependent wages never feel pressured to crowd animals for closer smartphone photos.'
+        ]
+      },
+      {
+        id: 'art-3',
+        format: 'Slow Itinerary',
+        readTime: '7 min read',
+        title: '48 Unhurried Hours in the Sacred Valley Before Machu Picchu',
+        excerpt: 'Skip the midnight bus rush from Cusco. Here is how two slow days among Andean terraces prepare both your lungs and your perspective.',
+        image: 'https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=900&q=80',
+        body: [
+          'At 2,800 meters above sea level, the Sacred Valley sits roughly 600 meters lower than Cusco—making it the gentlest place to let your body adjust to the Andes.',
+          'Spend Day One walking the agricultural terraces of Ollantaytambo in the late afternoon after day-trippers have boarded their trains, then linger over trout and roasted giant corn by the Urubamba River.',
+          'On Day Two, visit the concentric stone rings of Moray and the cliffside salt pans of Maras before catching an evening train to Aguas Calientes rested and ready for dawn at Machu Picchu.'
+        ]
+      }
+    ];
+
+    // State
+    let activeContinent = 'all';
+    let activeMood = 'all';
+    let searchQuery = '';
+
+    // Render Destinations
+    function renderDestinations() {
+      const grid = document.getElementById('destinationsGrid');
+      const filtered = destinations.filter((d) => {
+        const matchesContinent = activeContinent === 'all' || d.continent === activeContinent;
+        const matchesSearch =
+          !searchQuery ||
+          d.name.toLowerCase().includes(searchQuery) ||
+          d.country.toLowerCase().includes(searchQuery) ||
+          d.hook.toLowerCase().includes(searchQuery);
+        return matchesContinent && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full text-center py-12 bg-sand/60 rounded-3xl border border-stoneLine p-6">
+            <p class="font-editorial text-xl text-forest mb-2">No flagship guides match your search yet.</p>
+            <p class="text-sm text-forest/70 mb-4">Try clearing your search or exploring one of our featured regions.</p>
+            <button onclick="resetFilters()" class="px-5 py-2.5 rounded-full bg-forest text-cream text-xs font-semibold">Reset Filters</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map(
+          (dest) => `
+        <article class="editorial-card group rounded-3xl bg-cream border border-stoneLine overflow-hidden flex flex-col">
+          <div class="relative h-60 overflow-hidden bg-sand">
+            <img
+              src="${dest.image}"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/5C7365/FAF8F5?text=${encodeURIComponent(dest.name)}';"
+              alt="${dest.name}, ${dest.country}"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            />
+            <div class="absolute top-3.5 left-3.5 flex items-center gap-2">
+              <span class="px-3 py-1 rounded-full bg-cream/95 backdrop-blur-sm text-forest text-xs font-semibold">
+                ${dest.continent}
+              </span>
+            </div>
+            <div class="absolute bottom-3.5 right-3.5">
+              <span class="px-3 py-1 rounded-full bg-forest/85 backdrop-blur-sm text-cream text-xs font-medium">
+                Featured guide
+              </span>
+            </div>
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-widest text-moss mb-1">${dest.country}</p>
+              <h3 class="font-editorial text-2xl text-forest mb-2.5 group-hover:text-terracotta transition-colors">
+                ${dest.name}
+              </h3>
+              <p class="text-sm text-forest/75 leading-relaxed mb-5">
+                ${dest.hook}
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-stoneLine flex items-center justify-between">
+              <span class="text-xs text-forest/60">Best: ${dest.bestTime}</span>
+              <button
+                onclick="openDestinationModal('${dest.id}')"
+                class="inline-flex items-center gap-1.5 text-sm font-semibold text-terracotta hover:text-terracottaDark transition-colors"
+              >
+                <span>Read Mini-Guide</span>
+                <span>→</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      `
+        )
+        .join('');
+    }
+
+    // Render Travel Mood Cards
+    function renderMoods() {
+      const grid = document.getElementById('moodCardsGrid');
+      grid.innerHTML = moods
+        .map((m) => {
+          const isSelected = activeMood === m.id;
+          return `
+          <button
+            onclick="selectMood('${m.id}')"
+            class="text-left p-4 sm:p-5 rounded-2xl border transition-all duration-200 ${
+              isSelected
+                ? 'bg-forest text-cream border-forest shadow-md -translate-y-0.5'
+                : 'bg-cream text-forest border-stoneLine hover:border-terracotta/60 hover:-translate-y-0.5'
+            }"
+          >
+            <span class="text-2xl block mb-3" aria-hidden="true">${m.icon}</span>
+            <h3 class="font-editorial text-base sm:text-lg font-medium leading-snug mb-1">${m.label}</h3>
+            <p class="text-xs ${isSelected ? 'text-cream/75' : 'text-forest/65'} leading-snug">${m.desc}</p>
+          </button>
+        `;
+        })
+        .join('');
+    }
+
+    // Render Curated Experiences
+    function renderExperiences() {
+      const grid = document.getElementById('experiencesGrid');
+      const badge = document.getElementById('activeMoodBadge');
+      const clearBtn = document.getElementById('clearMoodBtn');
+
+      const filtered =
+        activeMood === 'all'
+          ? curatedExperiences.slice(0, 3)
+          : curatedExperiences.filter((e) => e.mood === activeMood);
+
+      if (activeMood !== 'all') {
+        const moodObj = moods.find((m) => m.id === activeMood);
+        badge.textContent = `Style: ${moodObj ? moodObj.label : activeMood}`;
+        badge.classList.remove('hidden');
+        clearBtn.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+        clearBtn.classList.add('hidden');
+      }
+
+      grid.innerHTML = filtered
+        .map(
+          (exp) => `
+        <article class="editorial-card rounded-3xl bg-cream border border-stoneLine overflow-hidden flex flex-col">
+          <div class="relative h-52 overflow-hidden bg-sand">
+            <img
+              src="${exp.image}"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x500/1E2421/FAF8F5?text=Curated+Experience';"
+              alt="${exp.title}"
+              class="w-full h-full object-cover"
+            />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-cream/95 text-forest text-xs font-semibold">
+              ${exp.destination}
+            </span>
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <!-- Key Practical Specs -->
+              <div class="flex flex-wrap items-center gap-2 text-xs text-moss font-medium mb-3">
+                <span>Experience idea</span>
+                <span>•</span>
+                <span>Details to verify</span>
+              </div>
+
+              <h3 class="font-editorial text-xl text-forest leading-snug mb-3">
+                ${exp.title}
+              </h3>
+
+              <!-- Editorial "Why We Picked It" Callout -->
+              <div class="rounded-2xl bg-sand/85 p-3.5 mb-5 border border-stoneLine/70">
+                <p class="text-[11px] uppercase tracking-wider font-bold text-terracotta mb-1">Why We Picked It</p>
+                <p class="text-xs sm:text-sm text-forest/80 leading-relaxed">
+                  ${exp.whyPicked}
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between text-xs text-forest/70 mb-3">
+                <span>Explore options</span>
+                <span>Check booking terms</span>
+              </div>
+              <a
+                href="${exp.url}"
+                target="_blank"
+                rel="noopener noreferrer sponsored"
+                class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-forest hover:bg-terracotta text-cream text-sm font-semibold transition-colors"
+              >
+                <span>Browse Experiences on GetYourGuide</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      `
+        )
+        .join('');
+    }
+
+    // Render Journal Articles
+    function renderJournal() {
+      const grid = document.getElementById('journalGrid');
+      grid.innerHTML = journalArticles
+        .map(
+          (art) => `
+        <article class="rounded-3xl bg-cream/5 border border-cream/15 overflow-hidden flex flex-col hover:border-cream/35 transition-colors">
+          <div class="h-52 overflow-hidden relative">
+            <img
+              src="${art.image}"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x500/2B332F/FAF8F5?text=Travel+Journal';"
+              alt="${art.title}"
+              class="w-full h-full object-cover"
+            />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-forest/90 text-[#E6A48E] text-xs font-semibold">
+              ${art.format}
+            </span>
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs text-cream/60 block mb-2">${art.readTime}</span>
+              <h3 class="font-editorial text-xl sm:text-2xl text-cream leading-snug mb-3">
+                ${art.title}
+              </h3>
+              <p class="text-sm text-cream/75 leading-relaxed mb-6">
+                ${art.excerpt}
+              </p>
+            </div>
+
+            <button
+              onclick="openArticleModal('${art.id}')"
+              class="inline-flex items-center gap-2 text-sm font-semibold text-[#E6A48E] hover:text-cream transition-colors self-start"
+            >
+              <span>Read Story</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+      `
+        )
+        .join('');
+    }
+
+    // Filter Handlers
+    function filterByContinent(continent) {
+      activeContinent = continent;
+      document.querySelectorAll('.continent-btn').forEach((btn) => {
+        const isMatch = btn.dataset.continent === continent;
+        btn.className = isMatch
+          ? 'continent-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-forest text-cream transition-colors'
+          : 'continent-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sand text-forest hover:bg-stoneLine transition-colors';
+      });
+      renderDestinations();
+    }
+
+    function selectMood(moodId) {
+      activeMood = activeMood === moodId && moodId !== 'all' ? 'all' : moodId;
+      renderMoods();
+      renderExperiences();
+      if (moodId !== 'all') {
+        document.getElementById('curated-experiences').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+
+    function resetFilters() {
+      activeContinent = 'all';
+      activeMood = 'all';
+      searchQuery = '';
+      document.getElementById('quickDestInput').value = '';
+      document.getElementById('quickMoodSelect').value = 'all';
+      filterByContinent('all');
+      renderMoods();
+      renderExperiences();
+    }
+
+    // Modal Functions
+    const modal = document.getElementById('readerModal');
+    const modalContent = document.getElementById('modalContent');
+
+    function openDestinationModal(id) {
+      const dest = destinations.find((d) => d.id === id);
+      if (!dest) return;
+
+      modalContent.innerHTML = `
+        <img src="${dest.image}" alt="${dest.name}" class="w-full h-56 object-cover rounded-2xl mb-6" />
+        <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">${dest.continent} • ${dest.country}</span>
+        <h2 class="font-editorial text-3xl text-forest mt-1 mb-3">${dest.name}</h2>
+        <p class="text-forest/80 text-base leading-relaxed mb-6">${dest.overview}</p>
+
+        <div class="rounded-2xl bg-sand p-5 border border-stoneLine mb-6">
+          <h3 class="font-editorial text-lg text-forest mb-3">How to Tiptoe Gently Here</h3>
+          <ul class="space-y-2.5 text-sm text-forest/85">
+            ${dest.tips.map((t) => `<li class="flex items-start gap-2.5"><span class="text-terracotta font-bold">•</span><span>${t}</span></li>`).join('')}
+          </ul>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+          <span class="text-xs text-forest/65">Best season: <strong>${dest.bestTime}</strong></span>
+          <a href="${dest.gygSearchUrl}" target="_blank" rel="noopener noreferrer sponsored" class="w-full sm:w-auto text-center px-6 py-3 rounded-full bg-terracotta hover:bg-terracottaDark text-cream text-sm font-semibold transition-colors">
+            Browse ${dest.name} Experiences on GetYourGuide ↗
+          </a>
+        </div>
+      `;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function openArticleModal(id) {
+      const art = journalArticles.find((a) => a.id === id);
+      if (!art) return;
+
+      modalContent.innerHTML = `
+        <span class="inline-block px-3 py-1 rounded-full bg-sand text-terracotta text-xs font-semibold mb-3">${art.format} • ${art.readTime}</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl text-forest leading-tight mb-5">${art.title}</h2>
+        <img src="${art.image}" alt="${art.title}" class="w-full h-56 object-cover rounded-2xl mb-6" />
+        <div class="space-y-4 text-forest/85 text-base leading-relaxed">
+          ${art.body.map((p) => `<p>${p}</p>`).join('')}
+        </div>
+      `;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Event Listeners
+    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    document.querySelectorAll('.continent-btn').forEach((btn) => {
+      btn.addEventListener('click', () => filterByContinent(btn.dataset.continent));
+    });
+
+    // Hero Quick Search Form
+    document.getElementById('quickSearchForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      searchQuery = document.getElementById('quickDestInput').value.trim().toLowerCase();
+      const selectedMood = document.getElementById('quickMoodSelect').value;
+
+      activeContinent = 'all';
+      filterByContinent('all');
+
+      activeMood = selectedMood;
+      renderMoods();
+      renderExperiences();
+
+      if (searchQuery) {
+        document.getElementById('destinations').scrollIntoView({ behavior: 'smooth' });
+      } else if (selectedMood !== 'all') {
+        document.getElementById('curated-experiences').scrollIntoView({ behavior: 'smooth' });
+      } else {
+        document.getElementById('destinations').scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+
+    // Newsletter Form
+    document.getElementById('newsletterForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('newsletterForm').classList.add('hidden');
+      document.getElementById('newsletterSuccess').classList.remove('hidden');
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const iconOpen = document.getElementById('menuIconOpen');
+    const iconClose = document.getElementById('menuIconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+
+    // Initial Render
+    renderDestinations();
+    renderMoods();
+    renderExperiences();
+    renderJournal();
+  </script>
+</body>
+</html>
