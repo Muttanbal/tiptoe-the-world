@@ -4,8 +4,8 @@
       "destination": "Munda",
       "path": "images/oceania/solomon-islands/munda.jpg",
       "url": "./images/oceania/solomon-islands/munda.jpg",
-      "sha": "aa4505ab8000f2774b88ead7fdad01b40556c17c",
-      "bytes": 453236,
+      "sha": "bcc6845a23cf63dde2dae312137748d981e412b4",
+      "bytes": 2312015,
       "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS056-E-177552%20-%20View%20of%20Solomon%20Islands%20-%20New%20Georgia%20-%20Roviana%20Lagoon%20-%20Munda%20-%20Sasevele%20-%20Tombatuni%20-%20Baraulu%20-%20Ndora%20-%20Ndokendoke%20Island%20-%20Langarana%20(cropped).jpg?width=1200",
       "altText": "Munda, Solomon Islands",
       "reviewStatus": "filename matched; visual accuracy and licence pending"
@@ -98,6 +98,56 @@
       "bytes": 249652,
       "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Palm%20Tree%20at%20Marovo%20Lagoon%20(16%20August%202008).jpg?width=1200",
       "altText": "Marovo Lagoon, Solomon Islands",
+      "reviewStatus": "filename matched; visual accuracy and licence pending"
+    },
+    {
+      "destination": "Rendova Island",
+      "path": "images/oceania/solomon-islands/rendova island.jpg",
+      "url": "./images/oceania/solomon-islands/rendova%20island.jpg",
+      "sha": "38042a42e1dd24d13ee22b5700ee8765673155ec",
+      "bytes": 506034,
+      "previousUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85",
+      "altText": "Rendova Island, Solomon Islands",
+      "reviewStatus": "filename matched; visual accuracy and licence pending"
+    },
+    {
+      "destination": "Tetepare Island",
+      "path": "images/oceania/solomon-islands/Tetepare Island.jpg",
+      "url": "./images/oceania/solomon-islands/Tetepare%20Island.jpg",
+      "sha": "6afd812ec9f7e19cf11136e89c23c425cba1508f",
+      "bytes": 113275,
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tetepare%20Island%20NASA.jpg?width=1200",
+      "altText": "Tetepare Island, Solomon Islands",
+      "reviewStatus": "filename matched; visual accuracy and licence pending"
+    },
+    {
+      "destination": "Kolombangara",
+      "path": "images/oceania/solomon-islands/Kolombangara.jpg",
+      "url": "./images/oceania/solomon-islands/Kolombangara.jpg",
+      "sha": "da377da999c595a257eca57fecfd77c88e65d8cf",
+      "bytes": 88165,
+      "previousUrl": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=1200&q=85",
+      "altText": "Kolombangara, Solomon Islands",
+      "reviewStatus": "filename matched; visual accuracy and licence pending"
+    },
+    {
+      "destination": "New Georgia Island",
+      "path": "images/oceania/solomon-islands/New Georgia Island.jpg",
+      "url": "./images/oceania/solomon-islands/New%20Georgia%20Island.jpg",
+      "sha": "bb06251a07a87eecdc42232af2b1035ee3d76e7f",
+      "bytes": 47733,
+      "previousUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85",
+      "altText": "New Georgia Island, Solomon Islands",
+      "reviewStatus": "filename matched; visual accuracy and licence pending"
+    },
+    {
+      "destination": "Guadalcanal",
+      "path": "images/oceania/solomon-islands/Guadalcanal.jpg",
+      "url": "./images/oceania/solomon-islands/Guadalcanal.jpg",
+      "sha": "d87dc6457ce066e4c60bf695b56036360a44293f",
+      "bytes": 649172,
+      "previousUrl": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1200&q=85",
+      "altText": "Guadalcanal, Solomon Islands",
       "reviewStatus": "filename matched; visual accuracy and licence pending"
     },
     {
