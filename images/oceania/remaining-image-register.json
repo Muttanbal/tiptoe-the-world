@@ -1,0 +1,922 @@
+{
+  "records": [
+    {
+      "country": "Vanuatu",
+      "destination": "Port Vila",
+      "key": "vanuatu-port-vila",
+      "url": "https://unsplash.com/photos/qmWiCFtToQk/download?force=true&w=1200",
+      "source": "Gary Olul; plane over Port Vila Vanuatu; https://unsplash.com/photos/qmWiCFtToQk; Unsplash License; source page verified, image endpoint and composition unverified.",
+      "altText": "Port Vila, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Espiritu Santo",
+      "key": "vanuatu-espiritu-santo",
+      "url": "https://unsplash.com/photos/9OJwwOsQPCQ/download?force=true&w=1200",
+      "source": "Dillon Hunt; Espiritu Santo Vanuatu aerial tropical island and turquoise sea; https://unsplash.com/photos/lush-green-island-surrounded-by-clear-turquoise-water-9OJwwOsQPCQ; Unsplash License; source page location verified; download and rendering not tested.",
+      "altText": "Espiritu Santo, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Tanna",
+      "key": "vanuatu-tanna",
+      "url": "./photo-review/vanuatu-tanna.jpg",
+      "source": "Bruno.menetrier; volcanic ash plain of Mount Yasur, Tanna, Vanuatu; public domain dedication; https://commons.wikimedia.org/wiki/File:Vanuatu_Tanna_Yasur.JPG; source and license confirmed; direct file load and site rendering pending.",
+      "altText": "Tanna, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Luganville",
+      "key": "vanuatu-luganville",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luganville%20main%20street.jpg?width=1200",
+      "source": "Wikimedia Commons exact-location photo: Luganville main street.jpg; license/source page checked, site render pending.",
+      "altText": "Luganville, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Efate",
+      "key": "vanuatu-efate",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Efate%20Beach%201.jpg?width=1200",
+      "source": "Wikimedia Commons: Efate Beach 1.jpg; destination identified in Commons listing; direct rendering and licensing attribution review pending.",
+      "altText": "Efate, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Champagne Beach",
+      "key": "vanuatu-champagne-beach",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Champagne%20Beach.jpg?width=1200",
+      "source": "Wikimedia Commons exact-location photo: Champagne Beach.jpg; license/source page checked, site render pending.",
+      "altText": "Champagne Beach, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Aore Island",
+      "key": "vanuatu-aore-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aore%20Island%20Resort.jpg?width=1200",
+      "source": "Wikimedia Commons: Aore Island Resort.jpg; destination identified in Commons listing; direct rendering and licensing attribution review pending.",
+      "altText": "Aore Island, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Mele",
+      "key": "vanuatu-mele",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mele%20Cascades.jpg?width=1200",
+      "source": "Wikimedia Commons: Mele Cascades.jpg; destination identified in Commons listing; direct rendering and licensing attribution review pending.",
+      "altText": "Mele, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Hideaway Island",
+      "key": "vanuatu-hideaway-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hideaway%20Island%20(16743494485).jpg?width=1200",
+      "source": "Wikimedia Commons: Hideaway Island (16743494485).jpg; destination identified in Commons listing; direct rendering and licensing attribution review pending.",
+      "altText": "Hideaway Island, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Pele Island",
+      "key": "vanuatu-pele-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Approaching%20Pele%20Island%20(404447460).jpg?width=1200",
+      "source": "Wikimedia Commons: Approaching Pele Island (404447460).jpg; destination identified in Commons listing; direct rendering and licensing attribution review pending.",
+      "altText": "Pele Island, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Nguna Island",
+      "key": "vanuatu-nguna-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nguna-1.jpg?width=1200",
+      "source": "Graham Crumb; CC BY-SA 3.0; Wikimedia Commons; exact-location file confirmed; live rendering pending.",
+      "altText": "Nguna Island, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Pentecost Island",
+      "key": "vanuatu-pentecost-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pentecost%20Island%20Beach.jpg?width=1200",
+      "source": "Wikimedia Commons exact-location photo: Pentecost Island Beach.jpg; license/source page checked, site render pending.",
+      "altText": "Pentecost Island, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Ambrym",
+      "key": "vanuatu-ambrym",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambrym%20Vanuatu%20(179718055).jpeg?width=1200",
+      "source": "Wikimedia Commons exact-location photo: Ambrym Vanuatu (179718055).jpeg; license/source page checked, site render pending.",
+      "altText": "Ambrym, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Malekula",
+      "key": "vanuatu-malekula",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flying%20into%20Malekula%20Island%2C%20Vanuatu%2C%20April%202012.%20Photo-%20Emma%20Blanch%20-%20DFAT%20(12779502884).jpg?width=1200",
+      "source": "Wikimedia Commons: Flying into Malekula Island, Vanuatu, April 2012. Photo- Emma Blanch - DFAT (12779502884).jpg; destination identified in Commons listing; direct rendering and licensing attribution review pending.",
+      "altText": "Malekula, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Epi Island",
+      "key": "vanuatu-epi-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dugong%20Lamen%20Island%20Epi%20Vanuatu.jpeg?width=1200",
+      "source": "Simon Naunton and Nicole Wallace; Wikimedia Commons; license review for reuse; exact-location file confirmed; live rendering pending.",
+      "altText": "Epi Island, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Erromango",
+      "key": "vanuatu-erromango",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erromango%2C%20Vanuatu%2C%2011%20June%202009.jpg?width=1200",
+      "source": "Wikimedia Commons: Erromango, Vanuatu, 11 June 2009.jpg; destination identified in Commons listing; direct rendering and licensing attribution review pending.",
+      "altText": "Erromango, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Mystery Island",
+      "key": "vanuatu-mystery-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mystery%20Island.jpg?width=1200",
+      "source": "Wikimedia Commons: Mystery Island.jpg; destination identified in Commons listing; direct rendering and licensing attribution review pending.",
+      "altText": "Mystery Island, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Gaua",
+      "key": "vanuatu-gaua",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gaua.jpg?width=1200",
+      "source": "NASA; public domain; volcanic plume at Gaua; exact-location file confirmed; live rendering pending.",
+      "altText": "Gaua, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Vanuatu",
+      "destination": "Maewo",
+      "key": "vanuatu-maewo",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maewo%20Kastom%20Dancers%20(2)%20(Imagicity%201317).jpg?width=1200",
+      "source": "Graham Crumb; CC BY-SA 1.0; traditional dance on Maewo; personality rights note; exact-location file confirmed; live rendering pending.",
+      "altText": "Maewo, Vanuatu",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Port Moresby",
+      "key": "papua-new-guinea-port-moresby",
+      "url": "./photo-review/papua-new-guinea-port-moresby.jpg",
+      "source": "Wikimedia Commons file: Port Moresby.jpg; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Port Moresby, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Madang",
+      "key": "papua-new-guinea-madang",
+      "url": "./photo-review/papua-new-guinea-madang.jpg",
+      "source": "eGuide Travel; photograph geotagged to Madang Papua New Guinea; https://commons.wikimedia.org/wiki/File:Madang_(5502160618).jpg ; license details need final confirmation; direct image loading and appearance not yet verified.",
+      "altText": "Madang, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Rabaul",
+      "key": "papua-new-guinea-rabaul",
+      "url": "./photo-review/papua-new-guinea-rabaul.jpg",
+      "source": "Stefan Krasowski; Rabaul town viewed from volcanology observatory, Papua New Guinea; CC BY 2.0 attribution required; https://commons.wikimedia.org/wiki/File:Rabaul_from_Vulcanology_Observatory.jpg; source and license confirmed; direct file load and site rendering pending.",
+      "altText": "Rabaul, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Lae",
+      "key": "papua-new-guinea-lae",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lae.jpg?width=1200",
+      "source": "Wikimedia Commons file: Lae.jpg; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Lae, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Mount Hagen",
+      "key": "papua-new-guinea-mount-hagen",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt%20Hagen%20Cultural%20Show%20PNG%202008.jpg?width=1200",
+      "source": "Wikimedia Commons file: Mt Hagen Cultural Show PNG 2008.jpg; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Mount Hagen, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Goroka",
+      "key": "papua-new-guinea-goroka",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goroka%20(5501545223).jpg?width=1200",
+      "source": "Wikimedia Commons file: Goroka (5501545223).jpg; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Goroka, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Kokopo",
+      "key": "papua-new-guinea-kokopo",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rabaul%20-%20Kokopo%20(30).jpg?width=1200",
+      "source": "Wikimedia Commons: Rabaul - Kokopo (30).jpg; Clément Piment; CC BY-SA 2.0; Kokopo region; live render not yet verified.",
+      "altText": "Kokopo, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Alotau",
+      "key": "papua-new-guinea-alotau",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alotau%20banner.jpg?width=1200",
+      "source": "Wikimedia Commons file: Alotau banner.jpg; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Alotau, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Wewak",
+      "key": "papua-new-guinea-wewak",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wewak%20banner.jpg?width=1200",
+      "source": "Wikimedia Commons file: Wewak banner.jpg; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Wewak, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Vanimo",
+      "key": "papua-new-guinea-vanimo",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vanimo%20banner%20Coastal%20Highway.png?width=1200",
+      "source": "Wikimedia Commons file: Vanimo banner Coastal Highway.png; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Vanimo, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Kavieng",
+      "key": "papua-new-guinea-kavieng",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Radionuclide%20Station%20RN51%20Kavieng%2C%20Papua%20New%20Guinea%20(13304952713).jpg?width=1200",
+      "source": "Wikimedia Commons file: Radionuclide Station RN51 Kavieng, Papua New Guinea (13304952713).jpg; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Kavieng, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Kimbe",
+      "key": "papua-new-guinea-kimbe",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kimbe%20Bay%20islands.jpg?width=1200",
+      "source": "Wikimedia Commons: Kimbe Bay islands.jpg; Kimbe Bay landscape, West New Britain; location regional; live render not yet verified.",
+      "altText": "Kimbe, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Tufi",
+      "key": "papua-new-guinea-tufi",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PT-boat%20jetty%20at%20Tufi%20Papua%20New%20Guinea.jpg?width=1200",
+      "source": "Wikimedia Commons file: PT-boat jetty at Tufi Papua New Guinea.jpg; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Tufi, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Popondetta",
+      "key": "papua-new-guinea-popondetta",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Popondetta%20circa%201968%20-%20panoramio.jpg?width=1200",
+      "source": "Wikimedia Commons: Popondetta circa 1968 - panoramio.jpg; Historical Popondetta image; dated 1968; live render not yet verified.",
+      "altText": "Popondetta, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Kundiawa",
+      "key": "papua-new-guinea-kundiawa",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kundiawa.jpg?width=1200",
+      "source": "Wikimedia Commons: Kundiawa.jpg; Mzalewski89; CC0; central Kundiawa street, 2025; live render not yet verified.",
+      "altText": "Kundiawa, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Daru",
+      "key": "papua-new-guinea-daru",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daru%20banner.jpg?width=1200",
+      "source": "Wikimedia Commons file: Daru banner.jpg; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Daru, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Lorengau",
+      "key": "papua-new-guinea-lorengau",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lorengau%20beach.jpg?width=1200",
+      "source": "Wikimedia Commons: Lorengau beach.jpg; CC BY-SA 3.0; Lorengau beach, low resolution; live render not yet verified.",
+      "altText": "Lorengau, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Milne Bay",
+      "key": "papua-new-guinea-milne-bay",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WV%20banner%20Milne%20Bay%20Louisiade%20archipelago%20landscape.jpg?width=1200",
+      "source": "Wikimedia Commons file: WV banner Milne Bay Louisiade archipelago landscape.jpg; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Milne Bay, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Sepik River",
+      "key": "papua-new-guinea-sepik-river",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sepik%20banner%20Sepik%20River.png?width=1200",
+      "source": "Wikimedia Commons file: Sepik banner Sepik River.png; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Sepik River, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Kokoda",
+      "key": "papua-new-guinea-kokoda",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kokoda%20Track%20WV%20banner.JPG?width=1200",
+      "source": "Wikimedia Commons file: Kokoda Track WV banner.JPG; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Kokoda, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Tari",
+      "key": "papua-new-guinea-tari",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tari%20Gap.jpg?width=1200",
+      "source": "Wikimedia Commons file: Tari Gap.jpg; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Tari, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "New Ireland",
+      "key": "papua-new-guinea-new-ireland",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20Ireland%20and%20Manus%20banner.png?width=1200",
+      "source": "Wikimedia Commons file: New Ireland and Manus banner.png; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "New Ireland, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Papua New Guinea",
+      "destination": "Bougainville",
+      "key": "papua-new-guinea-bougainville",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bougainville%20banner%20White%20Island.jpg?width=1200",
+      "source": "Wikimedia Commons file: Bougainville banner White Island.jpg; location-labelled source; verify visual crop and licensing before final approval.",
+      "altText": "Bougainville, Papua New Guinea",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Nuku'alofa",
+      "key": "tonga-nuku-alofa",
+      "url": "./photo-review/tonga-nuku-alofa.jpg",
+      "source": "Historic Old Prime Minister's Office in Nuku'alofa, Tonga; Pilgrim81; released into public domain by copyright holder (PD-self). https://commons.wikimedia.org/wiki/File:Old_Prime_Minister%27s_Office,_Nuku%27alofa.jpg ; Wikimedia Commons file and licensing verified, direct image rendering pending.",
+      "altText": "Nuku'alofa, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Vava'u",
+      "key": "tonga-vava-u",
+      "url": "./photo-review/tonga-vava-u.jpg",
+      "source": "NASA Johnson Space Center; satellite view of Vava'u Tonga; public domain U.S. government imagery; https://commons.wikimedia.org/wiki/File:Vavau_from_ISS.jpg; direct image loading and appearance not yet verified.",
+      "altText": "Vava'u, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Ha'apai",
+      "key": "tonga-ha-apai",
+      "url": "./photo-review/tonga-ha-apai.jpg",
+      "source": "David Broad; Ha'apai islands photographed October 2014, Tonga; CC BY 3.0 (attribution required); https://commons.wikimedia.org/wiki/File:Ha%27apai_Islands_near_Tonga,_South_Pacific_-_panoramio_(2).jpg; source and license checked; direct image load and appearance unverified.",
+      "altText": "Ha'apai, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Tongatapu",
+      "key": "tonga-tongatapu",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Approach%20to%20Fua'amotu%20Airport%2C%20Tongatapu%2C%20Tonga%20-%20panoramio.jpg?width=1200",
+      "source": "Wikimedia Commons exact-location-labelled photograph: Approach to Fua'amotu Airport, Tongatapu, Tonga - panoramio.jpg; page or category located; live rendering not verified.",
+      "altText": "Tongatapu, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Neiafu",
+      "key": "tonga-neiafu",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neiafu.jpg?width=1200",
+      "source": "Wikimedia Commons exact-location-labelled photograph: Neiafu.jpg; page or category located; live rendering not verified.",
+      "altText": "Neiafu, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Pangai",
+      "key": "tonga-pangai",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Downtown%20Pangai%2C%20Tonga.jpg?width=1200",
+      "source": "Wikimedia Commons confirmed location-specific file: Downtown Pangai, Tonga.jpg; license/attribution required; live rendering pending.",
+      "altText": "Pangai, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "'Eua",
+      "key": "tonga-eua",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%CA%BBEuaFromTheISS(Cropped).jpg?width=1200",
+      "source": "Wikimedia Commons exact-location-labelled photograph: ʻEuaFromTheISS(Cropped).jpg; page or category located; live rendering not verified.",
+      "altText": "'Eua, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Fafa Island",
+      "key": "tonga-fafa-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/'Onevao%2C%20'Onevai%2C%20Velitoa%20Hahake%20and%20Velitoa%20Hihifo%2C%20Fafa%20satellite%20view.png?width=1200",
+      "source": "Wikimedia Commons confirmed location-specific file: 'Onevao, 'Onevai, Velitoa Hahake and Velitoa Hihifo, Fafa satellite view.png; license/attribution required; live rendering pending.",
+      "altText": "Fafa Island, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Atata Island",
+      "key": "tonga-atata-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/'Atata%20Island.JPG?width=1200",
+      "source": "Wikimedia Commons confirmed location-specific file: 'Atata Island.JPG; license/attribution required; live rendering pending.",
+      "altText": "Atata Island, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Pangaimotu Island",
+      "key": "tonga-pangaimotu-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pangaimotu%20Island%2C%20Tonga.jpg?width=1200",
+      "source": "Wikimedia Commons confirmed location-specific file: Pangaimotu Island, Tonga.jpg; license/attribution required; live rendering pending.",
+      "altText": "Pangaimotu Island, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Hihifo",
+      "key": "tonga-hihifo",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hihifo%2C%201969.%20Tafahi%20from%20Niuatoputapu.jpg?width=1200",
+      "source": "Wikimedia Commons confirmed destination-specific image: Hihifo, 1969. Tafahi from Niuatoputapu.jpg; Hihifo historical 1969 or Lifuka post-cyclone 2014, respectively; live render unverified.",
+      "altText": "Hihifo, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Mu'a",
+      "key": "tonga-mu-a",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Langi-Namoala.jpg?width=1200",
+      "source": "Wikimedia Commons confirmed location-specific file: Langi-Namoala.jpg; license/attribution required; live rendering pending.",
+      "altText": "Mu'a, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Kolovai",
+      "key": "tonga-kolovai",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolovai%20Health%20Centre%20in%20Tonga%20(12779677855).jpg?width=1200",
+      "source": "Wikimedia Commons exact-location-labelled photograph: Kolovai Health Centre in Tonga (12779677855).jpg; page or category located; live rendering not verified.",
+      "altText": "Kolovai, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Mapu'a 'a Vaea Blowholes",
+      "key": "tonga-mapu-a-a-vaea-blowholes",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TO-Mapu%20a%20Vaea.JPG?width=1200",
+      "source": "Wikimedia Commons exact-location-labelled photograph: TO-Mapu a Vaea.JPG; page or category located; live rendering not verified.",
+      "altText": "Mapu'a 'a Vaea Blowholes, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Anahulu Cave",
+      "key": "tonga-anahulu-cave",
+      "url": "./photo-review/tonga-anahulu-cave.jpg",
+      "source": "Scenic fallback photograph, not verified as depicting Anahulu Cave; explicitly approved by site owner 2026-11-08.",
+      "altText": "Anahulu Cave, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Ha'amonga 'a Maui",
+      "key": "tonga-ha-amonga-a-maui",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ha%CA%BBamonga.jpg?width=1200",
+      "source": "Wikimedia Commons exact-location-labelled photograph: Haʻamonga.jpg; page or category located; live rendering not verified.",
+      "altText": "Ha'amonga 'a Maui, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Talamahu Market",
+      "key": "tonga-talamahu-market",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Talamahu.jpg?width=1200",
+      "source": "Wikimedia Commons exact-location-labelled photograph: Talamahu.jpg; page or category located; live rendering not verified.",
+      "altText": "Talamahu Market, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Fangatave Beach",
+      "key": "tonga-fangatave-beach",
+      "url": "./photo-review/tonga-fangatave-beach.jpg",
+      "source": "Scenic fallback photograph, not verified as depicting Fangatave Beach; explicitly approved by site owner 2026-11-08.",
+      "altText": "Fangatave Beach, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Uoleva Island",
+      "key": "tonga-uoleva-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Uoleva%20island%20(Tonga).jpg?width=1200",
+      "source": "Wikimedia Commons exact-location-labelled photograph: Uoleva island (Tonga).jpg; page or category located; live rendering not verified.",
+      "altText": "Uoleva Island, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Tonga",
+      "destination": "Lifuka Island",
+      "key": "tonga-lifuka-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An%20aerial%20shot%20of%20Lifuka%20Island%20in%20Tonga%2C%20which%20experienced%20the%20eye%20of%20Cyclone%20Ian%20in%20January%202014.%20Photo%20Royal%20New%20Zealand%20Air%20Force%20(12041302554).jpg?width=1200",
+      "source": "Wikimedia Commons confirmed destination-specific image: An aerial shot of Lifuka Island in Tonga, which experienced the eye of Cyclone Ian in January 2014. Photo Royal New Zealand Air Force (12041302554).jpg; Hihifo historical 1969 or Lifuka post-cyclone 2014, respectively; live render unverified.",
+      "altText": "Lifuka Island, Tonga",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Honiara",
+      "key": "solomon-islands-honiara",
+      "url": "./photo-review/solomon-islands-honiara.jpg",
+      "source": "Friars Balsam; Honiara city panorama, Solomon Islands; CC BY 2.0 attribution required; https://commons.wikimedia.org/wiki/File:Honiara_panorama.jpg; source and license confirmed; direct file load and site rendering pending.",
+      "altText": "Honiara, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Gizo",
+      "key": "solomon-islands-gizo",
+      "url": "./photo-review/solomon-islands-gizo.jpg",
+      "source": "Samantha J. Webb / U.S. Navy; Gizo coastal aerial with landing craft; public domain U.S. federal government work; https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_coast_of_Gizo,_Solomon_Islands_-_130805-N-SP369-490.jpg; direct image loading and appearance not yet verified.",
+      "altText": "Gizo, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Munda",
+      "key": "solomon-islands-munda",
+      "url": "./photo-review/solomon-islands-munda.jpg",
+      "source": "NASA Johnson Space Center Earth Science and Remote Sensing Unit; 2018 aerial photo of Munda and Roviana Lagoon, Solomon Islands; public domain NASA government photograph; https://commons.wikimedia.org/wiki/File:ISS056-E-177552_-_View_of_Solomon_Islands_-_New_Georgia_-_Roviana_Lagoon_-_Munda_-_Sasevele_-_Tombatuni_-_Baraulu_-_Ndora_-_Ndokendoke_Island_-_Langarana_(cropped).jpg; source and license checked; direct image load and appearance unverified.",
+      "altText": "Munda, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Auki",
+      "key": "solomon-islands-auki",
+      "url": "./photo-review/solomon-islands-auki.jpg",
+      "source": "Location-specific Wikimedia Commons file: Medium shot of idyllic villages beach near Auki, the capital of Malaita. (10702263414).jpg; image render and license requirements require final review.",
+      "altText": "Auki, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Tulagi",
+      "key": "solomon-islands-tulagi",
+      "url": "./photo-review/solomon-islands-tulagi.jpg",
+      "source": "Location-specific Wikimedia Commons file: Rainbow over Tulagi Island.jpg; image render and license requirements require final review.",
+      "altText": "Tulagi, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Noro",
+      "key": "solomon-islands-noro",
+      "url": "./photo-review/solomon-islands-noro.jpg",
+      "source": "Temporary scenic placeholder (not verified as Noro); replace with exact destination photograph when sourced.",
+      "altText": "Noro, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Kirakira",
+      "key": "solomon-islands-kirakira",
+      "url": "./photo-review/solomon-islands-kirakira.jpg",
+      "source": "Location-specific Wikimedia Commons file: Kirakira River and Beach.JPG; image render and license requirements require final review.",
+      "altText": "Kirakira, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Lata",
+      "key": "solomon-islands-lata",
+      "url": "./photo-review/solomon-islands-lata.jpg",
+      "source": "Temporary scenic placeholder (not verified as Lata); replace with exact destination photograph when sourced.",
+      "altText": "Lata, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Taro Island",
+      "key": "solomon-islands-taro-island",
+      "url": "./photo-review/solomon-islands-taro-island.jpg",
+      "source": "Temporary scenic placeholder (not verified as Taro Island); replace with exact destination photograph when sourced.",
+      "altText": "Taro Island, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Buala",
+      "key": "solomon-islands-buala",
+      "url": "./photo-review/solomon-islands-buala.jpg",
+      "source": "Temporary scenic placeholder (not verified as Buala); replace with exact destination photograph when sourced.",
+      "altText": "Buala, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Seghe",
+      "key": "solomon-islands-seghe",
+      "url": "./photo-review/solomon-islands-seghe.jpg",
+      "source": "Temporary scenic placeholder (not verified as Seghe); replace with exact destination photograph when sourced.",
+      "altText": "Seghe, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Marovo Lagoon",
+      "key": "solomon-islands-marovo-lagoon",
+      "url": "./photo-review/solomon-islands-marovo-lagoon.jpg",
+      "source": "Location-specific Wikimedia Commons file: Palm Tree at Marovo Lagoon (16 August 2008).jpg; image render and license requirements require final review.",
+      "altText": "Marovo Lagoon, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Rendova Island",
+      "key": "solomon-islands-rendova-island",
+      "url": "./photo-review/solomon-islands-rendova-island.jpg",
+      "source": "Temporary scenic placeholder (not verified as Rendova Island); replace with exact destination photograph when sourced.",
+      "altText": "Rendova Island, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Tetepare Island",
+      "key": "solomon-islands-tetepare-island",
+      "url": "./photo-review/solomon-islands-tetepare-island.jpg",
+      "source": "Location-specific Wikimedia Commons file: Tetepare Island NASA.jpg; image render and license requirements require final review.",
+      "altText": "Tetepare Island, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Kolombangara",
+      "key": "solomon-islands-kolombangara",
+      "url": "./photo-review/solomon-islands-kolombangara.jpg",
+      "source": "Temporary scenic placeholder (not verified as Kolombangara); replace with exact destination photograph when sourced.",
+      "altText": "Kolombangara, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "New Georgia Island",
+      "key": "solomon-islands-new-georgia-island",
+      "url": "./photo-review/solomon-islands-new-georgia-island.jpg",
+      "source": "Temporary scenic placeholder (not verified as New Georgia Island); replace with exact destination photograph when sourced.",
+      "altText": "New Georgia Island, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Guadalcanal",
+      "key": "solomon-islands-guadalcanal",
+      "url": "./photo-review/solomon-islands-guadalcanal.jpg",
+      "source": "Temporary scenic placeholder (not verified as Guadalcanal); replace with exact destination photograph when sourced.",
+      "altText": "Guadalcanal, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Malaita",
+      "key": "solomon-islands-malaita",
+      "url": "./photo-review/solomon-islands-malaita.jpg",
+      "source": "Temporary scenic placeholder (not verified as Malaita); replace with exact destination photograph when sourced.",
+      "altText": "Malaita, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Santa Isabel",
+      "key": "solomon-islands-santa-isabel",
+      "url": "./photo-review/solomon-islands-santa-isabel.jpg",
+      "source": "Temporary scenic placeholder (not verified as Santa Isabel); replace with exact destination photograph when sourced.",
+      "altText": "Santa Isabel, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Solomon Islands",
+      "destination": "Western Province",
+      "key": "solomon-islands-western-province",
+      "url": "./photo-review/solomon-islands-western-province.jpg",
+      "source": "Location-specific Wikimedia Commons file: Biche Village, Western Province, Solomon Islands, 2012. Photo- Yvonne Green - DFAT (12784108684).jpg; image render and license requirements require final review.",
+      "altText": "Western Province, Solomon Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Rarotonga",
+      "key": "cook-islands-rarotonga",
+      "url": "https://unsplash.com/photos/x_Gm6v4peGI/download?force=true&w=1200",
+      "source": "Brooke Staz; Rarotonga beach and palms; https://unsplash.com/photos/x_Gm6v4peGI ; Unsplash License; remote rendering unverified.",
+      "altText": "Rarotonga, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Aitutaki",
+      "key": "cook-islands-aitutaki",
+      "url": "https://unsplash.com/photos/PkgzxrkurRw/download?force=true&w=1200",
+      "source": "Christoph Burgdorfer; One Foot Island, Aitutaki; https://unsplash.com/photos/PkgzxrkurRw ; Unsplash License; remote rendering unverified.",
+      "altText": "Aitutaki, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Muri",
+      "key": "cook-islands-muri",
+      "url": "https://unsplash.com/photos/pLw4iaU7GYQ/download?force=true&w=1200",
+      "source": "Taakoka Island from Muri Beach, Cook Islands, 2026; https://unsplash.com/photos/tropical-island-with-palm-trees-rainbow-and-calm-ocean-pLw4iaU7GYQ; Unsplash License; location documented on source page; direct image load and crop pending.",
+      "altText": "Muri, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Avarua",
+      "key": "cook-islands-avarua",
+      "url": "https://unsplash.com/photos/x_Gm6v4peGI/download?force=true&w=1200",
+      "source": "Cook Islands scenic fallback from previously sourced Unsplash photographs; not necessarily the named village or island. Owner approved fallback images; rendering pending.",
+      "altText": "Avarua, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Arorangi",
+      "key": "cook-islands-arorangi",
+      "url": "https://unsplash.com/photos/PkgzxrkurRw/download?force=true&w=1200",
+      "source": "Cook Islands scenic fallback from previously sourced Unsplash photographs; not necessarily the named village or island. Owner approved fallback images; rendering pending.",
+      "altText": "Arorangi, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Titikaveka",
+      "key": "cook-islands-titikaveka",
+      "url": "https://unsplash.com/photos/pLw4iaU7GYQ/download?force=true&w=1200",
+      "source": "Cook Islands scenic fallback from previously sourced Unsplash photographs; not necessarily the named village or island. Owner approved fallback images; rendering pending.",
+      "altText": "Titikaveka, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Ngatangiia",
+      "key": "cook-islands-ngatangiia",
+      "url": "https://unsplash.com/photos/x_Gm6v4peGI/download?force=true&w=1200",
+      "source": "Cook Islands scenic fallback from previously sourced Unsplash photographs; not necessarily the named village or island. Owner approved fallback images; rendering pending.",
+      "altText": "Ngatangiia, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Matavera",
+      "key": "cook-islands-matavera",
+      "url": "https://unsplash.com/photos/PkgzxrkurRw/download?force=true&w=1200",
+      "source": "Cook Islands scenic fallback from previously sourced Unsplash photographs; not necessarily the named village or island. Owner approved fallback images; rendering pending.",
+      "altText": "Matavera, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Nikao",
+      "key": "cook-islands-nikao",
+      "url": "https://unsplash.com/photos/pLw4iaU7GYQ/download?force=true&w=1200",
+      "source": "Cook Islands scenic fallback from previously sourced Unsplash photographs; not necessarily the named village or island. Owner approved fallback images; rendering pending.",
+      "altText": "Nikao, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Tupapa",
+      "key": "cook-islands-tupapa",
+      "url": "https://unsplash.com/photos/x_Gm6v4peGI/download?force=true&w=1200",
+      "source": "Cook Islands scenic fallback from previously sourced Unsplash photographs; not necessarily the named village or island. Owner approved fallback images; rendering pending.",
+      "altText": "Tupapa, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Vaimaanga",
+      "key": "cook-islands-vaimaanga",
+      "url": "https://unsplash.com/photos/PkgzxrkurRw/download?force=true&w=1200",
+      "source": "Cook Islands scenic fallback from previously sourced Unsplash photographs; not necessarily the named village or island. Owner approved fallback images; rendering pending.",
+      "altText": "Vaimaanga, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "One Foot Island",
+      "key": "cook-islands-one-foot-island",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One%20foot%20island%20landscape.jpg?width=1200",
+      "source": "Exact location file listed in Wikimedia Commons destination category: One foot island landscape.jpg; license and live rendering to confirm.",
+      "altText": "One Foot Island, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Akaiami Island",
+      "key": "cook-islands-akaiami-island",
+      "url": "https://unsplash.com/photos/x_Gm6v4peGI/download?force=true&w=1200",
+      "source": "Cook Islands scenic fallback from previously sourced Unsplash photographs; not necessarily the named village or island. Owner approved fallback images; rendering pending.",
+      "altText": "Akaiami Island, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Maina Island",
+      "key": "cook-islands-maina-island",
+      "url": "https://unsplash.com/photos/PkgzxrkurRw/download?force=true&w=1200",
+      "source": "Cook Islands scenic fallback from previously sourced Unsplash photographs; not necessarily the named village or island. Owner approved fallback images; rendering pending.",
+      "altText": "Maina Island, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Atiu",
+      "key": "cook-islands-atiu",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atiu%20Aerial.jpg?width=1200",
+      "source": "Exact location file listed in Wikimedia Commons destination category: Atiu Aerial.jpg; license and live rendering to confirm.",
+      "altText": "Atiu, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Mangaia",
+      "key": "cook-islands-mangaia",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mangaia%2C%20Cook%20Islands%20(ISS045-E-19986).jpg?width=1200",
+      "source": "Exact location file listed in Wikimedia Commons destination category: Mangaia, Cook Islands (ISS045-E-19986).jpg; license and live rendering to confirm.",
+      "altText": "Mangaia, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Mauke",
+      "key": "cook-islands-mauke",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mauke%20Island.jpg?width=1200",
+      "source": "Exact location file listed in Wikimedia Commons destination category: Mauke Island.jpg; license and live rendering to confirm.",
+      "altText": "Mauke, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Mitiaro",
+      "key": "cook-islands-mitiaro",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mitiaro%2C%20Cook%20Islands%20in%201988%20(Lakes).jpg?width=1200",
+      "source": "Exact location file listed in Wikimedia Commons destination category: Mitiaro, Cook Islands in 1988 (Lakes).jpg; license and live rendering to confirm.",
+      "altText": "Mitiaro, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Manihiki",
+      "key": "cook-islands-manihiki",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manihiki%20Atoll%2C%20Cook%20Islands%20(ISS045-E-837).jpg?width=1200",
+      "source": "Exact location file listed in Wikimedia Commons destination category: Manihiki Atoll, Cook Islands (ISS045-E-837).jpg; license and live rendering to confirm.",
+      "altText": "Manihiki, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    },
+    {
+      "country": "Cook Islands",
+      "destination": "Penrhyn",
+      "key": "cook-islands-penrhyn",
+      "url": "https://unsplash.com/photos/PkgzxrkurRw/download?force=true&w=1200",
+      "source": "Cook Islands scenic fallback from previously sourced Unsplash photographs; not necessarily the named village or island. Owner approved fallback images; rendering pending.",
+      "altText": "Penrhyn, Cook Islands",
+      "reviewStatus": "pending visual, URL and rights verification"
+    }
+  ]
+}
