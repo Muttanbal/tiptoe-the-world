@@ -2471,9 +2471,9 @@
       "key": "new-zealand-doubtful-sound",
       "city": "Doubtful Sound",
       "country": "New Zealand",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doubtful%20Sound.JPG?width=1200",
-      "status": "source-location-and-license-confirmed-render-pending",
-      "source": "Wikimedia Commons File:Doubtful Sound.JPG; creator Kiwi05; file page and location checked; live image rendering not yet verified"
+      "url": "./images/oceania/new-zealand/doubtful-sound.jpg",
+      "status": "candidate-needs-live-render-verification",
+      "source": "User-uploaded replacement photograph; commercial reuse permission and live rendering not yet verified."
     },
     {
       "key": "new-zealand-dunedin",
