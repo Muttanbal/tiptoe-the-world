@@ -862,7 +862,7 @@
           (dest) => `
         <article class="editorial-card group rounded-3xl bg-cream border border-stoneLine overflow-hidden flex flex-col">
           <a href="${dest.gygSearchUrl}" target="_blank" rel="noopener noreferrer sponsored" aria-label="Explore ${dest.name} experiences on GetYourGuide" class="block relative h-60 overflow-hidden bg-sand focus-visible:ring-4 focus-visible:ring-terracotta">
-            <img
+            <img loading="lazy" decoding="async"
               src="${dest.image}"
               onerror="this.onerror=null;this.src='https://placehold.co/800x600/5C7365/FAF8F5?text=${encodeURIComponent(dest.name)}';"
               alt="${dest.name}, ${dest.country}"
@@ -961,7 +961,7 @@
           (exp) => `
         <article class="editorial-card rounded-3xl bg-cream border border-stoneLine overflow-hidden flex flex-col">
           <div class="relative h-52 overflow-hidden bg-sand">
-            <img
+            <img loading="lazy" decoding="async"
               src="${exp.image}"
               onerror="this.onerror=null;this.src='https://placehold.co/800x500/1E2421/FAF8F5?text=Curated+Experience';"
               alt="${exp.title}"
@@ -1024,7 +1024,7 @@
           (art) => `
         <article class="rounded-3xl bg-cream/5 border border-cream/15 overflow-hidden flex flex-col hover:border-cream/35 transition-colors">
           <div class="h-52 overflow-hidden relative">
-            <img
+            <img loading="lazy" decoding="async"
               src="${art.image}"
               onerror="this.onerror=null;this.src='https://placehold.co/800x500/2B332F/FAF8F5?text=Travel+Journal';"
               alt="${art.title}"
@@ -1101,7 +1101,7 @@
       if (!dest) return;
 
       modalContent.innerHTML = `
-        <img src="${dest.image}" alt="${dest.name}" class="w-full h-56 object-cover rounded-2xl mb-6" />
+        <img loading="lazy" decoding="async" src="${dest.image}" alt="${dest.name}, ${dest.country}" class="w-full h-56 object-cover rounded-2xl mb-6" />
         <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">${dest.continent} • ${dest.country}</span>
         <h2 class="font-editorial text-3xl text-forest mt-1 mb-3">${dest.name}</h2>
         <p class="text-forest/80 text-base leading-relaxed mb-6">${dest.overview}</p>
@@ -1131,7 +1131,7 @@
       modalContent.innerHTML = `
         <span class="inline-block px-3 py-1 rounded-full bg-sand text-terracotta text-xs font-semibold mb-3">${art.format} • ${art.readTime}</span>
         <h2 class="font-editorial text-2xl sm:text-3xl text-forest leading-tight mb-5">${art.title}</h2>
-        <img src="${art.image}" alt="${art.title}" class="w-full h-56 object-cover rounded-2xl mb-6" />
+        <img loading="lazy" decoding="async" src="${art.image}" alt="${art.title}" class="w-full h-56 object-cover rounded-2xl mb-6" />
         <div class="space-y-4 text-forest/85 text-base leading-relaxed">
           ${art.body.map((p) => `<p>${p}</p>`).join('')}
         </div>
