@@ -133,17 +133,21 @@
       "key": "australia-sydney",
       "city": "Sydney",
       "country": "Australia",
-      "url": "https://unsplash.com/photos/qG2qPRyqPaQ/download?force=true&w=1200",
-      "status": "candidate-needs-visual-verification",
-      "source": "Unsplash; location and subject described on source page; live image rendering not yet checked"
+      "url": "./images/oceania/australia/designnprint-sydney-352492_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://unsplash.com/photos/qG2qPRyqPaQ/download?force=true&w=1200",
+      "altText": "Sydney, Australia"
     },
     {
       "key": "australia-melbourne",
       "city": "Melbourne",
       "country": "Australia",
-      "url": "https://unsplash.com/photos/_gfGS2ywGx8/download?force=true&w=1200",
-      "status": "candidate-needs-visual-verification",
-      "source": "Unsplash; location and subject described on source page; live image rendering not yet checked"
+      "url": "./images/oceania/australia/justalf-melbourne-2986345_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://unsplash.com/photos/_gfGS2ywGx8/download?force=true&w=1200",
+      "altText": "Melbourne, Australia"
     },
     {
       "key": "australia-brisbane",
@@ -151,7 +155,8 @@
       "country": "Australia",
       "url": "https://unsplash.com/photos/si5PIMWsFhE/download?force=true&w=1200",
       "status": "candidate-needs-visual-verification",
-      "source": "Unsplash; location and subject described on source page; live image rendering not yet checked"
+      "source": "Unsplash; location and subject described on source page; live image rendering not yet checked",
+      "altText": "Brisbane, Australia"
     },
     {
       "key": "canada-toronto",
@@ -2719,81 +2724,101 @@
       "key": "australia-perth",
       "city": "Perth",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Perth%20skyline%20from%20Kings%20Park.jpg?width=1200",
-      "status": "source-location-and-license-confirmed-render-pending",
-      "source": "Wikimedia Commons file indexed and location checked: File:Perth skyline from Kings Park.jpg; live rendering pending"
+      "url": "./photo-review/australia-perth.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "Existing repository review photograph; visual and rights review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Perth%20skyline%20from%20Kings%20Park.jpg?width=1200",
+      "altText": "Perth, Australia"
     },
     {
       "key": "australia-adelaide",
       "city": "Adelaide",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adelaide%202022%20Skyline.jpg?width=1200",
-      "status": "source-location-and-license-confirmed-render-pending",
-      "source": "Wikimedia Commons file indexed and location checked: File:Adelaide 2022 Skyline.jpg; live rendering pending"
+      "url": "./photo-review/australia-adelaide.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "Existing repository review photograph; visual and rights review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adelaide%202022%20Skyline.jpg?width=1200",
+      "altText": "Adelaide, Australia"
     },
     {
       "key": "australia-canberra",
       "city": "Canberra",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AUS%20Canberra%2C%20Central%2C%20Parliament%20House%20001.jpg?width=1200",
-      "status": "source-location-and-license-confirmed-render-pending",
-      "source": "Wikimedia Commons file indexed and location checked: File:AUS Canberra, Central, Parliament House 001.jpg; live rendering pending"
+      "url": "./images/oceania/australia/designnprint-australia-canberra-4560441_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AUS%20Canberra%2C%20Central%2C%20Parliament%20House%20001.jpg?width=1200",
+      "altText": "Canberra, Australia"
     },
     {
       "key": "australia-gold-coast",
       "city": "Gold Coast",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gold%20Coast%20skyline.jpg?width=1200",
-      "status": "source-location-and-license-confirmed-render-pending",
-      "source": "Wikimedia Commons file indexed and location checked: File:Gold Coast skyline.jpg; live rendering pending"
+      "url": "./images/oceania/australia/sandid-gold-coast-5400353_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gold%20Coast%20skyline.jpg?width=1200",
+      "altText": "Gold Coast, Australia"
     },
     {
       "key": "australia-sunshine-coast",
       "city": "Sunshine Coast",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20panorama%20of%20Mooloolaba%20(cropped).jpg?width=1200",
-      "status": "source-location-and-license-confirmed-render-pending",
-      "source": "Wikimedia Commons file indexed and location checked: File:Aerial panorama of Mooloolaba (cropped).jpg; live rendering pending"
+      "url": "./photo-review/australia-sunshine-coast.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "Existing repository review photograph; visual and rights review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20panorama%20of%20Mooloolaba%20(cropped).jpg?width=1200",
+      "altText": "Sunshine Coast, Australia"
     },
     {
       "key": "australia-cairns",
       "city": "Cairns",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AU-cairns-esplanade.jpg?width=1200",
-      "status": "source-location-and-license-confirmed-render-pending",
-      "source": "Wikimedia Commons file indexed and location checked: File:AU-cairns-esplanade.jpg; live rendering pending"
+      "url": "./photo-review/australia-cairns.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "Existing repository review photograph; visual and rights review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AU-cairns-esplanade.jpg?width=1200",
+      "altText": "Cairns, Australia"
     },
     {
       "key": "australia-port-douglas",
       "city": "Port Douglas",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Four%20Mile%20Beach%20from%20Flagstaff%20Hill.jpg?width=1200",
-      "status": "source-location-and-license-confirmed-render-pending",
-      "source": "Wikimedia Commons file indexed and location checked: File:Four Mile Beach from Flagstaff Hill.jpg; live rendering pending"
+      "url": "./photo-review/australia-port-douglas.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "Existing repository review photograph; visual and rights review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Four%20Mile%20Beach%20from%20Flagstaff%20Hill.jpg?width=1200",
+      "altText": "Port Douglas, Australia"
     },
     {
       "key": "australia-townsville",
       "city": "Townsville",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Townsville%20Boardwalk%20and%20Skyline.jpg?width=1200",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Wikimedia Commons exact file title found in search result or category: File:Townsville Boardwalk and Skyline.jpg; live render not tested"
+      "url": "./images/oceania/australia/bangkokflame-townsville-2720612_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Townsville%20Boardwalk%20and%20Skyline.jpg?width=1200",
+      "altText": "Townsville, Australia"
     },
     {
       "key": "australia-airlie-beach",
       "city": "Airlie Beach",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Airlie%20Beach%20is%20a%20coastal%20locality%20and%20resort%20town%20in%20the%20Whitsunday%20Region%20of%20Queensland%2C%20Australia.jpg?width=1200",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Wikimedia Commons exact file title found in search result or category: File:Airlie Beach is a coastal locality and resort town in the Whitsunday Region of Queensland, Australia.jpg; live render not tested"
+      "url": "./photo-review/australia-airlie-beach.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "Existing repository review photograph; visual and rights review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Airlie%20Beach%20is%20a%20coastal%20locality%20and%20resort%20town%20in%20the%20Whitsunday%20Region%20of%20Queensland%2C%20Australia.jpg?width=1200",
+      "altText": "Airlie Beach, Australia"
     },
     {
       "key": "australia-whitsunday-islands",
       "city": "Whitsunday Islands",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitehaven%20Beach%2C%20Whitsunday%20Islands%20National%20Park.jpg?width=1200",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Wikimedia Commons exact file title found in search result or category: File:Whitehaven Beach, Whitsunday Islands National Park.jpg; live render not tested"
+      "url": "./images/oceania/australia/eddyduck-whitsundays-australia-979934_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitehaven%20Beach%2C%20Whitsunday%20Islands%20National%20Park.jpg?width=1200",
+      "altText": "Whitsunday Islands, Australia"
     },
     {
       "key": "australia-hamilton-island",
@@ -2801,7 +2826,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamilton%20Island%2C%20Queensland.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Wikimedia Commons exact file title found in search result or category: File:Hamilton Island, Queensland.jpg; live render not tested"
+      "source": "Wikimedia Commons exact file title found in search result or category: File:Hamilton Island, Queensland.jpg; live render not tested",
+      "altText": "Hamilton Island, Australia"
     },
     {
       "key": "australia-mackay",
@@ -2809,15 +2835,18 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20over%20Mackay%2C%202009.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Wikimedia Commons exact file title found in search result or category: File:Aerial view over Mackay, 2009.jpg; live render not tested"
+      "source": "Wikimedia Commons exact file title found in search result or category: File:Aerial view over Mackay, 2009.jpg; live render not tested",
+      "altText": "Mackay, Australia"
     },
     {
       "key": "australia-rockhampton",
       "city": "Rockhampton",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rockhampton%201.jpg?width=1200",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Wikimedia Commons exact file title found in search result or category: File:Rockhampton 1.jpg; live render not tested"
+      "url": "./images/oceania/australia/joshua_willson-rockhampton-753857_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rockhampton%201.jpg?width=1200",
+      "altText": "Rockhampton, Australia"
     },
     {
       "key": "australia-bundaberg",
@@ -2825,7 +2854,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundaberg%20Central%20QLD%204670%2C%20Australia%20-%20panoramio.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Wikimedia Commons exact file title found in search result or category: File:Bundaberg Central QLD 4670, Australia - panoramio.jpg; live render not tested"
+      "source": "Wikimedia Commons exact file title found in search result or category: File:Bundaberg Central QLD 4670, Australia - panoramio.jpg; live render not tested",
+      "altText": "Bundaberg, Australia"
     },
     {
       "key": "australia-hervey-bay",
@@ -2833,15 +2863,18 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hervey%20Bay%20beach.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Wikimedia Commons exact file title found in search result or category: File:Hervey Bay beach.jpg; live render not tested"
+      "source": "Wikimedia Commons exact file title found in search result or category: File:Hervey Bay beach.jpg; live render not tested",
+      "altText": "Hervey Bay, Australia"
     },
     {
       "key": "australia-noosa",
       "city": "Noosa",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noosa%20Heads%20beach.jpg?width=1200",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Provisional Wikimedia Commons filename candidate: Noosa Heads beach.jpg; existence, licensing and live rendering not yet verified"
+      "url": "./images/oceania/australia/collectingpixels-noosa-national-park-528977_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Noosa%20Heads%20beach.jpg?width=1200",
+      "altText": "Noosa, Australia"
     },
     {
       "key": "australia-byron-bay",
@@ -2849,7 +2882,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cape%20Byron%20Lighthouse.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Provisional Wikimedia Commons filename candidate: Cape Byron Lighthouse.jpg; existence, licensing and live rendering not yet verified"
+      "source": "Provisional Wikimedia Commons filename candidate: Cape Byron Lighthouse.jpg; existence, licensing and live rendering not yet verified",
+      "altText": "Byron Bay, Australia"
     },
     {
       "key": "australia-coffs-harbour",
@@ -2857,23 +2891,28 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coffs%20Harbour%20Skyline.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Existing Wikimedia Commons file located: File:Coffs Harbour Skyline.jpg; location checked; image display on Tiptoe not yet verified"
+      "source": "Existing Wikimedia Commons file located: File:Coffs Harbour Skyline.jpg; location checked; image display on Tiptoe not yet verified",
+      "altText": "Coffs Harbour, Australia"
     },
     {
       "key": "australia-port-macquarie",
       "city": "Port Macquarie",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Port%20Macquarie%20Town%20Beach%20pano.jpg?width=1200",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Port Macquarie category; Commons file listing located; live rendering pending"
+      "url": "./images/oceania/australia/17933597-tacking-point-lighthouse-6610035_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Port%20Macquarie%20Town%20Beach%20pano.jpg?width=1200",
+      "altText": "Port Macquarie, Australia"
     },
     {
       "key": "australia-newcastle",
       "city": "Newcastle",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Newcastle%20Harbour%20and%20City.jpg?width=1200",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Newcastle harbour category; Commons file listing located; live rendering pending"
+      "url": "./images/oceania/australia/philipbarrington-newcastle-beach-870178_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Newcastle%20Harbour%20and%20City.jpg?width=1200",
+      "altText": "Newcastle, Australia"
     },
     {
       "key": "australia-blue-mountains",
@@ -2881,23 +2920,28 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Three%20Sisters%2C%20Blue%20Mountains%20(3).jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Three Sisters category; Commons file listing located; live rendering pending"
+      "source": "Three Sisters category; Commons file listing located; live rendering pending",
+      "altText": "Blue Mountains, Australia"
     },
     {
       "key": "australia-wollongong",
       "city": "Wollongong",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020-06-06%20Wollongong%20Beach.jpg?width=1200",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Wollongong category; Commons file listing located; live rendering pending"
+      "url": "./images/oceania/australia/cleverlink-wollongong-1817690_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2020-06-06%20Wollongong%20Beach.jpg?width=1200",
+      "altText": "Wollongong, Australia"
     },
     {
       "key": "australia-jervis-bay",
       "city": "Jervis Bay",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyams%20Beach%20%26%20Booderee%20National%20Park.jpg?width=1200",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Jervis Bay Marine Park category; Commons file listing located; live rendering pending"
+      "url": "./images/oceania/australia/palinska-jervis-bay-5102841_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyams%20Beach%20%26%20Booderee%20National%20Park.jpg?width=1200",
+      "altText": "Jervis Bay, Australia"
     },
     {
       "key": "australia-hunter-valley",
@@ -2905,7 +2949,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hunter%20Valley%20View%20with%20vineyards.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Hunter Valley wine category; Commons file listing located; live rendering pending"
+      "source": "Hunter Valley wine category; Commons file listing located; live rendering pending",
+      "altText": "Hunter Valley, Australia"
     },
     {
       "key": "australia-ballarat",
@@ -2913,7 +2958,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ballarat%20Town%20Hall%20and%20Mount%20Warrenheip%20(33234766796).jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Ballarat category; Commons file listing located; live rendering pending"
+      "source": "Ballarat category; Commons file listing located; live rendering pending",
+      "altText": "Ballarat, Australia"
     },
     {
       "key": "australia-bendigo",
@@ -2921,7 +2967,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bendigo%20Cathedral.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Bendigo Cathedral category; Commons file listing located; live rendering pending"
+      "source": "Bendigo Cathedral category; Commons file listing located; live rendering pending",
+      "altText": "Bendigo, Australia"
     },
     {
       "key": "australia-geelong",
@@ -2929,7 +2976,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20perspective%20of%20Geelong%20(2).jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Geelong category; Commons file listing located; live rendering pending"
+      "source": "Geelong category; Commons file listing located; live rendering pending",
+      "altText": "Geelong, Australia"
     },
     {
       "key": "australia-great-ocean-road",
@@ -2937,7 +2985,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Twelve%20Apostles.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Existing Wikimedia Commons file located: File:The Twelve Apostles.jpg; location checked; image display on Tiptoe not yet verified"
+      "source": "Existing Wikimedia Commons file located: File:The Twelve Apostles.jpg; location checked; image display on Tiptoe not yet verified",
+      "altText": "Great Ocean Road, Australia"
     },
     {
       "key": "australia-phillip-island",
@@ -2945,7 +2994,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Australia%20-%20Phillip%20Island%20-%20Penguin%20(Eudyptula%20minor).jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Existing Wikimedia Commons file located: File:Australia - Phillip Island - Penguin (Eudyptula minor).jpg; location checked; image display on Tiptoe not yet verified"
+      "source": "Existing Wikimedia Commons file located: File:Australia - Phillip Island - Penguin (Eudyptula minor).jpg; location checked; image display on Tiptoe not yet verified",
+      "altText": "Phillip Island, Australia"
     },
     {
       "key": "australia-mornington-peninsula",
@@ -2953,7 +3003,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sorrento%20back%20beach.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Existing Wikimedia Commons file located: File:Sorrento back beach.jpg; location checked; image display on Tiptoe not yet verified"
+      "source": "Existing Wikimedia Commons file located: File:Sorrento back beach.jpg; location checked; image display on Tiptoe not yet verified",
+      "altText": "Mornington Peninsula, Australia"
     },
     {
       "key": "australia-hobart",
@@ -2961,7 +3012,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hobart%20waterfront.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Existing Wikimedia Commons file located: File:Hobart waterfront.jpg; location checked; image display on Tiptoe not yet verified"
+      "source": "Existing Wikimedia Commons file located: File:Hobart waterfront.jpg; location checked; image display on Tiptoe not yet verified",
+      "altText": "Hobart, Australia"
     },
     {
       "key": "australia-launceston",
@@ -2969,7 +3021,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cataract%20Gorge%2C%20Launceston.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Existing Wikimedia Commons file located: File:Cataract Gorge, Launceston.jpg; location checked; image display on Tiptoe not yet verified"
+      "source": "Existing Wikimedia Commons file located: File:Cataract Gorge, Launceston.jpg; location checked; image display on Tiptoe not yet verified",
+      "altText": "Launceston, Australia"
     },
     {
       "key": "australia-cradle-mountain",
@@ -2977,7 +3030,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cradle%20Mountain%2C%20Tasmania.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Existing Wikimedia Commons file located: File:Cradle Mountain, Tasmania.jpg; location checked; image display on Tiptoe not yet verified"
+      "source": "Existing Wikimedia Commons file located: File:Cradle Mountain, Tasmania.jpg; location checked; image display on Tiptoe not yet verified",
+      "altText": "Cradle Mountain, Australia"
     },
     {
       "key": "australia-freycinet-national-park",
@@ -2985,7 +3039,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wineglass%20Bay%2C%20Freycinet%20National%20Park.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Existing Wikimedia Commons file located: File:Wineglass Bay, Freycinet National Park.jpg; location checked; image display on Tiptoe not yet verified"
+      "source": "Existing Wikimedia Commons file located: File:Wineglass Bay, Freycinet National Park.jpg; location checked; image display on Tiptoe not yet verified",
+      "altText": "Freycinet National Park, Australia"
     },
     {
       "key": "australia-darwin",
@@ -2993,7 +3048,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Darwin%20skyline.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Existing Wikimedia Commons file located: File:Darwin skyline.jpg; location checked; image display on Tiptoe not yet verified"
+      "source": "Existing Wikimedia Commons file located: File:Darwin skyline.jpg; location checked; image display on Tiptoe not yet verified",
+      "altText": "Darwin, Australia"
     },
     {
       "key": "australia-kakadu-national-park",
@@ -3001,7 +3057,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ubirr%20Kakadu%20NT.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Existing Wikimedia Commons file located: File:Ubirr Kakadu NT.jpg; location checked; image display on Tiptoe not yet verified"
+      "source": "Existing Wikimedia Commons file located: File:Ubirr Kakadu NT.jpg; location checked; image display on Tiptoe not yet verified",
+      "altText": "Kakadu National Park, Australia"
     },
     {
       "key": "australia-alice-springs",
@@ -3009,15 +3066,18 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alice%20Springs%20banner%20Township%20and%20MacDonnell%20Ranges.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Existing Wikimedia Commons file located: File:Alice Springs banner Township and MacDonnell Ranges.jpg; location checked; image display on Tiptoe not yet verified"
+      "source": "Existing Wikimedia Commons file located: File:Alice Springs banner Township and MacDonnell Ranges.jpg; location checked; image display on Tiptoe not yet verified",
+      "altText": "Alice Springs, Australia"
     },
     {
       "key": "australia-uluru",
       "city": "Uluru",
       "country": "Australia",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Uluru%20NT.jpg?width=1200",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Exact file listed on Wikimedia Commons: File:Uluru NT.jpg; live rendering pending"
+      "url": "./images/oceania/australia/walesjacqueline-uluru-1076323_1920.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "User-uploaded Pixabay candidate; filename-based assignment; rights and visual review pending.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Uluru%20NT.jpg?width=1200",
+      "altText": "Uluru, Australia"
     },
     {
       "key": "australia-broome",
@@ -3025,7 +3085,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cable%20Beach%2C%20Broome%2C%202024.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Exact file listed on Wikimedia Commons: File:Cable Beach, Broome, 2024.jpg; live rendering pending"
+      "source": "Exact file listed on Wikimedia Commons: File:Cable Beach, Broome, 2024.jpg; live rendering pending",
+      "altText": "Broome, Australia"
     },
     {
       "key": "australia-exmouth",
@@ -3033,7 +3094,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exmouth%2C%20Australia%20(Unsplash).jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Exact file listed on Wikimedia Commons: File:Exmouth, Australia (Unsplash).jpg; live rendering pending"
+      "source": "Exact file listed on Wikimedia Commons: File:Exmouth, Australia (Unsplash).jpg; live rendering pending",
+      "altText": "Exmouth, Australia"
     },
     {
       "key": "australia-margaret-river",
@@ -3041,7 +3103,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/10%2020161018%20CLAIRAULT%20STREICKER%20-%20Clairault%20Vineyard.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Exact file listed on Wikimedia Commons: File:10 20161018 CLAIRAULT STREICKER - Clairault Vineyard.jpg; live rendering pending"
+      "source": "Exact file listed on Wikimedia Commons: File:10 20161018 CLAIRAULT STREICKER - Clairault Vineyard.jpg; live rendering pending",
+      "altText": "Margaret River, Australia"
     },
     {
       "key": "australia-albany",
@@ -3049,7 +3112,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albany%2C%20Western%20Australia%2C%20foreshore%20drone%20footage%2C%20October%202021.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Exact file listed on Wikimedia Commons: File:Albany, Western Australia, foreshore drone footage, October 2021.jpg; live rendering pending"
+      "source": "Exact file listed on Wikimedia Commons: File:Albany, Western Australia, foreshore drone footage, October 2021.jpg; live rendering pending",
+      "altText": "Albany, Australia"
     },
     {
       "key": "australia-rottnest-island",
@@ -3057,7 +3121,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rottnest%20Island%2C%20Western%20Australia.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Exact file listed on Wikimedia Commons: File:Rottnest Island, Western Australia.jpg; live rendering pending"
+      "source": "Exact file listed on Wikimedia Commons: File:Rottnest Island, Western Australia.jpg; live rendering pending",
+      "altText": "Rottnest Island, Australia"
     },
     {
       "key": "australia-kalgoorlie",
@@ -3065,7 +3130,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalgoorlie%20Town%20Hall%2C%202016.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Exact file listed on Wikimedia Commons: File:Kalgoorlie Town Hall, 2016.jpg; live rendering pending"
+      "source": "Exact file listed on Wikimedia Commons: File:Kalgoorlie Town Hall, 2016.jpg; live rendering pending",
+      "altText": "Kalgoorlie, Australia"
     },
     {
       "key": "australia-kununurra",
@@ -3073,7 +3139,8 @@
       "country": "Australia",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/00%202070%20Kununurra%20-%20Western%20Australia.jpg?width=1200",
       "status": "candidate-needs-live-render-verification",
-      "source": "Exact file listed on Wikimedia Commons: File:00 2070 Kununurra - Western Australia.jpg; live rendering pending"
+      "source": "Exact file listed on Wikimedia Commons: File:00 2070 Kununurra - Western Australia.jpg; live rendering pending",
+      "altText": "Kununurra, Australia"
     },
     {
       "key": "fiji-lautoka",
