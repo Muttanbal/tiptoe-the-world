@@ -865,7 +865,7 @@
         .map(
           (dest) => `
         <article class="editorial-card group rounded-3xl bg-cream border border-stoneLine overflow-hidden flex flex-col">
-          <div class="relative h-60 overflow-hidden bg-sand">
+          <a href="${dest.gygSearchUrl}" target="_blank" rel="noopener noreferrer sponsored" aria-label="Explore ${dest.name} experiences on GetYourGuide" class="block relative h-60 overflow-hidden bg-sand focus-visible:ring-4 focus-visible:ring-terracotta">
             <img
               src="${dest.image}"
               onerror="this.onerror=null;this.src='https://placehold.co/800x600/5C7365/FAF8F5?text=${encodeURIComponent(dest.name)}';"
@@ -882,20 +882,22 @@
                 Featured guide
               </span>
             </div>
-          </div>
+          </a>
 
           <div class="p-6 flex-1 flex flex-col justify-between">
             <div>
               <p class="text-xs font-semibold uppercase tracking-widest text-moss mb-1">${dest.country}</p>
               <h3 class="font-editorial text-2xl text-forest mb-2.5 group-hover:text-terracotta transition-colors">
-                ${dest.name}
+                <a href="${dest.gygSearchUrl}" target="_blank" rel="noopener noreferrer sponsored">${dest.name}</a>
               </h3>
               <p class="text-sm text-forest/75 leading-relaxed mb-5">
                 ${dest.hook}
               </p>
             </div>
 
-            <div class="pt-4 border-t border-stoneLine flex items-center justify-between">
+            <div class="pt-4 border-t border-stoneLine flex flex-col gap-3">
+              <a href="${dest.gygSearchUrl}" target="_blank" rel="noopener noreferrer sponsored" class="block text-center px-4 py-3 rounded-full bg-terracotta hover:bg-terracottaDark text-cream text-sm font-semibold">Explore ${dest.name} experiences ↗</a>
+              <div class="flex flex-wrap items-center justify-between gap-2">
               <span class="text-xs text-forest/60">Best: ${dest.bestTime}</span>
               <button
                 onclick="openDestinationModal('${dest.id}')"
@@ -904,6 +906,7 @@
                 <span>Read Mini-Guide</span>
                 <span>→</span>
               </button>
+              </div>
             </div>
           </div>
         </article>
