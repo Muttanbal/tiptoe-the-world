@@ -289,10 +289,10 @@
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
           <div>
             <span class="text-xs font-semibold uppercase tracking-[0.18em] text-terracotta block mb-2">
-              Editor’s Picks
+              Explore the world
             </span>
             <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[42px] text-forest leading-tight">
-              Places that reward slowing down
+              Discover by region
             </h2>
           </div>
 
@@ -319,16 +319,12 @@
           </div>
         </div>
 
-        <div class="mb-7"><a href="/original-homepage.html" class="inline-flex items-center gap-2 rounded-full bg-forest text-cream px-6 py-3 text-sm font-semibold">Browse the world: all continents, countries and cities <span aria-hidden="true">→</span></a></div>
-        <!-- Destinations Grid (Populated via JS for clean filtering & modal previews) -->
-        <div id="destinationsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
-
-        <!-- Subtle Directory Note (Replaces overwhelming inline world tree) -->
-        <div class="mt-10 pt-6 border-t border-stoneLine flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-forest/75">
-          <p>
-            Looking for somewhere specific? Browse our complete continent, country and city directory.
-          </p>
-          <a href="/original-homepage.html" class="bg-forest text-cream rounded-full px-6 py-3 font-semibold inline-flex items-center gap-2">Explore all destinations <span aria-hidden="true">→</span></a>
+        <div id="regionCards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"><a href="#oceania" class="editorial-card group block overflow-hidden rounded-3xl border border-stoneLine bg-cream focus-visible:ring-4 focus-visible:ring-terracotta"><img src="./new-zealand.webp" alt="Travel inspiration for Oceania" width="800" height="500" loading="lazy" decoding="async" class="w-full aspect-[8/5] object-cover"><div class="p-5"><h3 class="font-editorial text-2xl text-forest group-hover:text-terracotta">Oceania</h3><p class="mt-2 text-sm text-moss">9 countries and island destinations <span aria-hidden="true">→</span></p></div></a><a href="#africa" class="editorial-card group block overflow-hidden rounded-3xl border border-stoneLine bg-cream focus-visible:ring-4 focus-visible:ring-terracotta"><img src="./jonny_joka-elephants-4275741_1920.jpg" alt="Travel inspiration for Africa" width="800" height="500" loading="lazy" decoding="async" class="w-full aspect-[8/5] object-cover"><div class="p-5"><h3 class="font-editorial text-2xl text-forest group-hover:text-terracotta">Africa</h3><p class="mt-2 text-sm text-moss">11 countries and island destinations <span aria-hidden="true">→</span></p></div></a><a href="#americas" class="editorial-card group block overflow-hidden rounded-3xl border border-stoneLine bg-cream focus-visible:ring-4 focus-visible:ring-terracotta"><img src="./12019-mount-fitzroy-2225382_1920.jpg" alt="Travel inspiration for Americas" width="800" height="500" loading="lazy" decoding="async" class="w-full aspect-[8/5] object-cover"><div class="p-5"><h3 class="font-editorial text-2xl text-forest group-hover:text-terracotta">Americas</h3><p class="mt-2 text-sm text-moss">31 countries and island destinations <span aria-hidden="true">→</span></p></div></a><a href="#asia" class="editorial-card group block overflow-hidden rounded-3xl border border-stoneLine bg-cream focus-visible:ring-4 focus-visible:ring-terracotta"><img src="./thinhla-ha-long-4364342_1920.jpg" alt="Travel inspiration for Asia" width="800" height="500" loading="lazy" decoding="async" class="w-full aspect-[8/5] object-cover"><div class="p-5"><h3 class="font-editorial text-2xl text-forest group-hover:text-terracotta">Asia</h3><p class="mt-2 text-sm text-moss">14 countries and island destinations <span aria-hidden="true">→</span></p></div></a><a href="#europe" class="editorial-card group block overflow-hidden rounded-3xl border border-stoneLine bg-cream focus-visible:ring-4 focus-visible:ring-terracotta"><img src="./leonhard_niederwimmer-hallstatt-8357170_1920.jpg" alt="Travel inspiration for Europe" width="800" height="500" loading="lazy" decoding="async" class="w-full aspect-[8/5] object-cover"><div class="p-5"><h3 class="font-editorial text-2xl text-forest group-hover:text-terracotta">Europe</h3><p class="mt-2 text-sm text-moss">13 countries and island destinations <span aria-hidden="true">→</span></p></div></a></div>
+        <div id="featuredDestinations" class="mt-16 pt-10 border-t border-stoneLine">
+          <span class="text-xs font-semibold uppercase tracking-[0.18em] text-terracotta block mb-2">Editor’s Picks</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl text-forest mb-3">Featured Destinations</h2>
+          <p class="text-sm text-moss mb-7">Places that reward slowing down. Explore experiences or read our mini-guides.</p>
+          <div id="destinationsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
         </div>
       </div>
     </section>
@@ -1242,7 +1238,9 @@
 function syncDirectory(){
  const region=location.hash.slice(1).split('/')[0];
  const active=['oceania','africa','americas','asia','europe'].includes(region);
- document.getElementById('destinationsGrid').classList.toggle('hidden',active);
+ document.getElementById('regionCards').classList.toggle('hidden',active);
+ document.getElementById('featuredDestinations').classList.toggle('hidden',active);
+ document.querySelectorAll('.continent-btn').forEach(btn=>{const selected=active?btn.dataset.continent.toLowerCase()===region:btn.dataset.continent==='all';btn.classList.toggle('bg-forest',selected);btn.classList.toggle('text-cream',selected);btn.classList.toggle('bg-sand',!selected);btn.classList.toggle('text-forest',!selected);btn.setAttribute('aria-pressed',String(selected));});
  if(active) document.getElementById(region+'-directory').scrollIntoView({block:'start'});
 }
 window.addEventListener('hashchange',syncDirectory);
