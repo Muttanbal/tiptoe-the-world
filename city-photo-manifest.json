@@ -1687,9 +1687,9 @@
       "key": "new-zealand-wellington",
       "city": "Wellington",
       "country": "New Zealand",
-      "url": "https://unsplash.com/photos/HHBXQdC9ksQ/download?force=true&w=1200",
-      "status": "verified",
-      "source": "Wolf Zimmermann, Wellington CBD and waterfront, Unsplash License. Location and licence confirmed on https://unsplash.com/photos/buildings-near-body-of-water-HHBXQdC9ksQ ; download image rendered and visually inspected 2026-11-02."
+      "url": "./images/oceania/new-zealand/wellington.jpg",
+      "status": "candidate-needs-live-render-verification",
+      "source": "User-uploaded replacement photograph; commercial reuse permission and live rendering not yet verified."
     },
     {
       "key": "france-nantes",
@@ -2423,9 +2423,9 @@
       "key": "new-zealand-queenstown",
       "city": "Queenstown",
       "country": "New Zealand",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Queenstown%2C%20New%20Zealand.jpg?width=1200",
-      "status": "source-location-and-license-confirmed-render-pending",
-      "source": "Wikimedia Commons File:Queenstown, New Zealand.jpg; creator Charlie Mitchell; file page and location checked; live image rendering not yet verified"
+      "url": "./images/oceania/new-zealand/queenstown.jpg",
+      "status": "candidate-needs-live-render-verification",
+      "source": "User-uploaded replacement photograph; commercial reuse permission and live rendering not yet verified."
     },
     {
       "key": "new-zealand-christchurch",
@@ -2535,9 +2535,9 @@
       "key": "new-zealand-hastings",
       "city": "Hastings",
       "country": "New Zealand",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hastings%20Clock%20Tower%20and%20lamp%20post%2C%20September%202026.jpg?width=1200",
+      "url": "./images/oceania/new-zealand/hastings.jpg",
       "status": "candidate-needs-live-render-verification",
-      "source": "Exact Wikimedia Commons filename located in Commons search or category: File:Hastings Clock Tower and lamp post, September 2026.jpg; live image loading not yet verified"
+      "source": "User-uploaded replacement photograph; commercial reuse permission and live rendering not yet verified."
     },
     {
       "key": "new-zealand-tauranga",
@@ -2647,9 +2647,9 @@
       "key": "new-zealand-palmerston-north",
       "city": "Palmerston North",
       "country": "New Zealand",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palmerston%20North%20-%20PalmerstonNorth9530.jpg?width=1200",
+      "url": "./images/oceania/new-zealand/palmerston-north.jpg",
       "status": "candidate-needs-live-render-verification",
-      "source": "Wikimedia Commons exact filename from indexed file/category page: File:Palmerston North - PalmerstonNorth9530.jpg; live image rendering unverified"
+      "source": "User-uploaded replacement photograph; commercial reuse permission and live rendering not yet verified."
     },
     {
       "key": "new-zealand-gisborne",
@@ -2663,9 +2663,9 @@
       "key": "new-zealand-greymouth",
       "city": "Greymouth",
       "country": "New Zealand",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Greymouth%20-%20Greymouth9438.jpg?width=1200",
+      "url": "./images/oceania/new-zealand/greymouth.jpg",
       "status": "candidate-needs-live-render-verification",
-      "source": "Wikimedia Commons exact filename from indexed file/category page: File:Greymouth - Greymouth9438.jpg; live image rendering unverified"
+      "source": "User-uploaded replacement photograph; commercial reuse permission and live rendering not yet verified."
     },
     {
       "key": "new-zealand-hokitika",
