@@ -744,7 +744,7 @@
         rating: '4.9 (1,400+ reviews)',
         whyPicked: 'Unlike hurried hotel shows, this indigenous-owned forest village experience shares seasonal Māori storytelling, kapa haka, and a 4-course feast rooted in genuine hospitality.',
         image: 'https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=900&q=80',
-        url: 'https://www.getyourguide.com/rotorua-l943/'
+        url: 'https://www.getyourguide.com/rotorua-l943/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_experiences'
       },
       {
         id: 'exp-2',
@@ -756,7 +756,7 @@
         rating: '4.9 (980+ reviews)',
         whyPicked: 'Begins in a local neighborhood market rather than a tourist bazaar, giving you hands-on time toasting chiles and grinding spices on a volcanic stone metate.',
         image: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=900&q=80',
-        url: 'https://www.getyourguide.com/oaxaca-l1640/'
+        url: 'https://www.getyourguide.com/oaxaca-l1640/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_experiences'
       },
       {
         id: 'exp-3',
@@ -768,7 +768,7 @@
         rating: '4.9 (620+ reviews)',
         whyPicked: 'Strict off-road etiquette and tracker-led interpretation shift the focus from chasing the Big Five to understanding grasslands ecology and predator behavior.',
         image: 'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=900&q=80',
-        url: 'https://www.getyourguide.com/maasai-mara-national-reserve-l32476/'
+        url: 'https://www.getyourguide.com/maasai-mara-national-reserve-l32476/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_experiences'
       },
       {
         id: 'exp-4',
@@ -780,7 +780,7 @@
         rating: '4.8 (1,150+ reviews)',
         whyPicked: 'Pairs the dramatic clifftop trail above Positano with a visit to a multi-generational terraced farm where you learn how vertical agriculture survives.',
         image: 'https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80',
-        url: 'https://www.getyourguide.com/amalfi-coast-l1001/'
+        url: 'https://www.getyourguide.com/amalfi-coast-l1001/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_experiences'
       },
       {
         id: 'exp-5',
@@ -792,7 +792,7 @@
         rating: '4.9 (1,800+ reviews)',
         whyPicked: 'Starts before the day-tripper crowds arrive, guiding you through quiet sub-temples and moss gardens most visitors walk right past.',
         image: 'https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=80',
-        url: 'https://www.getyourguide.com/kyoto-l96826/'
+        url: 'https://www.getyourguide.com/kyoto-l96826/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_experiences'
       },
       {
         id: 'exp-6',
@@ -804,7 +804,7 @@
         rating: '4.8 (1,320+ reviews)',
         whyPicked: 'Connects Inca agricultural engineering directly to modern Quechua communities still harvesting pink spring salt by hand.',
         image: 'https://images.unsplash.com/photo-1587595431973-160d0d94add1?auto=format&fit=crop&w=900&q=80',
-        url: 'https://www.getyourguide.com/sacred-valley-l32459/'
+        url: 'https://www.getyourguide.com/sacred-valley-l32459/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_experiences'
       }
     ];
 
@@ -1285,6 +1285,21 @@ syncDirectory();
   matches.slice(0,12).forEach(e=>{const a=document.createElement('a');a.href=e.href;a.className='block rounded-lg px-3 py-2 bg-sand hover:bg-stoneLine text-sm';a.textContent=e.name+' — '+e.detail;a.addEventListener('click',()=>{results.classList.add('hidden');if(location.hash===e.href)document.getElementById(e.href.slice(1).split('/')[0]+'-directory')?.scrollIntoView({block:'start'});});list.append(a)});results.append(list);
  }
  input.addEventListener('input',show);form.addEventListener('submit',e=>{if(norm(input.value)){e.preventDefault();show();}}); 
+})();
+</script>
+<script>
+(function(){
+ function tag(a){
+  if(!a||!a.href)return;
+  try{const u=new URL(a.href);if(u.hostname!=='www.getyourguide.com'&&u.hostname!=='getyourguide.com')return;
+  if(!u.searchParams.has('partner_id'))u.searchParams.set('partner_id','MYN4RIJ');
+  if(!u.searchParams.has('cmp'))u.searchParams.set('cmp','tiptoe_directory');
+  if(a.href!==u.href)a.href=u.href;
+  a.rel=[...new Set((a.rel+' noopener sponsored').trim().split(/\s+/))].join(' ');
+  }catch(e){}
+ }
+ function scan(root){if(root.matches?.('a[href]'))tag(root);root.querySelectorAll?.('a[href*="getyourguide.com"]').forEach(tag);}
+ scan(document);new MutationObserver(records=>records.forEach(r=>{if(r.type==='attributes')tag(r.target);else r.addedNodes.forEach(scan);})).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
 })();
 </script>
 </body>
