@@ -429,6 +429,7 @@
         <div id="journalGrid" class="grid grid-cols-1 md:grid-cols-3 gap-7">
           <!-- Rendered via JS -->
         </div>
+        <div class="mt-8 text-center"><a href="/blogs.html" class="inline-block rounded-full border border-cream/40 px-6 py-3 text-cream font-medium hover:bg-cream/10">Explore all travel stories</a></div>
       </div>
     </section>
 
@@ -497,7 +498,7 @@
             No noisy flash sales or daily spam—just one slow itinerary idea, a responsible travel tip, and three standout local experiences worth saving.
           </p>
 
-          <form id="newsletterForm" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+          <form hidden id="newsletterForm" class="hidden flex-col sm:flex-row gap-3 max-w-md mx-auto">
             <label for="newsletterEmail" class="sr-only">Email address</label>
             <input
               id="newsletterEmail"
@@ -511,6 +512,7 @@
             </button>
           </form>
 
+          <p class="text-sm text-forest/75">Newsletter subscriptions are coming soon.</p>
           <p id="newsletterSuccess" class="hidden mt-4 text-sm font-medium text-moss">
             Preview only — no email address has been collected.
           </p>
@@ -542,11 +544,11 @@
         <div>
           <h3 class="font-sans text-xs font-semibold uppercase tracking-widest text-cream mb-4">Regions</h3>
           <ul class="space-y-2.5 text-sm">
-            <li><a href="#destinations" onclick="filterByContinent('Oceania')" class="hover:text-cream transition-colors">Oceania &amp; New Zealand</a></li>
-            <li><a href="#destinations" onclick="filterByContinent('Africa')" class="hover:text-cream transition-colors">East &amp; Southern Africa</a></li>
-            <li><a href="#destinations" onclick="filterByContinent('Americas')" class="hover:text-cream transition-colors">Latin &amp; North America</a></li>
-            <li><a href="#destinations" onclick="filterByContinent('Asia')" class="hover:text-cream transition-colors">East &amp; Southeast Asia</a></li>
-            <li><a href="#destinations" onclick="filterByContinent('Europe')" class="hover:text-cream transition-colors">Southern Europe</a></li>
+            <li><a href="#oceania" class="hover:text-cream transition-colors">Oceania &amp; New Zealand</a></li>
+            <li><a href="#africa" class="hover:text-cream transition-colors">East &amp; Southern Africa</a></li>
+            <li><a href="#americas" class="hover:text-cream transition-colors">Latin &amp; North America</a></li>
+            <li><a href="#asia" class="hover:text-cream transition-colors">East &amp; Southeast Asia</a></li>
+            <li><a href="#europe" class="hover:text-cream transition-colors">Southern Europe</a></li>
           </ul>
         </div>
 
@@ -566,16 +568,16 @@
         <div>
           <h3 class="font-sans text-xs font-semibold uppercase tracking-widest text-cream mb-4">Journal &amp; Info</h3>
           <ul class="space-y-2.5 text-sm">
-            <li><a href="#journal" class="hover:text-cream transition-colors">Travel Journal</a></li>
+            <li><a href="/blogs.html" class="hover:text-cream transition-colors">Travel Journal</a></li>
             <li><a href="#about" class="hover:text-cream transition-colors">Our Curation Philosophy</a></li>
-            <li><a href="#curated-experiences" class="hover:text-cream transition-colors">Affiliate Disclosure</a></li>
+            <li><a href="#affiliate-disclosure" class="hover:text-cream transition-colors">Affiliate Disclosure</a></li>
           </ul>
         </div>
       </div>
 
       <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream/55">
         <p>© 2026 Tiptoe the World. All rights reserved.</p>
-        <p>Experience bookings fulfilled securely via GetYourGuide.</p>
+        <p id="affiliate-disclosure">We may earn a commission from qualifying bookings made through our GetYourGuide affiliate links.</p>
       </div>
     </div>
   </footer>
@@ -616,7 +618,7 @@
           'Choose evening cultural experiences hosted by local marae communities rather than rushed photo stops.',
           'Walk the Whakarewarewa Redwood Treewalk just after dusk when lanterns illuminate the 115-year-old giants.'
         ],
-        gygSearchUrl: 'https://www.getyourguide.com/rotorua-l943/'
+        gygSearchUrl: 'https://www.getyourguide.com/rotorua-l943/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured'
       },
       {
         id: 'maasai-mara',
@@ -634,7 +636,7 @@
           'Opt for community conservancies like Naboisho or Olare Motorogi for quieter wildlife encounters.',
           'Visit a Maasai village only through transparent, community-led initiatives rather than staged roadside stops.'
         ],
-        gygSearchUrl: 'https://www.getyourguide.com/maasai-mara-national-reserve-l32476/'
+        gygSearchUrl: 'https://www.getyourguide.com/maasai-mara-national-reserve-l32476/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured'
       },
       {
         id: 'sacred-valley',
@@ -652,7 +654,7 @@
           'Spend 48 hours in the Sacred Valley first (lower elevation than Cusco) to ease altitude adjustment.',
           'Visit Chinchero weaving centers where artisans demonstrate backstrap loom techniques and cochineal dyeing.'
         ],
-        gygSearchUrl: 'https://www.getyourguide.com/machu-picchu-l320/'
+        gygSearchUrl: 'https://www.getyourguide.com/machu-picchu-l320/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured'
       },
       {
         id: 'kyoto',
@@ -670,7 +672,7 @@
           'Respect photography bans in Gion’s private lanes—keep cameras tucked away around maiko and geiko.',
           'Book a small-group tea ceremony led by a licensed practitioner rather than a costumed photo studio.'
         ],
-        gygSearchUrl: 'https://www.getyourguide.com/kyoto-l96826/'
+        gygSearchUrl: 'https://www.getyourguide.com/kyoto-l96826/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured'
       },
       {
         id: 'oaxaca',
@@ -688,7 +690,7 @@
           'Choose small-batch ancestral mezcal tastings that explain wild agave sustainability.',
           'Explore Teotitlán del Valle for naturally dyed Zapotec wool rugs.'
         ],
-        gygSearchUrl: 'https://www.getyourguide.com/oaxaca-l1640/'
+        gygSearchUrl: 'https://www.getyourguide.com/oaxaca-l1640/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured'
       },
       {
         id: 'cilento-amalfi',
@@ -706,7 +708,7 @@
           'Tour a family-run terraced lemon grove in Ravello or Amalfi to taste fresh limoncello at the source.',
           'Travel in May or late September for warm seas without peak summer ferry queues.'
         ],
-        gygSearchUrl: 'https://www.getyourguide.com/amalfi-coast-l1001/'
+        gygSearchUrl: 'https://www.getyourguide.com/amalfi-coast-l1001/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured'
       }
     ];
 
