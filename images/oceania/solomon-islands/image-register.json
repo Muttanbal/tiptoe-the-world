@@ -159,6 +159,26 @@
       "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Biche%20Village%2C%20Western%20Province%2C%20Solomon%20Islands%2C%202012.%20Photo-%20Yvonne%20Green%20-%20DFAT%20(12784108684).jpg?width=1200",
       "altText": "Western Province, Solomon Islands",
       "reviewStatus": "filename matched; visual accuracy and licence pending"
+    },
+    {
+      "destination": "Malaita",
+      "path": "images/oceania/solomon-islands/Malaita.jpg",
+      "url": "./images/oceania/solomon-islands/Malaita.jpg",
+      "sha": "8f32b3287495f9d1222da4574ef5deb6b76cd377",
+      "bytes": 74676,
+      "previousUrl": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=1200&q=85",
+      "altText": "Malaita, Solomon Islands",
+      "reviewStatus": "filename matched; visual accuracy and licence pending"
+    },
+    {
+      "destination": "Santa Isabel",
+      "path": "images/oceania/solomon-islands/Santa Isabel.jpg",
+      "url": "./images/oceania/solomon-islands/Santa%20Isabel.jpg",
+      "sha": "4bb1a7d2811489ac35f441f5d90157eebc6a28c8",
+      "bytes": 55366,
+      "previousUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85",
+      "altText": "Santa Isabel, Solomon Islands",
+      "reviewStatus": "filename matched; visual accuracy and licence pending"
     }
   ],
   "unassigned": [
