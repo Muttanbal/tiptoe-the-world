@@ -1,0 +1,306 @@
+{
+  "country": "Fiji",
+  "countryImage": "fiji.webp",
+  "records": [
+    {
+      "key": "fiji-nadi",
+      "city": "Nadi",
+      "country": "Fiji",
+      "url": "https://unsplash.com/photos/LoqbKf0StAc/download?force=true&w=1200",
+      "status": "candidate-needs-visual-verification",
+      "source": "Vijesh Datt; lush green hillside in Nadi, Fiji; https://unsplash.com/photos/a-couple-of-people-standing-on-top-of-a-lush-green-hillside-LoqbKf0StAc ; Unsplash License; direct image loading not yet verified.",
+      "altText": "Nadi, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-suva",
+      "city": "Suva",
+      "country": "Fiji",
+      "url": "https://unsplash.com/photos/E0BwADw3-wU/download?force=true&w=1200",
+      "status": "candidate-needs-visual-verification",
+      "source": "Nik Schmidt; market flowers and building in Suva, Fiji; https://unsplash.com/photos/a-building-with-a-bunch-of-flowers-in-front-of-it-E0BwADw3-wU; Unsplash License; direct image loading and live visual check pending.",
+      "altText": "Suva, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-denarau-island",
+      "city": "Denarau Island",
+      "country": "Fiji",
+      "url": "https://unsplash.com/photos/Qu0Yv9lsrEY/download?force=true&w=1200",
+      "status": "candidate-needs-visual-verification",
+      "source": "Denarau Island Fiji green water beside roadside; https://unsplash.com/photos/a-road-with-trees-on-the-side-Qu0Yv9lsrEY; Unsplash License; location confirmed by photo page; direct download and display unverified.",
+      "altText": "Denarau Island, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-lautoka",
+      "city": "Lautoka",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Street%20in%20Lautoka%2C%20Viti%20Levu%2C%20Fiji%20(1)%20-%20August%202016.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Existing Wikimedia Commons file: Street in Lautoka, Viti Levu, Fiji (1) - August 2016.jpg; Commons Lautoka category; live rendering not verified",
+      "altText": "Lautoka, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-sigatoka",
+      "city": "Sigatoka",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigatoka%20Sand%20Dunes%20National%20Park.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Existing Wikimedia Commons file: Sigatoka Sand Dunes National Park.jpg; Radosław Botev, CC BY 3.0 PL; live rendering not verified",
+      "altText": "Sigatoka, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-pacific-harbour",
+      "city": "Pacific Harbour",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacific%20Harbour%2C%20Fiji%20(Unsplash).jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Existing Wikimedia Commons file: Pacific Harbour, Fiji (Unsplash).jpg; Timothy Ah Koy, Commons; live rendering not verified",
+      "altText": "Pacific Harbour, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-coral-coast",
+      "city": "Coral Coast",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coral%20Village%20Beach%20Resort%2C%20Coral%20Coast%2C%20Fiji%20-%20panoramio.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Existing Wikimedia Commons file: Coral Village Beach Resort, Coral Coast, Fiji - panoramio.jpg; catlin.wolfard, CC BY-SA 3.0; live rendering not verified",
+      "altText": "Coral Coast, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-natadola-beach",
+      "city": "Natadola Beach",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire%20show%2C%20Intercontinental%20Fiji%2C%20Natadola%2C%20Fiji%20(29463506882).jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Existing Wikimedia Commons file: Fire show, Intercontinental Fiji, Natadola, Fiji (29463506882).jpg; Romain Pontida, CC BY-SA 2.0; Natadola resort image, not beach landscape; live rendering not verified",
+      "altText": "Natadola Beach, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-mamanuca-islands",
+      "city": "Mamanuca Islands",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mamanuca%20Islands.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Existing Wikimedia Commons file: Mamanuca Islands.jpg; Jaejay77, CC BY-SA; live rendering not verified",
+      "altText": "Mamanuca Islands, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-malolo-island",
+      "city": "Malolo Island",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Malolo%20Island%20Fiji.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Provisional Wikimedia Commons filename candidate: Malolo Island Fiji.jpg; existence and live rendering not verified",
+      "altText": "Malolo Island, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-mana-island",
+      "city": "Mana Island",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mana%20Island.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact Wikimedia Commons file listing confirmed: File:Mana Island.jpg; image render on live site not yet tested",
+      "altText": "Mana Island, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-castaway-island",
+      "city": "Castaway Island",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qalito%20Island.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact Wikimedia Commons file listing confirmed: File:Qalito Island.jpg; image render on live site not yet tested",
+      "altText": "Castaway Island, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-yasawa-islands",
+      "city": "Yasawa Islands",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yasawa%20Islands%2C%20Fiji%20-%20August%202016.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact Wikimedia Commons file listing confirmed: File:Yasawa Islands, Fiji - August 2016.jpg; image render on live site not yet tested",
+      "altText": "Yasawa Islands, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-nacula-island",
+      "city": "Nacula Island",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nacula%20Island.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact Wikimedia Commons file listing confirmed: File:Nacula Island.jpg; image render on live site not yet tested",
+      "altText": "Nacula Island, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-naviti-island",
+      "city": "Naviti Island",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beach%20on%20Naviti%20island%2C%20Yasawa%20Islands%2C%20Fiji%20(1)%20-%20August%202016.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact Wikimedia Commons file listing confirmed: File:Beach on Naviti island, Yasawa Islands, Fiji (1) - August 2016.jpg; image render on live site not yet tested",
+      "altText": "Naviti Island, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-waya-island",
+      "city": "Waya Island",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Waya%201.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact Wikimedia Commons file listing confirmed: File:Waya 1.jpg; image render on live site not yet tested",
+      "altText": "Waya Island, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-taveuni",
+      "city": "Taveuni",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taveuni%20Island%2C%20Fiji%20(Unsplash).jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact Wikimedia Commons file listing confirmed: File:Taveuni Island, Fiji (Unsplash).jpg; image render on live site not yet tested",
+      "altText": "Taveuni, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-savusavu",
+      "city": "Savusavu",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20from%20Urata%20Lookout%20Point%2C%20Savusavu%2C%20Vanua%20Levu%2C%20Fiji.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact Wikimedia Commons file listing confirmed: File:View from Urata Lookout Point, Savusavu, Vanua Levu, Fiji.jpg; image render on live site not yet tested",
+      "altText": "Savusavu, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-labasa",
+      "city": "Labasa",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/USP%20Labasa.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact Wikimedia Commons file listing confirmed: File:USP Labasa.jpg; image render on live site not yet tested",
+      "altText": "Labasa, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-vanua-levu",
+      "city": "Vanua Levu",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/10%20Minutes%20west%20of%20Labasa%2C%20Vanua%20Levu%2C%20Fiji%20-%20panoramio.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact Wikimedia Commons file listing confirmed: File:10 Minutes west of Labasa, Vanua Levu, Fiji - panoramio.jpg; image render on live site not yet tested",
+      "altText": "Vanua Levu, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-kadavu",
+      "city": "Kadavu",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vunisea%20Kadavu%20Jetty%202014.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact file title listed on Wikimedia Commons: File:Vunisea Kadavu Jetty 2014.jpg; destination relevance checked; live image rendering unverified",
+      "altText": "Kadavu, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-beqa-island",
+      "city": "Beqa Island",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beqa%20Lagoon%20-%20Fiji.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact file title listed on Wikimedia Commons: File:Beqa Lagoon - Fiji.jpg; destination relevance checked; live image rendering unverified",
+      "altText": "Beqa Island, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-ovalau",
+      "city": "Ovalau",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ovalau.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact file title listed on Wikimedia Commons: File:Ovalau.jpg; destination relevance checked; live image rendering unverified",
+      "altText": "Ovalau, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-levuka",
+      "city": "Levuka",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BeachStreetLevuka.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact file title listed on Wikimedia Commons: File:BeachStreetLevuka.jpg; destination relevance checked; live image rendering unverified",
+      "altText": "Levuka, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-rakiraki",
+      "city": "Rakiraki",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rakiraki.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact file title listed on Wikimedia Commons: File:Rakiraki.jpg; destination relevance checked; live image rendering unverified",
+      "altText": "Rakiraki, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-ba",
+      "city": "Ba",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ba%2C%20Fiji%2C%20with%20sugar%20cane%20train%20on%20railway%20track%20on%20the%20road%2C%20shops%2C%20people%20and%20vehicles.%20Ref%20WA-22181-F.%20Alexander%20Turnbull%20Library%2C%20Wellington%2C%20New%20Zealand.%20Record%20No%2022897014.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact file title listed on Wikimedia Commons: File:Ba, Fiji, with sugar cane train on railway track on the road, shops, people and vehicles. Ref WA-22181-F. Alexander Turnbull Library, Wellington, New Zealand. Record No 22897014.jpg; destination relevance checked; live image rendering unverified",
+      "altText": "Ba, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-tavua",
+      "city": "Tavua",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tavua%2C%20Fiji%20-%20panoramio.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact file title listed on Wikimedia Commons: File:Tavua, Fiji - panoramio.jpg; destination relevance checked; live image rendering unverified",
+      "altText": "Tavua, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-korolevu",
+      "city": "Korolevu",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korolevu%2C%20Fiji%20-%20panoramio.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact file title listed on Wikimedia Commons: File:Korolevu, Fiji - panoramio.jpg; destination relevance checked; live image rendering unverified",
+      "altText": "Korolevu, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-nausori",
+      "city": "Nausori",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nausori%20Town.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact file title listed on Wikimedia Commons: File:Nausori Town.jpg; destination relevance checked; live image rendering unverified",
+      "altText": "Nausori, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    },
+    {
+      "key": "fiji-lomaiviti-islands",
+      "city": "Lomaiviti Islands",
+      "country": "Fiji",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lomaiviti%20Islands%20banner%20Fish.jpg?width=1200",
+      "status": "candidate-needs-live-render-verification",
+      "source": "Exact file title listed on Wikimedia Commons: File:Lomaiviti Islands banner Fish.jpg; destination relevance checked; live image rendering unverified",
+      "altText": "Lomaiviti Islands, Fiji",
+      "reviewStatus": "external URL, visual accuracy and rights pending verification"
+    }
+  ]
+}
