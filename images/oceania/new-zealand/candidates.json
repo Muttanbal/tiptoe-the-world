@@ -1,0 +1,292 @@
+{
+  "auckland": {
+    "destination": "Auckland",
+    "source": "https://commons.wikimedia.org/wiki/File:Picturesque_New_Zealand_landscape_(AM_76321-1).jpg",
+    "title": "File:Picturesque New Zealand landscape (AM 76321-1).jpg",
+    "artist": "Collins, Tudor Washington, 1898-1970, photographer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "wellington": {
+    "destination": "Wellington",
+    "source": "https://commons.wikimedia.org/wiki/File:Turakirae_head,_Wellington_New_Zealand.JPG",
+    "title": "File:Turakirae head, Wellington New Zealand.JPG",
+    "artist": "Andrewgprout",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "rotorua": {
+    "destination": "Rotorua",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_sheep_on_paddock_with_Lake_Rotorua_in_the_background.jpg",
+    "title": "File:Black sheep on paddock with Lake Rotorua in the background.jpg",
+    "artist": "Pseudopanax at en.wikipedia",
+    "license": "Public domain",
+    "license_url": "",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "queenstown": {
+    "destination": "Queenstown",
+    "source": "https://commons.wikimedia.org/wiki/File:NZ81_Queenstown_viewfrHotel_2_small.jpg",
+    "title": "File:NZ81 Queenstown viewfrHotel 2 small.jpg",
+    "artist": "VasuVR",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "christchurch": {
+    "destination": "Christchurch",
+    "source": "https://commons.wikimedia.org/wiki/File:Travis_Wetland_panorama,_Christchurch,_New_Zealand.jpg",
+    "title": "File:Travis Wetland panorama, Christchurch, New Zealand.jpg",
+    "artist": "Michal Klajban",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "taupo": {
+    "destination": "Taupō",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Zealand_-_Landscape_-_8668.jpg",
+    "title": "File:New Zealand - Landscape - 8668.jpg",
+    "artist": "Jorge Royan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "te-anau": {
+    "destination": "Te Anau",
+    "source": "https://commons.wikimedia.org/wiki/File:Doubtful_Sound_Fiordland_New_Zealand_2018_(263481029).jpeg",
+    "title": "File:Doubtful Sound Fiordland New Zealand 2018 (263481029).jpeg",
+    "artist": "Marian Predescu",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "milford-sound": {
+    "destination": "Milford Sound",
+    "source": "https://commons.wikimedia.org/wiki/File:Milford_Sound_in_Fiordland_National_Park_05.jpg",
+    "title": "File:Milford Sound in Fiordland National Park 05.jpg",
+    "artist": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "doubtful-sound": {
+    "destination": "Doubtful Sound",
+    "source": "https://commons.wikimedia.org/wiki/File:Doubtful_Sound_Fiordland_New_Zealand_2018_(263481029).jpeg",
+    "title": "File:Doubtful Sound Fiordland New Zealand 2018 (263481029).jpeg",
+    "artist": "Marian Predescu",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "dunedin": {
+    "destination": "Dunedin",
+    "source": "https://commons.wikimedia.org/wiki/File:Dunedin_from_Little_Paisley.jpg",
+    "title": "File:Dunedin from Little Paisley.jpg",
+    "artist": "Edward Immyns Abbot",
+    "license": "Public domain",
+    "license_url": "",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "nelson": {
+    "destination": "Nelson",
+    "source": "https://commons.wikimedia.org/wiki/File:Angelus_Hut_in_the_winter,_Nelson_Lakes_National_Park,_New_Zealand.jpg",
+    "title": "File:Angelus Hut in the winter, Nelson Lakes National Park, New Zealand.jpg",
+    "artist": "Michal Klajban",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "abel-tasman": {
+    "destination": "Abel Tasman",
+    "source": "https://commons.wikimedia.org/wiki/File:Hills_in_Abel_Tasman_National_Park_02.jpg",
+    "title": "File:Hills in Abel Tasman National Park 02.jpg",
+    "artist": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "kaikoura": {
+    "destination": "Kaikōura",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaikoura_Beach.jpg",
+    "title": "File:Kaikoura Beach.jpg",
+    "artist": "ZweiZahn",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "blenheim": {
+    "destination": "Blenheim",
+    "source": "https://commons.wikimedia.org/wiki/File:Blenheim_New_Zeland.jpg",
+    "title": "File:Blenheim New Zeland.jpg",
+    "artist": "Insertcleverphrasehere",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "napier": {
+    "destination": "Napier",
+    "source": "https://commons.wikimedia.org/wiki/File:City_landscape_(AM_86415-1).jpg",
+    "title": "File:City landscape (AM 86415-1).jpg",
+    "artist": "Collins, Tudor Washington, 1898-1970, photographer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "hastings": {
+    "destination": "Hastings",
+    "source": "https://commons.wikimedia.org/wiki/File:Marianne_North_-_View_of_Lake_Wakatipe,_New_Zealand_(Lake_Wakatipu)_LSW_RBGM_MN_CD8_713-001.jpg",
+    "title": "File:Marianne North - View of Lake Wakatipe, New Zealand (Lake Wakatipu) LSW RBGM MN CD8 713-001.jpg",
+    "artist": "Marianne North",
+    "license": "Public domain",
+    "license_url": "",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "hamilton": {
+    "destination": "Hamilton",
+    "source": "https://commons.wikimedia.org/wiki/File:Horace_Moore-Jones_-_The_Departure_of_the_Ninth_Contingent_from_New_Zealand_for_the_South_African_War_-_1902-1_-_Auckland_Art_Gallery.jpg",
+    "title": "File:Horace Moore-Jones - The Departure of the Ninth Contingent from New Zealand for the South African War - 1902-1 - Auckland Art Gallery.jpg",
+    "artist": "Horace Moore-Jones",
+    "license": "Public domain",
+    "license_url": "",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "coromandel": {
+    "destination": "Coromandel",
+    "source": "https://commons.wikimedia.org/wiki/File:Coromandel_Peninsula_Landscape.jpg",
+    "title": "File:Coromandel Peninsula Landscape.jpg",
+    "artist": "Ingolfson",
+    "license": "Public domain",
+    "license_url": "",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "whitianga": {
+    "destination": "Whitianga",
+    "source": "https://commons.wikimedia.org/wiki/File:Oblique_aerial_landcape_view_(AM_82163-1).jpg",
+    "title": "File:Oblique aerial landcape view (AM 82163-1).jpg",
+    "artist": "Collins, Tudor Washington, 1898-1970, photographer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "paihia": {
+    "destination": "Paihia",
+    "source": "https://commons.wikimedia.org/wiki/File:Paihia_Sunrise_(198258005).jpeg",
+    "title": "File:Paihia Sunrise (198258005).jpeg",
+    "artist": "Nick Beel",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "russell": {
+    "destination": "Russell",
+    "source": "https://commons.wikimedia.org/wiki/File:Brigham%27s_Creek.jpg",
+    "title": "File:Brigham's Creek.jpg",
+    "artist": "John Peter Russell",
+    "license": "Public domain",
+    "license_url": "",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "whangarei": {
+    "destination": "Whangārei",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_landscape_(AM_82220-1).jpg",
+    "title": "File:Aerial landscape (AM 82220-1).jpg",
+    "artist": "Collins, Tudor Washington, 1898-1970, photographer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "new-plymouth": {
+    "destination": "New Plymouth",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt._Egmont_(Taranaki)_from_New_Plymouth_(NZ).jpg",
+    "title": "File:Mt. Egmont (Taranaki) from New Plymouth (NZ).jpg",
+    "artist": "Itineris55",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "whanganui": {
+    "destination": "Whanganui",
+    "source": "https://commons.wikimedia.org/wiki/File:Landscape_in_Manawatu-Wanganui_Region.jpg",
+    "title": "File:Landscape in Manawatu-Wanganui Region.jpg",
+    "artist": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "gisborne": {
+    "destination": "Gisborne",
+    "source": "https://commons.wikimedia.org/wiki/File:Gisborne_South_landscape.jpg",
+    "title": "File:Gisborne South landscape.jpg",
+    "artist": "Ilaria walker",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "hokitika": {
+    "destination": "Hokitika",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Blomfield_-_Evening_Mahinapua_Creek,_Hokitika_-_1912-9-1_-_Auckland_Art_Gallery.jpg",
+    "title": "File:Charles Blomfield - Evening Mahinapua Creek, Hokitika - 1912-9-1 - Auckland Art Gallery.jpg",
+    "artist": "Charles Blomfield",
+    "license": "Public domain",
+    "license_url": "",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "franz-josef": {
+    "destination": "Franz Josef",
+    "source": "https://commons.wikimedia.org/wiki/File:Tin_Bird_View_Of_Franz_Josef_Glacier_(61903143).jpg",
+    "title": "File:Tin Bird View Of Franz Josef Glacier (61903143).jpg",
+    "artist": "Diego Angel",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "fox-glacier": {
+    "destination": "Fox Glacier",
+    "source": "https://commons.wikimedia.org/wiki/File:North_side_of_valley_of_Fox_Glacier_in_evening_sunlight.jpg",
+    "title": "File:North side of valley of Fox Glacier in evening sunlight.jpg",
+    "artist": "Pseudopanax at English Wikipedia",
+    "license": "Public domain",
+    "license_url": "",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  },
+  "invercargill": {
+    "destination": "Invercargill",
+    "source": "https://commons.wikimedia.org/wiki/File:Winter_Landscape_in_Western_Southland.jpg",
+    "title": "File:Winter Landscape in Western Southland.jpg",
+    "artist": "Ingolfson",
+    "license": "Public domain",
+    "license_url": "",
+    "modifications": "Resized and converted to WebP",
+    "status": "Needs geographic and rights review"
+  }
+}
