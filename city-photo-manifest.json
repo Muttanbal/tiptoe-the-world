@@ -4014,41 +4014,51 @@
       "key": "solomon-islands-rendova-island",
       "city": "Rendova Island",
       "country": "Solomon Islands",
-      "url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Temporary scenic placeholder (not verified as Rendova Island); replace with exact destination photograph when sourced."
+      "url": "./images/oceania/solomon-islands/rendova%20island.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "Temporary scenic placeholder (not verified as Rendova Island); replace with exact destination photograph when sourced.",
+      "previousUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85",
+      "altText": "Rendova Island, Solomon Islands"
     },
     {
       "key": "solomon-islands-tetepare-island",
       "city": "Tetepare Island",
       "country": "Solomon Islands",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tetepare%20Island%20NASA.jpg?width=1200",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Location-specific Wikimedia Commons file: Tetepare Island NASA.jpg; image render and license requirements require final review."
+      "url": "./images/oceania/solomon-islands/Tetepare%20Island.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "Location-specific Wikimedia Commons file: Tetepare Island NASA.jpg; image render and license requirements require final review.",
+      "previousUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tetepare%20Island%20NASA.jpg?width=1200",
+      "altText": "Tetepare Island, Solomon Islands"
     },
     {
       "key": "solomon-islands-kolombangara",
       "city": "Kolombangara",
       "country": "Solomon Islands",
-      "url": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=1200&q=85",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Temporary scenic placeholder (not verified as Kolombangara); replace with exact destination photograph when sourced."
+      "url": "./images/oceania/solomon-islands/Kolombangara.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "Temporary scenic placeholder (not verified as Kolombangara); replace with exact destination photograph when sourced.",
+      "previousUrl": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=1200&q=85",
+      "altText": "Kolombangara, Solomon Islands"
     },
     {
       "key": "solomon-islands-new-georgia-island",
       "city": "New Georgia Island",
       "country": "Solomon Islands",
-      "url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Temporary scenic placeholder (not verified as New Georgia Island); replace with exact destination photograph when sourced."
+      "url": "./images/oceania/solomon-islands/New%20Georgia%20Island.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "Temporary scenic placeholder (not verified as New Georgia Island); replace with exact destination photograph when sourced.",
+      "previousUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85",
+      "altText": "New Georgia Island, Solomon Islands"
     },
     {
       "key": "solomon-islands-guadalcanal",
       "city": "Guadalcanal",
       "country": "Solomon Islands",
-      "url": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1200&q=85",
-      "status": "candidate-needs-live-render-verification",
-      "source": "Temporary scenic placeholder (not verified as Guadalcanal); replace with exact destination photograph when sourced."
+      "url": "./images/oceania/solomon-islands/Guadalcanal.jpg",
+      "status": "local-candidate-review-pending",
+      "source": "Temporary scenic placeholder (not verified as Guadalcanal); replace with exact destination photograph when sourced.",
+      "previousUrl": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1200&q=85",
+      "altText": "Guadalcanal, Solomon Islands"
     },
     {
       "key": "solomon-islands-malaita",
