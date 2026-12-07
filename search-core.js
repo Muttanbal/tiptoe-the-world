@@ -33,7 +33,15 @@
       return { ...entry, score };
     }).filter(Boolean).sort((a, b) => b.score - a.score || (a.type === 'attraction' ? 0 : 1) - (b.type === 'attraction' ? 0 : 1) || a.name.localeCompare(b.name));
   }
-  const api = { normalize, categories, search };
+  function experienceUrl(entry, activity = 'all') {
+    const terms = [entry.name, entry.city, entry.country].filter(Boolean).filter((value, i, all) => all.findIndex(other => normalize(other) === normalize(value)) === i);
+    const activityQuery = { culture: 'culture heritage tours', wildlife: 'wildlife tours', food: 'food wine tours', nature: 'nature tours', adventure: 'adventure activities' };
+    if (entry.type !== 'attraction' && activityQuery[activity]) terms.push(activityQuery[activity]);
+    const url = new URL('https://www.getyourguide.com/s/');
+    url.search = new URLSearchParams({ q: terms.join(' '), partner_id: 'MYN4RIJ', cmp: 'tiptoe_search', utm_medium: 'travel_agent', travel_agent: '1' });
+    return url.href;
+  }
+  const api = { normalize, categories, search, experienceUrl };
   if (typeof module !== 'undefined') module.exports = api;
   root.TiptoeSearch = api;
 })(typeof window !== 'undefined' ? window : globalThis);

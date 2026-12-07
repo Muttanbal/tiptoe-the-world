@@ -48,3 +48,17 @@ test('automation exports contain every permanent attraction URL',()=>{
   for(const a of links) assert.ok(csv.includes(a.url));
   assert.equal(links.length,entries.filter(e=>e.type==='attraction').length);
 });
+test('search selections open relevant experiences directly with attribution',()=>{
+  const hobbiton=core.search(entries,'Hobbiton')[0];
+  const attractionUrl=new URL(core.experienceUrl(hobbiton,'culture'));
+  assert.equal(attractionUrl.origin,'https://www.getyourguide.com');
+  assert.equal(attractionUrl.pathname,'/s/');
+  assert.equal(attractionUrl.searchParams.get('q'),'Hobbiton Movie Set Matamata New Zealand');
+  assert.equal(attractionUrl.searchParams.get('partner_id'),'MYN4RIJ');
+  assert.equal(attractionUrl.searchParams.get('cmp'),'tiptoe_search');
+  const destination=core.search(entries,'Matamata').find(e=>e.type==='destination');
+  const destinationUrl=new URL(core.experienceUrl(destination,'culture'));
+  assert.equal(destinationUrl.searchParams.get('q'),'Matamata New Zealand culture heritage tours');
+  assert.equal(new URL(core.experienceUrl(core.search(entries,'Waiotapu')[0])).searchParams.get('q'),'Wai-O-Tapu Rotorua New Zealand');
+  assert.equal(hobbiton.href,'/attractions/new-zealand/hobbiton-movie-set/');
+});

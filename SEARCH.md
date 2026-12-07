@@ -10,6 +10,8 @@ Attraction URLs are permanent static pages: `/attractions/{country}/{attraction}
 
 Facebook automation sources:
 
+Both autocomplete suggestions and submitted search results open GetYourGuide experiences directly, using the attraction or destination name and location. Destination searches also carry the selected activity style. Permanent attraction pages remain available separately for Facebook automation links.
+
 - `https://tiptoetheworld.com/attraction-links.csv`
 - `https://tiptoetheworld.com/attraction-links.json`
 

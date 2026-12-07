@@ -10,7 +10,7 @@
   const load = () => indexPromise ||= fetch('/search-index.json').then(r => {if(!r.ok) throw new Error('Search index unavailable');return r.json();}).catch(e => {indexPromise = null;throw e;});
   function card(entry) {
     const article = document.createElement('article'); article.className = 'search-card';
-    const link = document.createElement('a');link.href = entry.href;link.textContent = entry.name;
+    const link = document.createElement('a');link.href = TiptoeSearch.experienceUrl(entry,mood.value);link.rel = 'noopener sponsored';link.textContent = entry.name;
     const h = document.createElement('h3');h.append(link);
     const detail = document.createElement('p');detail.textContent = [entry.type,entry.city,entry.country].filter(Boolean).join(' · ');
     article.append(h,detail);
@@ -41,7 +41,7 @@
     timer=setTimeout(async()=>{
       try{const entries=await load();if(run!==suggestionRun)return;const found=TiptoeSearch.search(entries,q,mood.value);
         const label=document.createElement('p');label.textContent=found.length?`${found.length} matching destinations and attractions`:'No matches. Try another name or travel style.';suggestions.append(label);
-        found.slice(0,6).forEach(e=>{const a=document.createElement('a');a.href=e.href;a.className='block rounded-lg px-3 py-2 bg-sand hover:bg-stoneLine text-sm';a.textContent=e.name+' · '+(e.city?e.city+', ':'')+e.country;suggestions.append(a);});suggestions.classList.remove('hidden');
+        found.slice(0,6).forEach(e=>{const a=document.createElement('a');a.href=TiptoeSearch.experienceUrl(e,mood.value);a.rel='noopener sponsored';a.className='block rounded-lg px-3 py-2 bg-sand hover:bg-stoneLine text-sm';a.textContent=e.name+' · '+(e.city?e.city+', ':'')+e.country;suggestions.append(a);});suggestions.classList.remove('hidden');
       }catch{if(run===suggestionRun){suggestions.textContent='Search could not load. Try Find Inspiration again.';suggestions.classList.remove('hidden');}}
     },150);
   }
