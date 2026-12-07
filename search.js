@@ -18,7 +18,7 @@
     const detail = document.createElement('p');detail.textContent = [entry.type,entry.city,entry.country].filter(Boolean).join(' · ');
     article.append(h,detail);
     if (entry.description) {const p=document.createElement('p');p.textContent=entry.description;article.append(p);}
-    if (entry.activities.length) {const p=document.createElement('p');p.className='search-styles';p.textContent=entry.activities.map(s=>({culture:'Culture & Heritage',nature:'Slow Nature',wildlife:'Ethical Wildlife',food:'Food & Drink',adventure:'Active Adventure'}[s])).join(' · ');article.append(p);}
+    if (entry.activities.length) {const p=document.createElement('p');p.className='search-styles';p.textContent=entry.activities.map(s=>({culture:'Culture & Heritage',nature:'Slow Nature',wildlife:'Ethical Wildlife',food:'Food & Drink',adventure:'Active Adventure',wellness:'Wellness & Spas',family:'Family Activities'}[s])).join(' · ');article.append(p);}
     return article;
   }
   function page() {

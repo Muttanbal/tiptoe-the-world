@@ -19,8 +19,9 @@
     const select = document.createElement('select');select.id = 'quickMoodSelect';label.append(select);form.append(label);
   }
   const select = document.getElementById('quickMoodSelect');
-  if (!select.options.length) {
-    for (const [value,text] of [['all','All Travel Styles'],['culture','Culture & Heritage'],['wildlife','Ethical Wildlife'],['food','Food & Drink'],['nature','Slow Nature'],['adventure','Active Adventure']]) {
+  {
+    for (const [value,text] of [['all','All Travel Styles'],['culture','Culture & Heritage'],['wildlife','Ethical Wildlife'],['food','Food & Drink'],['nature','Slow Nature'],['adventure','Active Adventure'],['wellness','Wellness & Spas'],['family','Family Activities']]) {
+      if([...select.options].some(option=>option.value===value))continue;
       const option = document.createElement('option');option.value=value;option.textContent=text;select.append(option);
     }
   }

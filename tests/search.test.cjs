@@ -40,7 +40,7 @@ test('multiple query terms and unknown input',()=>{
 test('all attraction links have static social metadata and relevant booking queries',()=>{
   const attractions=entries.filter(e=>e.type==='attraction');assert.ok(attractions.length>=50);
   assert.equal(new Set(attractions.map(e=>e.href)).size,attractions.length);
-  for(const a of attractions){const page=fs.readFileSync(path.join(root,a.href,'index.html'),'utf8');assert.ok(page.includes('property="og:url" content="https://tiptoetheworld.com'+a.href+'"'));assert.ok(page.includes('property="og:title"'));assert.ok(page.includes('partner_id=MYN4RIJ'));assert.ok(page.includes(encodeURIComponent(a.name).replace(/%20/g,'+')));}
+  for(const a of attractions){const page=fs.readFileSync(path.join(root,a.href,'index.html'),'utf8');assert.ok(page.includes('property="og:url" content="https://tiptoetheworld.com'+a.href+'"'));assert.ok(page.includes('property="og:title"'));assert.ok(page.includes('partner_id=MYN4RIJ'));const booking=new URL(core.experienceUrl(a));assert.ok(a.bookingUrl?page.includes(booking.pathname):page.includes(encodeURIComponent(a.name).replace(/%20/g,'+')));}
 });
 test('automation exports contain every permanent attraction URL',()=>{
   const links=JSON.parse(fs.readFileSync(path.join(root,'attraction-links.json')));
@@ -76,8 +76,30 @@ test('all visitor pages load the shared direct experience search exactly once',(
 test('Polynesian Spa and its alternative names open Rotorua experiences',()=>{
   for(const query of ['polynesian spa','Polynesian Pools','Polynesian Hot Pools','Polynesian Spa Rotorua']){
     const entry=core.search(entries,query)[0];assert.equal(entry?.name,'Polynesian Spa',query);
-    const url=new URL(core.experienceUrl(entry));assert.equal(url.searchParams.get('q'),'Polynesian Spa Rotorua New Zealand');assert.equal(url.searchParams.get('partner_id'),'MYN4RIJ');
+    const url=new URL(core.experienceUrl(entry));assert.ok(url.pathname.endsWith('-t229372/'));assert.equal(url.searchParams.get('partner_id'),'MYN4RIJ');
   }
   const fallback=new URL(core.experienceUrl({name:'Unlisted thermal experience',type:'search'}));
   assert.equal(fallback.searchParams.get('q'),'Unlisted thermal experience');
+});
+test('researched activities retain provenance, original guides and direct listing links',()=>{
+  const selected=entries.filter(a=>a.popular);assert.equal(selected.length,41);
+  assert.equal(new Set(selected.map(a=>a.city)).size,10);
+  assert.equal(new Set(selected.map(a=>a.href)).size,selected.length);
+  for(const a of selected){
+    assert.equal(new URL(a.sourceUrl).hostname,'www.getyourguide.com');
+    assert.equal(new URL(a.selectionSource).hostname,'www.getyourguide.com');
+    assert.equal(a.reviewedOn,'2026-12-07');assert.ok(a.description.length>80);assert.ok(a.planning.length>35);
+    const url=new URL(core.experienceUrl(a));assert.equal(url.pathname,new URL(a.bookingUrl).pathname);assert.equal(url.searchParams.get('partner_id'),'MYN4RIJ');
+    const page=fs.readFileSync(path.join(root,a.href,'index.html'),'utf8');assert.ok(page.includes('Before you book'));assert.ok(page.includes(a.sourceUrl));
+  }
+  const collection=fs.readFileSync(path.join(root,'popular-experiences/index.html'),'utf8');
+  assert.equal(collection.split('class="popular-card"').length-1,41);assert.ok(collection.includes('not a worldwide sales ranking'));
+  const csv=fs.readFileSync(path.join(root,'popular-experience-links.csv'),'utf8');for(const a of selected)assert.ok(csv.includes(a.sourceUrl));
+});
+test('new activity aliases and wellness and family filters are searchable',()=>{
+  for(const [query,name] of [['canopy tour','Rotorua Canopy Tours'],['Tamaki Maori Village','Te Pā Tū'],['SUMMIT NYC','SUMMIT One Vanderbilt'],['Harry Potter Tokyo','Warner Bros. Studio Tour Tokyo'],['Balinese cooking class','Ubud Cooking Class'],['AJ Hackett bungy','Kawarau Bridge Bungy']])assert.equal(core.search(entries,query)[0]?.name,name,query);
+  assert.ok(core.search(entries,'Polynesian Spa','wellness').length);
+  assert.ok(core.search(entries,'Disneyland','family').length);
+  assert.equal(core.search(entries,'Kaituna River Rafting','wellness').length,0);
+  assert.throws(()=>core.experienceUrl({bookingUrl:'https://example.com/tour-t123/'}));
 });

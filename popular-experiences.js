@@ -1,0 +1,3 @@
+const place=document.getElementById('popular-place'),style=document.getElementById('popular-style');
+function filterPopular(){let visible=0;document.querySelectorAll('.popular-card').forEach(card=>{const show=(place.value==='all'||card.dataset.city===place.value)&&(style.value==='all'||card.dataset.styles.split(' ').includes(style.value));card.hidden=!show;if(show)visible++;});document.getElementById('popular-count').textContent=visible?visible+' experiences':'No experiences match these filters. Choose another destination or travel style.';}
+place.addEventListener('change',filterPopular);style.addEventListener('change',filterPopular);

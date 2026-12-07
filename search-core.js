@@ -6,7 +6,9 @@
     wildlife: /wildlife|whale|dolphin|safari|bird|gorilla|penguin|marine life/,
     food: /food|wine|vineyard|culinary|tasting|cooking|brewery/,
     nature: /nature|garden|waterfall|forest|lake|coast|beach|island|mountain|glacier|geothermal|scenery|park|cruise/,
-    adventure: /adventure|hiking|hike|trek|kayak|rafting|bungy|bungee|zipline|diving|snorkel|cycling|climb/
+    adventure: /adventure|hiking|hike|trek|kayak|rafting|bungy|bungee|zipline|diving|snorkel|cycling|climb/,
+    wellness: /spa|wellness|hot spring|thermal bathing/,
+    family: /family|disneyland|theme park|harry potter/
   };
   function categories(text) { const n = normalize(text); return Object.keys(styles).filter(k => styles[k].test(n)); }
   function near(a, b) {
@@ -34,8 +36,14 @@
     }).filter(Boolean).sort((a, b) => b.score - a.score || (a.type === 'attraction' ? 0 : 1) - (b.type === 'attraction' ? 0 : 1) || a.name.localeCompare(b.name));
   }
   function experienceUrl(entry, activity = 'all') {
+    if (entry.bookingUrl) {
+      const booking = new URL(entry.bookingUrl);
+      if (booking.protocol !== 'https:' || booking.hostname !== 'www.getyourguide.com' || !/-t\d+\//.test(booking.pathname)) throw new Error('Invalid experience booking URL');
+      booking.searchParams.set('partner_id','MYN4RIJ');booking.searchParams.set('cmp','tiptoe_search');
+      booking.searchParams.set('utm_medium','travel_agent');booking.searchParams.set('travel_agent','1');return booking.href;
+    }
     const terms = [entry.name, entry.city, entry.country].filter(Boolean).filter((value, i, all) => all.findIndex(other => normalize(other) === normalize(value)) === i);
-    const activityQuery = { culture: 'culture heritage tours', wildlife: 'wildlife tours', food: 'food wine tours', nature: 'nature tours', adventure: 'adventure activities' };
+    const activityQuery = { culture: 'culture heritage tours', wildlife: 'wildlife tours', food: 'food wine tours', nature: 'nature tours', adventure: 'adventure activities', wellness: 'spa wellness', family: 'family activities' };
     if (entry.type !== 'attraction' && activityQuery[activity]) terms.push(activityQuery[activity]);
     const url = new URL('https://www.getyourguide.com/s/');
     url.search = new URLSearchParams({ q: terms.join(' '), partner_id: 'MYN4RIJ', cmp: 'tiptoe_search', utm_medium: 'travel_agent', travel_agent: '1' });

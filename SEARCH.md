@@ -16,3 +16,11 @@ Both autocomplete suggestions and submitted search results open GetYourGuide exp
 - `https://tiptoetheworld.com/attraction-links.json`
 
 Each row provides the name, country, city, categories and absolute attraction URL. The generated pages and search index are committed so the repository also works as a static site. The build refreshes them from the source catalogue. New attraction pages are included in `sitemap.xml`.
+
+## Researched popular experiences
+
+`popular-activities.json` records an editorial selection researched from GetYourGuide destination listings, with a source listing, destination selection source, review date, original description, planning note, aliases and direct product URL. The initial collection contains 41 selections across ten destinations; existing matching attractions are enriched rather than duplicated. The build produces `/popular-experiences/`, individual attraction guides and `/popular-experience-links.csv`, and adds the collection to the homepage and sitemap.
+
+Search results for these selections open the specific GetYourGuide product directly with partner attribution. Guide pages remain separately available for sharing and editorial discovery. The collection does not claim to be a worldwide sales ranking. Prices, ratings, customer reviews and supplier photographs are not copied into this dataset. Recheck the source listing before changing a product or its original guide.
+
+Wellness & Spas and Family Activities are included in the shared travel-style controls. The publishing build generates and checks the complete output, including shared search on secondary pages.
