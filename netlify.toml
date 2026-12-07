@@ -57,3 +57,9 @@
   to = "https://www.getyourguide.com/s/?q=Kaik%C5%8Dura+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
+
+[[redirects]]
+  from = "/go/sydney"
+  to = "https://www.getyourguide.com/s/?q=Sydney+Australia&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
