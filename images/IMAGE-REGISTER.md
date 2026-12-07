@@ -19,3 +19,6 @@ These images illustrate destinations rather than every individual activity. They
 
 ## Activity image correction — 2026-12-07
 The previous ten destination-context images were removed from all 41 popular experience cards and guides. Each replacement is the first supplier gallery image provided on its exact GetYourGuide activity listing, keyed by product ID in popular-images.json. Source listing URLs and the partner image guidelines are recorded there. Use only to promote the matching GetYourGuide activity; no destination-image fallback. Guide images are inline after the introduction, booking link and affiliate disclosure, not supplier hero banners. No independent photographer or open licence is claimed.
+
+## Featured destinations — 2026-12-07
+The six added destinations reuse the exact GetYourGuide activity images already recorded in popular-images.json, with visible activity subject captions and affiliate source links. Oaxaca and Amalfi inherited unrelated images (Chichen Itza and Santorini); these have been replaced with the first gallery photos from GetYourGuide products 439657 (Oaxacan cooking) and 932718 (Amalfi Monumental Garden), verified on their listing pages. Their source URLs, asset IDs and check dates are in featured-destinations.json. The same GetYourGuide partner image usage guidelines apply. Other original featured images are retained.

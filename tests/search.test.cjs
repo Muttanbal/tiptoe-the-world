@@ -5,6 +5,23 @@ const path=require('node:path');
 const core=require('../search-core.js');
 const root=path.join(__dirname,'..');
 const entries=JSON.parse(fs.readFileSync(path.join(root,'search-index.json')));
+
+test('featured destinations move to a complete dedicated page with homepage panels',()=>{
+  const data=JSON.parse(fs.readFileSync(path.join(root,'featured-destinations.json'),'utf8'));
+  assert.equal(data.destinations.length,12);assert.equal(new Set(data.destinations.map(d=>d.continent)).size,5);
+  const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
+  assert.ok(!home.includes('id="destinationsGrid"'));
+  assert.equal((home.match(/id="featuredDestinations"/g)||[]).length,1);
+  assert.equal((home.match(/id="popular-experiences-promo"/g)||[]).length,1);
+  assert.ok(home.includes('href="/featured-destinations/"'));
+  const page=fs.readFileSync(path.join(root,'featured-destinations/index.html'),'utf8');
+  assert.equal((page.match(/class="popular-card featured-card"/g)||[]).length,12);
+  for(const d of data.destinations){assert.ok(page.includes('id="'+d.id+'"'));assert.ok(d.tips.length>=3);const u=new URL(d.gygSearchUrl);assert.equal(u.hostname,'www.getyourguide.com');assert.equal(u.searchParams.get('partner_id'),'MYN4RIJ');}
+  for(const id of ['rotorua','maasai-mara','sacred-valley','kyoto','oaxaca','cilento-amalfi'])assert.ok(data.destinations.some(d=>d.id===id));
+  assert.ok(page.includes('id="featured-region"'));assert.ok(page.includes('id="featured-style"'));
+  assert.equal((page.match(/<details class="featured-guide">/g)||[]).length,12);
+  assert.ok(fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').includes('https://tiptoetheworld.com/featured-destinations/'));
+});
 test('all five regions and existing destinations are indexed',()=>{
   assert.equal(new Set(entries.map(e=>e.region)).size,5);
   for(const q of ['Auckland','Paris','Nairobi','Bangkok','New York','Samoa','Birmingham']) assert.ok(core.search(entries,q).length,q);

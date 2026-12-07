@@ -24,3 +24,7 @@ Each row provides the name, country, city, categories and absolute attraction UR
 Search results for these selections open the specific GetYourGuide product directly with partner attribution. Guide pages remain separately available for sharing and editorial discovery. The collection does not claim to be a worldwide sales ranking. Prices, ratings, customer reviews and supplier photographs are not copied into this dataset. Recheck the source listing before changing a product or its original guide.
 
 Wellness & Spas and Family Activities are included in the shared travel-style controls. The publishing build generates and checks the complete output, including shared search on secondary pages.
+
+## Featured destinations
+
+The featured-destinations.json catalogue preserves the original six Editor's Picks and adds six destinations. scripts/build-featured.mjs generates /featured-destinations/ with region and travel-style filters and accessible expandable mini-guides, updates the matching homepage panel and sitemap, and runs before shared search is installed. Featured cards use the same responsive four/three/two/one-column grid and centered action area as Popular Experiences. New card photos reference exact existing GetYourGuide activity images with subject captions and source links. Existing featured photos are retained.

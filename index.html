@@ -201,7 +201,7 @@
 
               <!-- Primary & Secondary CTAs -->
               <div class="flex flex-wrap items-center gap-3.5 mb-10">
-                <a href="#destinations" class="px-7 py-3.5 rounded-full bg-terracotta hover:bg-terracottaDark text-cream font-medium text-sm sm:text-base transition-colors shadow-lg shadow-black/15">
+                <a href="/featured-destinations/" class="px-7 py-3.5 rounded-full bg-terracotta hover:bg-terracottaDark text-cream font-medium text-sm sm:text-base transition-colors shadow-lg shadow-black/15">
                   Explore Featured Destinations
                 </a>
                 <a href="#travel-ideas" class="px-7 py-3.5 rounded-full bg-cream/15 hover:bg-cream/25 backdrop-blur-md border border-cream/30 text-cream font-medium text-sm sm:text-base transition-colors">
@@ -345,12 +345,7 @@
         </div>
 
         <div id="regionCards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"><a href="#oceania" class="editorial-card group block overflow-hidden rounded-3xl border border-stoneLine bg-cream focus-visible:ring-4 focus-visible:ring-terracotta"><img src="./new-zealand.webp" alt="Travel inspiration for Oceania" width="800" height="500" loading="lazy" decoding="async" class="w-full aspect-[8/5] object-cover"><div class="p-5"><h3 class="font-editorial text-2xl text-forest group-hover:text-terracotta">Oceania</h3><p class="mt-2 text-sm text-moss">9 countries and island destinations <span aria-hidden="true">→</span></p></div></a><a href="#africa" class="editorial-card group block overflow-hidden rounded-3xl border border-stoneLine bg-cream focus-visible:ring-4 focus-visible:ring-terracotta"><img src="./jonny_joka-elephants-4275741_1920.jpg" alt="Travel inspiration for Africa" width="800" height="500" loading="lazy" decoding="async" class="w-full aspect-[8/5] object-cover"><div class="p-5"><h3 class="font-editorial text-2xl text-forest group-hover:text-terracotta">Africa</h3><p class="mt-2 text-sm text-moss">11 countries and island destinations <span aria-hidden="true">→</span></p></div></a><a href="#americas" class="editorial-card group block overflow-hidden rounded-3xl border border-stoneLine bg-cream focus-visible:ring-4 focus-visible:ring-terracotta"><img src="./12019-mount-fitzroy-2225382_1920.jpg" alt="Travel inspiration for Americas" width="800" height="500" loading="lazy" decoding="async" class="w-full aspect-[8/5] object-cover"><div class="p-5"><h3 class="font-editorial text-2xl text-forest group-hover:text-terracotta">Americas</h3><p class="mt-2 text-sm text-moss">31 countries and island destinations <span aria-hidden="true">→</span></p></div></a><a href="#asia" class="editorial-card group block overflow-hidden rounded-3xl border border-stoneLine bg-cream focus-visible:ring-4 focus-visible:ring-terracotta"><img src="./thinhla-ha-long-4364342_1920.jpg" alt="Travel inspiration for Asia" width="800" height="500" loading="lazy" decoding="async" class="w-full aspect-[8/5] object-cover"><div class="p-5"><h3 class="font-editorial text-2xl text-forest group-hover:text-terracotta">Asia</h3><p class="mt-2 text-sm text-moss">14 countries and island destinations <span aria-hidden="true">→</span></p></div></a><a href="#europe" class="editorial-card group block overflow-hidden rounded-3xl border border-stoneLine bg-cream focus-visible:ring-4 focus-visible:ring-terracotta"><img src="./leonhard_niederwimmer-hallstatt-8357170_1920.jpg" alt="Travel inspiration for Europe" width="800" height="500" loading="lazy" decoding="async" class="w-full aspect-[8/5] object-cover"><div class="p-5"><h3 class="font-editorial text-2xl text-forest group-hover:text-terracotta">Europe</h3><p class="mt-2 text-sm text-moss">13 countries and island destinations <span aria-hidden="true">→</span></p></div></a></div>
-        <div id="featuredDestinations" class="mt-16 pt-10 border-t border-stoneLine">
-          <span class="text-xs font-semibold uppercase tracking-[0.18em] text-terracotta block mb-2">Editor’s Picks</span>
-          <h2 class="font-editorial text-3xl sm:text-4xl text-forest mb-3">Featured Destinations</h2>
-          <p class="text-sm text-moss mb-7">Places that reward slowing down. Explore experiences or read our mini-guides.</p>
-          <div id="destinationsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
-        </div>
+        <div id="popular-experiences-promo" class="popular-promo"><p class="eyebrow">Discover more</p><h2>Popular experiences, researched for you.</h2><p>Explore 41 activities across 10 destinations, from forest adventures to cultural evenings.</p><a class="search-cta" href="/popular-experiences/">Browse popular experiences</a></div><div id="featuredDestinations" class="popular-promo"><p class="eyebrow">Editor’s Picks</p><h2>Featured destinations, chosen for you.</h2><p>Explore 12 places across five regions, with inspiring experiences and mini-guides to help you slow down and discover more.</p><a class="search-cta" href="/featured-destinations/">Browse featured destinations</a></div>
       </div>
     </section>
 
@@ -617,116 +612,7 @@
   <!-- ===================================================================== -->
   <script>
     // 1. Flagship Destinations Data
-    const destinations = [
-      {
-        id: 'rotorua',
-        name: 'Rotorua',
-        country: 'New Zealand',
-        continent: 'Oceania',
-        mood: 'culture',
-        hook: 'Steaming geothermal valleys, redwood canopy walks, and living Māori hospitality.',
-        experiencesCount: 8,
-        bestTime: 'October – April',
-        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/ChampagnePool.jpg?width=1200',
-        overview: 'Set inside a collapsed volcanic caldera on New Zealand’s North Island, Rotorua invites travelers to look beyond surface sightseeing—learning directly from Te Arawa hosts and respecting fragile geothermal ecosystems.',
-        tips: [
-          'Stay strictly on marked boardwalks in geothermal parks—crusts above boiling silica pools can be paper-thin.',
-          'Choose evening cultural experiences hosted by local marae communities rather than rushed photo stops.',
-          'Walk the Whakarewarewa Redwood Treewalk just after dusk when lanterns illuminate the 115-year-old giants.'
-        ],
-        gygSearchUrl: 'https://www.getyourguide.com/rotorua-l943/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured'
-      },
-      {
-        id: 'maasai-mara',
-        name: 'Maasai Mara',
-        country: 'Kenya',
-        continent: 'Africa',
-        mood: 'wildlife',
-        hook: 'Community-owned conservancies where unhurried game drives protect migration corridors.',
-        experiencesCount: 6,
-        bestTime: 'July – October & Jan – Feb',
-        image: 'https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=80',
-        overview: 'Where you stay in the Mara shapes your entire safari. Bordering conservancies cap vehicle density, directly fund Maasai landowners, and allow guided bush walks you cannot experience inside crowded reserve gates.',
-        tips: [
-          'Ask your operator about vehicle-per-sighting limits before booking a safari.',
-          'Opt for community conservancies like Naboisho or Olare Motorogi for quieter wildlife encounters.',
-          'Visit a Maasai village only through transparent, community-led initiatives rather than staged roadside stops.'
-        ],
-        gygSearchUrl: 'https://www.getyourguide.com/maasai-mara-national-reserve-l32476/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured'
-      },
-      {
-        id: 'sacred-valley',
-        name: 'Sacred Valley & Machu Picchu',
-        country: 'Peru',
-        continent: 'Americas',
-        mood: 'adventure',
-        hook: 'Terraced Andean foothills, Quechua weaving cooperatives, and misty stone sanctuaries.',
-        experiencesCount: 9,
-        bestTime: 'May – September',
-        image: 'https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1000&q=80',
-        overview: 'Acclimatize slowly in the Sacred Valley before ascending to Machu Picchu. Spending two nights in Ollantaytambo or Pisac connects you with living Andean agriculture and natural-dye textile traditions.',
-        tips: [
-          'Book your specific Machu Picchu circuit ticket months ahead—Circuit 2 offers the classic panoramic vista.',
-          'Spend 48 hours in the Sacred Valley first (lower elevation than Cusco) to ease altitude adjustment.',
-          'Visit Chinchero weaving centers where artisans demonstrate backstrap loom techniques and cochineal dyeing.'
-        ],
-        gygSearchUrl: 'https://www.getyourguide.com/machu-picchu-l320/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured'
-      },
-      {
-        id: 'kyoto',
-        name: 'Kyoto',
-        country: 'Japan',
-        continent: 'Asia',
-        mood: 'culture',
-        hook: 'Quiet moss gardens at dawn, Uji matcha rituals, and centuries-old wooden machiya lanes.',
-        experiencesCount: 11,
-        bestTime: 'March – May & Oct – Nov',
-        image: 'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=80',
-        overview: 'Kyoto rewards early risers and side-street wanderers. Step two blocks away from famous temple gates and you will find neighborhood ceramicists, quiet canal paths, and intimate tea rooms.',
-        tips: [
-          'Visit Fushimi Inari or Arashiyama before 7:30 AM for peaceful trails and soft morning light.',
-          'Respect photography bans in Gion’s private lanes—keep cameras tucked away around maiko and geiko.',
-          'Book a small-group tea ceremony led by a licensed practitioner rather than a costumed photo studio.'
-        ],
-        gygSearchUrl: 'https://www.getyourguide.com/kyoto-l96826/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured'
-      },
-      {
-        id: 'oaxaca',
-        name: 'Oaxaca',
-        country: 'Mexico',
-        continent: 'Americas',
-        mood: 'food',
-        hook: 'Heirloom corn markets, artisanal palenques, and Zapotec craft villages in the Sierra Madre.',
-        experiencesCount: 7,
-        bestTime: 'October – April',
-        image: 'https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=1000&q=80',
-        overview: 'Oaxaca is Mexico’s culinary and artisan soul. From bustling abastos markets to family-run clay-pot mezcal distilleries in Santa Catarina Minas, every meal tells an ancestral story.',
-        tips: [
-          'Join a market-to-table cooking class with an Oaxacan home cook to understand complex mole ingredients.',
-          'Choose small-batch ancestral mezcal tastings that explain wild agave sustainability.',
-          'Explore Teotitlán del Valle for naturally dyed Zapotec wool rugs.'
-        ],
-        gygSearchUrl: 'https://www.getyourguide.com/oaxaca-l1640/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured'
-      },
-      {
-        id: 'cilento-amalfi',
-        name: 'Amalfi & Cilento Coast',
-        country: 'Italy',
-        continent: 'Europe',
-        mood: 'nature',
-        hook: 'High cliffside footpaths, terraced Sfusato lemon groves, and unhurried coastal villages.',
-        experiencesCount: 8,
-        bestTime: 'April – June & Sept – Oct',
-        image: 'https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1000&q=80',
-        overview: 'Trade gridlocked coastal roads for ancient stone mule paths high above the Tyrrhenian Sea, or continue south into Cilento National Park for quiet fishing harbors and farm-to-table olive groves.',
-        tips: [
-          'Hike the Sentiero degli Dei (Path of the Gods) early in the morning from Bomerano toward Nocelle.',
-          'Tour a family-run terraced lemon grove in Ravello or Amalfi to taste fresh limoncello at the source.',
-          'Travel in May or late September for warm seas without peak summer ferry queues.'
-        ],
-        gygSearchUrl: 'https://www.getyourguide.com/amalfi-coast-l1001/?partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured'
-      }
-    ];
+    const destinations = [];
 
     // 2. Travel Moods Data
     const moods = [
@@ -865,6 +751,7 @@
     // Render Destinations
     function renderDestinations() {
       const grid = document.getElementById('destinationsGrid');
+      if (!grid) return;
       const filtered = destinations.filter((d) => {
         const matchesContinent = activeContinent === 'all' || d.continent === activeContinent;
         const matchesSearch =
@@ -1273,7 +1160,5 @@ syncDirectory();
  scan(document);new MutationObserver(records=>records.forEach(r=>{if(r.type==='attributes')tag(r.target);else r.addedNodes.forEach(scan);})).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
 })();
 </script>
-<script src="/search-core.js" defer></script>
-<script src="/search.js" defer></script>
-<script src="/analytics.js" defer></script></body>
+<script src="/analytics.js" defer></script><script src="/search-core.js" defer></script><script src="/site-search.js" defer></script><script src="/search.js" defer></script></body>
 </html>

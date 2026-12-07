@@ -113,4 +113,6 @@ function installSearch(directory) {
     fs.writeFileSync(file,page);
   }
 }
+const {buildFeaturedDestinations}=await import('./build-featured.mjs');
+buildFeaturedDestinations(root);
 installSearch(root);

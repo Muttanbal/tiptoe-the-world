@@ -1,0 +1,229 @@
+{
+  "updatedOn": "2026-12-07",
+  "destinations": [
+    {
+      "id": "rotorua",
+      "name": "Rotorua",
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "mood": "culture",
+      "hook": "Steaming geothermal valleys, redwood canopy walks, and living Māori hospitality.",
+      "bestTime": "October – April",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ChampagnePool.jpg?width=1200",
+      "overview": "Set inside a collapsed volcanic caldera on New Zealand’s North Island, Rotorua invites travelers to look beyond surface sightseeing—learning directly from Te Arawa hosts and respecting fragile geothermal ecosystems.",
+      "tips": [
+        "Stay strictly on marked boardwalks in geothermal parks—crusts above boiling silica pools can be paper-thin.",
+        "Choose evening cultural experiences hosted by local marae communities rather than rushed photo stops.",
+        "Walk the Whakarewarewa Redwood Treewalk just after dusk when lanterns illuminate the 115-year-old giants."
+      ],
+      "gygSearchUrl": "https://www.getyourguide.com/s/?q=Rotorua%20New%20Zealand&partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured"
+    },
+    {
+      "id": "maasai-mara",
+      "name": "Maasai Mara",
+      "country": "Kenya",
+      "continent": "Africa",
+      "mood": "wildlife",
+      "hook": "Community-owned conservancies where unhurried game drives protect migration corridors.",
+      "bestTime": "July – October & Jan – Feb",
+      "image": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=80",
+      "overview": "Where you stay in the Mara shapes your entire safari. Bordering conservancies cap vehicle density, directly fund Maasai landowners, and allow guided bush walks you cannot experience inside crowded reserve gates.",
+      "tips": [
+        "Ask your operator about vehicle-per-sighting limits before booking a safari.",
+        "Opt for community conservancies like Naboisho or Olare Motorogi for quieter wildlife encounters.",
+        "Visit a Maasai village only through transparent, community-led initiatives rather than staged roadside stops."
+      ],
+      "gygSearchUrl": "https://www.getyourguide.com/s/?q=Maasai%20Mara%20Kenya&partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured"
+    },
+    {
+      "id": "sacred-valley",
+      "name": "Sacred Valley & Machu Picchu",
+      "country": "Peru",
+      "continent": "Americas",
+      "mood": "adventure",
+      "hook": "Terraced Andean foothills, Quechua weaving cooperatives, and misty stone sanctuaries.",
+      "bestTime": "May – September",
+      "image": "https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1000&q=80",
+      "overview": "Acclimatize slowly in the Sacred Valley before ascending to Machu Picchu. Spending two nights in Ollantaytambo or Pisac connects you with living Andean agriculture and natural-dye textile traditions.",
+      "tips": [
+        "Book your specific Machu Picchu circuit ticket months ahead—Circuit 2 offers the classic panoramic vista.",
+        "Spend 48 hours in the Sacred Valley first (lower elevation than Cusco) to ease altitude adjustment.",
+        "Visit Chinchero weaving centers where artisans demonstrate backstrap loom techniques and cochineal dyeing."
+      ],
+      "gygSearchUrl": "https://www.getyourguide.com/s/?q=Sacred%20Valley%20%26%20Machu%20Picchu%20Peru&partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured"
+    },
+    {
+      "id": "kyoto",
+      "name": "Kyoto",
+      "country": "Japan",
+      "continent": "Asia",
+      "mood": "culture",
+      "hook": "Quiet moss gardens at dawn, Uji matcha rituals, and centuries-old wooden machiya lanes.",
+      "bestTime": "March – May & Oct – Nov",
+      "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=80",
+      "overview": "Kyoto rewards early risers and side-street wanderers. Step two blocks away from famous temple gates and you will find neighborhood ceramicists, quiet canal paths, and intimate tea rooms.",
+      "tips": [
+        "Visit Fushimi Inari or Arashiyama before 7:30 AM for peaceful trails and soft morning light.",
+        "Respect photography bans in Gion’s private lanes—keep cameras tucked away around maiko and geiko.",
+        "Book a small-group tea ceremony led by a licensed practitioner rather than a costumed photo studio."
+      ],
+      "gygSearchUrl": "https://www.getyourguide.com/s/?q=Kyoto%20Japan&partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured"
+    },
+    {
+      "id": "oaxaca",
+      "name": "Oaxaca",
+      "country": "Mexico",
+      "continent": "Americas",
+      "mood": "food",
+      "hook": "Heirloom corn markets, artisanal palenques, and Zapotec craft villages in the Sierra Madre.",
+      "bestTime": "October – April",
+      "overview": "Oaxaca is Mexico’s culinary and artisan soul. From bustling abastos markets to family-run clay-pot mezcal distilleries in Santa Catarina Minas, every meal tells an ancestral story.",
+      "tips": [
+        "Join a market-to-table cooking class with an Oaxacan home cook to understand complex mole ingredients.",
+        "Choose small-batch ancestral mezcal tastings that explain wild agave sustainability.",
+        "Explore Teotitlán del Valle for naturally dyed Zapotec wool rugs."
+      ],
+      "gygSearchUrl": "https://www.getyourguide.com/s/?q=Oaxaca%20Mexico&partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured",
+      "imageCaption": "Traditional Oaxacan Cooking Class",
+      "featuredImage": {
+        "name": "Traditional Oaxacan Cooking Class",
+        "asset": "8c511aba2a5fc8f04d586d8a2091f7db8108ad0f601f1af280e6f74aab13159a.jpg",
+        "source": "https://www.getyourguide.com/oaxaca-de-juarez-l681/clase-de-cocina-tradicional-oaxaquena-t439657/",
+        "checkedAt": "2026-12-07",
+        "alt": "Traditional Oaxacan Cooking Class — activity photo from GetYourGuide"
+      }
+    },
+    {
+      "id": "cilento-amalfi",
+      "name": "Amalfi & Cilento Coast",
+      "country": "Italy",
+      "continent": "Europe",
+      "mood": "nature",
+      "hook": "High cliffside footpaths, terraced Sfusato lemon groves, and unhurried coastal villages.",
+      "bestTime": "April – June & Sept – Oct",
+      "overview": "Trade gridlocked coastal roads for ancient stone mule paths high above the Tyrrhenian Sea, or continue south into Cilento National Park for quiet fishing harbors and farm-to-table olive groves.",
+      "tips": [
+        "Hike the Sentiero degli Dei (Path of the Gods) early in the morning from Bomerano toward Nocelle.",
+        "Tour a family-run terraced lemon grove in Ravello or Amalfi to taste fresh limoncello at the source.",
+        "Travel in May or late September for warm seas without peak summer ferry queues."
+      ],
+      "gygSearchUrl": "https://www.getyourguide.com/s/?q=Amalfi%20%26%20Cilento%20Coast%20Italy&partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured",
+      "imageCaption": "Amalfi Monumental Garden Tour",
+      "featuredImage": {
+        "name": "Amalfi Monumental Garden Tour",
+        "asset": "6386ab17ddd832e0d624450c92effb02cef7c52144234540d7b21dcbfaeea62d.jpg",
+        "source": "https://www.getyourguide.com/amalfi-l699/lemons-breathtaking-views-amalfi-monumental-garden-tour-t932718/",
+        "checkedAt": "2026-12-07",
+        "alt": "Amalfi Monumental Garden Tour — activity photo from GetYourGuide"
+      }
+    },
+    {
+      "id": "queenstown",
+      "name": "Queenstown",
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "mood": "adventure nature",
+      "hook": "Lakefront strolls, mountain scenery and river adventures in the Southern Lakes.",
+      "overview": "Set aside time for Queenstown’s lake and mountain setting as well as its adventure activities. A cruise, a walking trail and a guided river outing offer different ways to explore.",
+      "tips": [
+        "Balance a booked adventure with time beside Lake Whakatipu.",
+        "Check transport arrangements for experiences outside the town centre.",
+        "Allow a separate full day for a Milford Sound coach and cruise."
+      ],
+      "source": "https://www.queenstownnz.co.nz/things-to-do/",
+      "productId": "109951",
+      "gygSearchUrl": "https://www.getyourguide.com/s/?q=Queenstown%20New%20Zealand&partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured",
+      "imageCaption": "Shotover Jet"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "country": "France",
+      "continent": "Europe",
+      "mood": "culture food",
+      "hook": "Art-filled museums, neighbourhood cafés and a different view from the Seine.",
+      "overview": "Build a Paris visit around a few neighbourhoods rather than a long checklist. Combine time in a museum with a riverside walk and space to stop at a café.",
+      "tips": [
+        "Group visits by neighbourhood to reduce travel across the city.",
+        "Check the entry time and meeting instructions for booked museum visits.",
+        "Compare the departure points before choosing a Seine cruise."
+      ],
+      "source": "https://parisjetaime.com/eng/",
+      "productId": "193940",
+      "gygSearchUrl": "https://www.getyourguide.com/s/?q=Paris%20France&partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured",
+      "imageCaption": "Seine River Cruise"
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "country": "Italy",
+      "continent": "Europe",
+      "mood": "culture food",
+      "hook": "Ancient monuments, lively piazzas and evenings around neighbourhood tables.",
+      "overview": "Rome’s historic sites sit within a living city of squares, markets and neighbourhood streets. Leave room between major visits to explore on foot and pause over a meal.",
+      "tips": [
+        "Choose a manageable group of nearby sights for each day.",
+        "Read which Colosseum areas and entry arrangements your selected tour includes.",
+        "Compare a walking tour with a golf-cart or sidecar experience."
+      ],
+      "source": "https://www.turismoroma.it/en",
+      "productId": "195566",
+      "gygSearchUrl": "https://www.getyourguide.com/s/?q=Rome%20Italy&partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured",
+      "imageCaption": "Colosseum Guided Tour"
+    },
+    {
+      "id": "sydney",
+      "name": "Sydney",
+      "country": "Australia",
+      "continent": "Oceania",
+      "mood": "culture adventure",
+      "hook": "Harbour architecture, coastal walks and time in the surf at Bondi.",
+      "overview": "Sydney brings its harbour and coastline into everyday sightseeing. Combine a visit around the Opera House with a ferry journey or a beach outing, then decide whether to add an active experience.",
+      "tips": [
+        "Allow time to get between the harbour and the ocean beaches.",
+        "Check the meeting point for an Opera House tour.",
+        "Choose a surf lesson that matches your experience and confidence."
+      ],
+      "source": "https://www.getyourguide.com/sydney-l200/",
+      "productId": "28787",
+      "gygSearchUrl": "https://www.getyourguide.com/s/?q=Sydney%20Australia&partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured",
+      "imageCaption": "Sydney Opera House"
+    },
+    {
+      "id": "cape-town",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "continent": "Africa",
+      "mood": "nature culture",
+      "hook": "Mountain views, coastal scenery and neighbourhoods with stories to share.",
+      "overview": "Build a Cape Town stay around its mix of nature, food and cultural visits. Keep some flexibility for the mountain and allow a full outing for destinations around the Cape Peninsula.",
+      "tips": [
+        "Check current operating conditions before a mountain visit.",
+        "Compare the stops and transport included in a peninsula tour.",
+        "Consult local visitor guidance when planning how to get around."
+      ],
+      "source": "https://www.capetown.travel/",
+      "productId": "960134",
+      "gygSearchUrl": "https://www.getyourguide.com/s/?q=Cape%20Town%20South%20Africa&partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured",
+      "imageCaption": "Table Mountain"
+    },
+    {
+      "id": "bali",
+      "name": "Bali",
+      "country": "Indonesia",
+      "continent": "Asia",
+      "mood": "culture nature food",
+      "hook": "Temple performances, volcanic landscapes and Balinese cooking traditions.",
+      "overview": "Choose a part of Bali as a base and give yourself time to explore nearby. Cultural performances, a cooking class and guided outdoor activities can each become the focus of a day.",
+      "tips": [
+        "Group outings geographically rather than crossing the island repeatedly.",
+        "Read the entry and clothing guidance before a temple visit.",
+        "Compare the start time and physical demands of a Mount Batur hike."
+      ],
+      "source": "https://www.getyourguide.com/bali-l347/",
+      "productId": "1088422",
+      "gygSearchUrl": "https://www.getyourguide.com/s/?q=Bali%20Indonesia&partner_id=MYN4RIJ&utm_medium=travel_agent&travel_agent=1&cmp=tiptoe_featured",
+      "imageCaption": "Uluwatu Kecak Fire Dance"
+    }
+  ]
+}
