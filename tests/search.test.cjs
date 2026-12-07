@@ -1,0 +1,50 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const core=require('../search-core.js');
+const root=path.join(__dirname,'..');
+const entries=JSON.parse(fs.readFileSync(path.join(root,'search-index.json')));
+test('all five regions and existing destinations are indexed',()=>{
+  assert.equal(new Set(entries.map(e=>e.region)).size,5);
+  for(const q of ['Auckland','Paris','Nairobi','Bangkok','New York','Samoa','Birmingham']) assert.ok(core.search(entries,q).length,q);
+  assert.ok(entries.filter(e=>e.type==='destination').length>500);
+});
+test('attraction aliases, diacritics, alternate names and typos',()=>{
+  for(const [q,name] of [['Eifel Tower','Eiffel Tower'],['Coliseum','Colosseum'],['Hobbit Town','Hobbiton Movie Set'],['Halong Bay','Hạ Long Bay'],['Machu Pichu','Machu Picchu'],['Sagrada Familia','Sagrada Família'],['Ayasofya','Hagia Sophia'],['Eiffle Tower','Eiffel Tower']]) assert.equal(core.search(entries,q)[0]?.name,name,q);
+  assert.ok(core.search(entries,'Marrakesh').some(e=>e.name==='Marrakech'));
+  assert.ok(core.search(entries,'Turkey').some(e=>e.country==='Türkiye'));
+  assert.ok(core.search(entries,'Saigon').some(e=>e.name==='Ho Chi Minh City'));
+});
+test('activity selection is an AND filter, including destination context',()=>{
+  assert.equal(core.search(entries,'Paris','wildlife').length,0);
+  assert.ok(core.search(entries,'Paris','culture').some(e=>e.name==='Eiffel Tower'));
+  assert.ok(core.search(entries,'New Zealand','nature').some(e=>e.name==='Milford Sound'));
+  assert.ok(core.search(entries,'','food').length);
+  assert.ok(core.search(entries,'Bangkok','food').some(e=>e.type==='attraction'));
+  assert.equal(core.search(entries,'Hobbiton','food').length,0);
+});
+test('Wai-o-Tapu regression: punctuation, spacing and alternative spelling',()=>{
+  for(const query of ['Wai-o-Tapu','Waiotapu','Wai o tapu','wai-o-tapu rotorua','Champagne Pool']) {
+    const result=core.search(entries,query)[0];
+    assert.equal(result?.name,'Wai-O-Tapu',query);
+    assert.equal(result.href,'/attractions/new-zealand/wai-o-tapu/');
+    assert.ok(core.search(entries,query,'nature').length,query);
+  }
+});
+test('multiple query terms and unknown input',()=>{
+  assert.ok(core.search(entries,'Eiffel Paris').some(e=>e.name==='Eiffel Tower'));
+  assert.equal(core.search(entries,'zzzzzzzzzzzz').length,0);
+  assert.equal(core.search(entries,'<script>alert(1)</script>').length,0);
+});
+test('all attraction links have static social metadata and relevant booking queries',()=>{
+  const attractions=entries.filter(e=>e.type==='attraction');assert.ok(attractions.length>=50);
+  assert.equal(new Set(attractions.map(e=>e.href)).size,attractions.length);
+  for(const a of attractions){const page=fs.readFileSync(path.join(root,a.href,'index.html'),'utf8');assert.ok(page.includes('property="og:url" content="https://tiptoetheworld.com'+a.href+'"'));assert.ok(page.includes('property="og:title"'));assert.ok(page.includes('partner_id=MYN4RIJ'));assert.ok(page.includes(encodeURIComponent(a.name).replace(/%20/g,'+')));}
+});
+test('automation exports contain every permanent attraction URL',()=>{
+  const links=JSON.parse(fs.readFileSync(path.join(root,'attraction-links.json')));
+  const csv=fs.readFileSync(path.join(root,'attraction-links.csv'),'utf8');
+  for(const a of links) assert.ok(csv.includes(a.url));
+  assert.equal(links.length,entries.filter(e=>e.type==='attraction').length);
+});

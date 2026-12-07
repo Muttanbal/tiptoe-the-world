@@ -96,6 +96,7 @@
   <meta name="google-site-verification" content="y5GSnBWWonNbAyuW2YGxJ69J5tsElYVF-orSzgMj-K4" />
   <link rel="icon" type="image/jpeg" href="/867258581_18149137765545198_6068120908994085557_n.jpg" />
   <meta name="theme-color" content="#1E2421" />
+<link rel="stylesheet" href="/search.css">
 </head>
 <body class="bg-cream text-forest selection:bg-terracotta/20 selection:text-forest">
 
@@ -219,9 +220,9 @@
                   <div class="w-full">
                     <label for="quickDestInput" class="block text-[10px] uppercase tracking-wider font-semibold text-moss">Where are you curious about?</label>
                     <input
-                      id="quickDestInput"
+                      maxlength="200" id="quickDestInput"
                       type="text"
-                      placeholder="e.g., Rotorua, Kyoto, Kenya, Peru..."
+                      placeholder="City, country or attraction"
                       class="w-full bg-transparent text-sm text-forest placeholder-forest/45 focus:outline-none font-medium"
                     />
                   </div>
@@ -303,6 +304,7 @@
       </div>
     </section>
 
+<section id="search-results" hidden aria-labelledby="search-heading"><h2 id="search-heading">Destinations &amp; attractions</h2><p id="search-status" role="status" aria-live="polite"></p><button id="clear-search" type="button">Clear search and filters</button><div id="search-result-list"></div><button id="search-more" hidden type="button">Show more</button><p><a href="/attraction-links.csv">Download attraction links for automations (CSV)</a></p></section>
     <!-- ===================================================================== -->
     <!-- 4. EDITOR'S PICKS: FEATURED DESTINATIONS                              -->
     <!-- ===================================================================== -->
@@ -532,7 +534,8 @@
         </div>
       </div>
     </section>
-  </main>
+  
+</main>
 
   <!-- ===================================================================== -->
   <!-- 10. CLEAN FOOTER                                                      -->
@@ -1190,27 +1193,6 @@
     });
 
     // Hero Quick Search Form
-    document.getElementById('quickSearchForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      searchQuery = document.getElementById('quickDestInput').value.trim().toLowerCase();
-      const selectedMood = document.getElementById('quickMoodSelect').value;
-
-      activeContinent = 'all';
-      filterByContinent('all');
-
-      activeMood = selectedMood;
-      renderMoods();
-      renderExperiences();
-
-      if (searchQuery) {
-        return;
-      } else if (selectedMood !== 'all') {
-        document.getElementById('curated-experiences').scrollIntoView({ behavior: 'smooth' });
-      } else {
-        document.getElementById('destinations').scrollIntoView({ behavior: 'smooth' });
-      }
-    });
-
     // Newsletter Form
     document.getElementById('newsletterForm').addEventListener('submit', (e) => {
       e.preventDefault();
@@ -1275,21 +1257,7 @@ window.addEventListener('hashchange',syncDirectory);
 syncDirectory();
 })();
 </script>
-<script>
-(function(){
- const form=document.getElementById('quickSearchForm'),input=document.getElementById('quickDestInput'),results=document.getElementById('directorySearchResults');
- const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
- const entries=(window.tiptoeDirectory||[]).flatMap(({region,countries})=>countries.flatMap(c=>[{name:c.name,detail:region,href:'#'+region+'/'+c.country},...c.cities.map(d=>({name:d.name,detail:c.name,href:'#'+region+'/'+c.country+'/'+d.slug}))]));
- function show(){
-  const q=norm(input.value);results.replaceChildren();results.classList.toggle('hidden',!q);if(!q)return;
-  const matches=entries.filter(e=>norm(e.name+' '+e.detail).includes(q)).sort((a,b)=>Number(norm(b.name)===q)-Number(norm(a.name)===q)||Number(norm(b.name).startsWith(q))-Number(norm(a.name).startsWith(q)));
-  const heading=document.createElement('p');heading.className='text-xs font-semibold mb-2';heading.textContent=matches.length?matches.length+' matching destinations'+(matches.length>12?' — showing first 12':''):'No matching destinations. Try another place name.';results.append(heading);
-  const list=document.createElement('div');list.className='grid gap-1 max-h-60 overflow-y-auto';
-  matches.slice(0,12).forEach(e=>{const a=document.createElement('a');a.href=e.href;a.className='block rounded-lg px-3 py-2 bg-sand hover:bg-stoneLine text-sm';a.textContent=e.name+' — '+e.detail;a.addEventListener('click',()=>{results.classList.add('hidden');if(location.hash===e.href)document.getElementById(e.href.slice(1).split('/')[0]+'-directory')?.scrollIntoView({block:'start'});});list.append(a)});results.append(list);
- }
- input.addEventListener('input',show);form.addEventListener('submit',e=>{if(norm(input.value)){e.preventDefault();show();}}); 
-})();
-</script>
+
 <script>
 (function(){
  function tag(a){
@@ -1305,5 +1273,7 @@ syncDirectory();
  scan(document);new MutationObserver(records=>records.forEach(r=>{if(r.type==='attributes')tag(r.target);else r.addedNodes.forEach(scan);})).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
 })();
 </script>
+<script src="/search-core.js" defer></script>
+<script src="/search.js" defer></script>
 <script src="/analytics.js" defer></script></body>
 </html>

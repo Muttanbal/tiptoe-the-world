@@ -1,0 +1,11 @@
+[build]
+  command = "node scripts/build-search.mjs && node --test tests/search.test.cjs"
+  publish = "."
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[headers]]
+  for = "/search-index.json"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

@@ -1,0 +1,16 @@
+# Destination and attraction search
+
+The homepage searches the five region directories in `index.html`, supplements the countries used by featured content, and adds the curated landmarks in `attractions.json`. This is a maintained editorial catalogue, not a live inventory of every attraction worldwide. Availability and booking details come from GetYourGuide after following an experience link.
+
+Run `node scripts/build-search.mjs` then `node --test tests/search.test.cjs`. Netlify runs both commands before publishing the repository root from `homepage-v2`.
+
+Search accepts city, country, landmark and activity words. It normalizes accents and punctuation, includes named aliases and tolerates a single edit in words of five or more characters. The travel style selector intersects the text results. Only destinations with relevant descriptive text or a curated attraction receive activity categories; unclassified destinations remain searchable with All Travel Styles.
+
+Attraction URLs are permanent static pages: `/attractions/{country}/{attraction}/`. Each includes canonical and Open Graph metadata in its initial HTML for Facebook crawlers. Keep existing slugs stable when updating titles. These are attraction-specific GetYourGuide searches rather than promises of a particular ticket product.
+
+Facebook automation sources:
+
+- `https://tiptoetheworld.com/attraction-links.csv`
+- `https://tiptoetheworld.com/attraction-links.json`
+
+Each row provides the name, country, city, categories and absolute attraction URL. The generated pages and search index are committed so the repository also works as a static site. The build refreshes them from the source catalogue. New attraction pages are included in `sitemap.xml`.
