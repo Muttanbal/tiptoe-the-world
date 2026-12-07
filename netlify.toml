@@ -15,3 +15,9 @@
   to = "https://www.getyourguide.com/s/?q=Hobbiton+Movie+Set+Matamata+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
+
+[[redirects]]
+  from = "/go/waitomo"
+  to = "https://www.getyourguide.com/s/?q=Waitomo+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
