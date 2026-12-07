@@ -1,0 +1,22 @@
+{
+  "license": "Unsplash License",
+  "licenseUrl": "https://unsplash.com/license",
+  "checkedAt": "2026-12-07",
+  "displayVerifiedOn": "2026-12-07",
+  "provider": "Unsplash",
+  "modifications": "Responsive resizing and display cropping through the Unsplash image CDN; source photographs are not edited or downloaded.",
+  "placements": "Popular experience cards, their individual guide heroes and guide social previews",
+  "purpose": "Destination context photographs, not photographs of every advertised activity. Each display includes a destination label and photographer credit.",
+  "destinations": {
+    "Rotorua": {"asset":"photo-1610972399594-f66f4ff82d53","source":"https://unsplash.com/photos/green-water-and-white-clouds-kMZF-A8eIwI","photographer":"Holger Offermann","alt":"Steam over the colourful Champagne Pool at Wai-O-Tapu near Rotorua","caption":"Destination photo: Wai-O-Tapu, near Rotorua"},
+    "Queenstown": {"asset":"photo-1710348672935-ffddef5b03a7","source":"https://unsplash.com/photos/a-view-of-a-city-and-a-lake-from-the-top-of-a-mountain-WqtD1_H20lA","photographer":"Lisha Riabinina","alt":"Queenstown and Lake Wakatipu viewed from the surrounding hills","caption":"Destination photo: Queenstown and Lake Wakatipu"},
+    "Paris": {"asset":"photo-1439393161192-32360eb753f1","source":"https://unsplash.com/photos/eiffel-tower-paris-w7riMytN6Wk","photographer":"Pedro Gandra","alt":"The Eiffel Tower against a blue sky in Paris","caption":"Destination photo: Eiffel Tower, Paris"},
+    "Rome": {"asset":"photo-1515173792234-45cf00e907eb","source":"https://unsplash.com/photos/colosseum-italy-DjbrQ9fUfXI","photographer":"Craig Zdanowicz","alt":"The exterior of the Colosseum in Rome","caption":"Destination photo: Colosseum, Rome"},
+    "Sydney": {"asset":"photo-1524820197278-540916411e20","source":"https://unsplash.com/photos/sydney-opera-house-DLbCETd599Y","photographer":"Johnny Bhalla","alt":"Sydney Opera House beside the harbour","caption":"Destination photo: Sydney Opera House"},
+    "Cape Town": {"asset":"photo-1770553129625-9a0803c9e645","source":"https://unsplash.com/photos/table-mountain-overlooking-cape-town-under-a-cloudy-sky-Muu7sFmLfaY","photographer":"Jörg Hamel","alt":"Table Mountain overlooking Cape Town beneath clouds","caption":"Destination photo: Table Mountain and Cape Town"},
+    "New York City": {"asset":"photo-1767749605442-a30dc1a1021c","source":"https://unsplash.com/photos/new-york-city-skyline-at-night-with-tall-buildings-hGiIm9_993Y","photographer":"Yilei (Jerry) Bao","alt":"The New York City skyline illuminated at night","caption":"Destination photo: New York City skyline"},
+    "Dubai": {"asset":"photo-1496568816309-51d7c20e3b21","source":"https://unsplash.com/photos/dubai-skyline-at-low-sun-6oUsyeYXgTg","photographer":"Piotr Chrobot","alt":"Dubai skyline and roads in warm early light","caption":"Destination photo: Dubai skyline"},
+    "Tokyo": {"asset":"photo-1788624009753-e0ef096e8597","source":"https://unsplash.com/photos/tokyo-tower-and-city-skyline-9CkUevGsgVg","photographer":"Jonathan Phelps","alt":"Tokyo city buildings and trees beside a moat","caption":"Destination photo: Tokyo cityscape"},
+    "Bali": {"asset":"photo-1559628233-e9eb5d83882f","source":"https://unsplash.com/photos/aerial-photography-of-rice-terraces-during-daytime-RilOr-xIJgM","photographer":"Silas Baisch","alt":"An aerial view of the Tegallalang rice terraces in Bali","caption":"Destination photo: rice terraces, Bali"}
+  }
+}

@@ -10,3 +10,9 @@ Existing destination mappings require reconciliation with this register. Austral
 
 ## Records
 No individual provenance records verified yet.
+
+## Popular experience destination photographs — 7 December 2026
+
+The ten destination photographs in `../popular-images.json` have source-page location, photographer and free Unsplash licence evidence checked, and were visually inspected in the browser. All ten loaded successfully at a requested width of 640 pixels. The register preserves the provider asset IDs, original photo-page URLs, photographers, licence URL, alt text, destination captions and verification date. Photographer profile URLs are not separately recorded; attribution links point to each original photograph page.
+
+These images illustrate destinations rather than every individual activity. They are used on 41 collection cards and their individual guides with explicit destination captions and visible credits. They are remotely served through the Unsplash image CDN with responsive resizing and display cropping. Existing candidate photographs and their review status are unchanged.

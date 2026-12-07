@@ -103,3 +103,18 @@ test('new activity aliases and wellness and family filters are searchable',()=>{
   assert.equal(core.search(entries,'Kaituna River Rafting','wellness').length,0);
   assert.throws(()=>core.experienceUrl({bookingUrl:'https://example.com/tour-t123/'}));
 });
+test('popular cards and guides use credited, labelled destination photos',()=>{
+  const register=JSON.parse(fs.readFileSync(path.join(root,'popular-images.json'),'utf8'));
+  assert.equal(Object.keys(register.destinations).length,10);
+  assert.equal(register.licenseUrl,'https://unsplash.com/license');
+  const collection=fs.readFileSync(path.join(root,'popular-experiences/index.html'),'utf8');
+  assert.equal(collection.split('data-activity-photo').length-1,41);
+  for(const a of entries.filter(a=>a.popular)){
+    const photo=register.destinations[a.city];assert.ok(photo,a.city);assert.match(photo.asset,/^photo-\d+-[a-f0-9]+$/);
+    assert.equal(new URL(photo.source).hostname,'unsplash.com');assert.ok(photo.photographer);assert.ok(photo.caption.startsWith('Destination photo:'));
+    const page=fs.readFileSync(path.join(root,a.href,'index.html'),'utf8');
+    assert.equal(page.split('data-activity-photo').length-1,1);assert.ok(page.includes(photo.asset));assert.ok(page.includes(photo.source));
+    assert.ok(page.includes('loading="eager"'));assert.ok(page.includes('srcset='));assert.ok(page.includes('width="1200" height="750"'));assert.ok(page.includes('/activity-images.js'));
+  }
+  assert.ok(collection.includes('loading="lazy"'));
+});
