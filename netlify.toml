@@ -9,3 +9,9 @@
   for = "/search-index.json"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+[[redirects]]
+  from = "/go/hobbiton"
+  to = "https://www.getyourguide.com/s/?q=Hobbiton+Movie+Set+Matamata+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
