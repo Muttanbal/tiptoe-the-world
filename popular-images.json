@@ -1,22 +1,254 @@
 {
-  "license": "Unsplash License",
-  "licenseUrl": "https://unsplash.com/license",
+  "provider": "GetYourGuide",
   "checkedAt": "2026-12-07",
-  "displayVerifiedOn": "2026-12-07",
-  "provider": "Unsplash",
-  "modifications": "Responsive resizing and display cropping through the Unsplash image CDN; source photographs are not edited or downloaded.",
-  "placements": "Popular experience cards, their individual guide heroes and guide social previews",
-  "purpose": "Destination context photographs, not photographs of every advertised activity. Each display includes a destination label and photographer credit.",
-  "destinations": {
-    "Rotorua": {"asset":"photo-1610972399594-f66f4ff82d53","source":"https://unsplash.com/photos/green-water-and-white-clouds-kMZF-A8eIwI","photographer":"Holger Offermann","alt":"Steam over the colourful Champagne Pool at Wai-O-Tapu near Rotorua","caption":"Destination photo: Wai-O-Tapu, near Rotorua"},
-    "Queenstown": {"asset":"photo-1710348672935-ffddef5b03a7","source":"https://unsplash.com/photos/a-view-of-a-city-and-a-lake-from-the-top-of-a-mountain-WqtD1_H20lA","photographer":"Lisha Riabinina","alt":"Queenstown and Lake Wakatipu viewed from the surrounding hills","caption":"Destination photo: Queenstown and Lake Wakatipu"},
-    "Paris": {"asset":"photo-1439393161192-32360eb753f1","source":"https://unsplash.com/photos/eiffel-tower-paris-w7riMytN6Wk","photographer":"Pedro Gandra","alt":"The Eiffel Tower against a blue sky in Paris","caption":"Destination photo: Eiffel Tower, Paris"},
-    "Rome": {"asset":"photo-1515173792234-45cf00e907eb","source":"https://unsplash.com/photos/colosseum-italy-DjbrQ9fUfXI","photographer":"Craig Zdanowicz","alt":"The exterior of the Colosseum in Rome","caption":"Destination photo: Colosseum, Rome"},
-    "Sydney": {"asset":"photo-1524820197278-540916411e20","source":"https://unsplash.com/photos/sydney-opera-house-DLbCETd599Y","photographer":"Johnny Bhalla","alt":"Sydney Opera House beside the harbour","caption":"Destination photo: Sydney Opera House"},
-    "Cape Town": {"asset":"photo-1770553129625-9a0803c9e645","source":"https://unsplash.com/photos/table-mountain-overlooking-cape-town-under-a-cloudy-sky-Muu7sFmLfaY","photographer":"Jörg Hamel","alt":"Table Mountain overlooking Cape Town beneath clouds","caption":"Destination photo: Table Mountain and Cape Town"},
-    "New York City": {"asset":"photo-1767749605442-a30dc1a1021c","source":"https://unsplash.com/photos/new-york-city-skyline-at-night-with-tall-buildings-hGiIm9_993Y","photographer":"Yilei (Jerry) Bao","alt":"The New York City skyline illuminated at night","caption":"Destination photo: New York City skyline"},
-    "Dubai": {"asset":"photo-1496568816309-51d7c20e3b21","source":"https://unsplash.com/photos/dubai-skyline-at-low-sun-6oUsyeYXgTg","photographer":"Piotr Chrobot","alt":"Dubai skyline and roads in warm early light","caption":"Destination photo: Dubai skyline"},
-    "Tokyo": {"asset":"photo-1788624009753-e0ef096e8597","source":"https://unsplash.com/photos/tokyo-tower-and-city-skyline-9CkUevGsgVg","photographer":"Jonathan Phelps","alt":"Tokyo city buildings and trees beside a moat","caption":"Destination photo: Tokyo cityscape"},
-    "Bali": {"asset":"photo-1559628233-e9eb5d83882f","source":"https://unsplash.com/photos/aerial-photography-of-rice-terraces-during-daytime-RilOr-xIJgM","photographer":"Silas Baisch","alt":"An aerial view of the Tegallalang rice terraces in Bali","caption":"Destination photo: rice terraces, Bali"}
+  "guidelines": "https://partner.getyourguide.support/hc/en-us/articles/37260265726493-Partner-Pages-Content-Guidelines",
+  "usage": "GetYourGuide-provided activity listing imagery used to promote the same affiliate-linked activity. No city fallback. Thumbnails and inline guide photos; no supplier hero banner.",
+  "activities": {
+    "10505": {
+      "name": "Louvre Museum",
+      "asset": "82dc189c53745ee77bd25559d0a0baaa822b5753f4df605da909aa414442a4ee.jpeg",
+      "source": "https://www.getyourguide.com/paris-l16/quick-entrance-louvre-museum-3-hour-tour-t10505/",
+      "alt": "Louvre Museum — activity photo from GetYourGuide"
+    },
+    "13261": {
+      "name": "Blue Mountains Scenic World Day Trip",
+      "asset": "28b17c211f283b84ebae832fe507438946d522b2052943186fedf5bdc54c7b49.jpg",
+      "source": "https://www.getyourguide.com/sydney-l200/blue-mountain-small-group-scenic-world-wildlife-waterfall-t13261/",
+      "alt": "Blue Mountains Scenic World Day Trip — activity photo from GetYourGuide"
+    },
+    "25560": {
+      "name": "Bondi Beach Surf Lesson",
+      "asset": "5715b4a63998e.jpeg",
+      "source": "https://www.getyourguide.com/sydney-l200/from-bondi-beach-fun-2-hour-surf-experience-for-beginners-t25560/",
+      "alt": "Bondi Beach Surf Lesson — activity photo from GetYourGuide"
+    },
+    "28787": {
+      "name": "Sydney Opera House",
+      "asset": "6c32bc1f58140327d216215787df69c33d2f3e053132a8ba667bd3d75e45b45e.jpg",
+      "source": "https://www.getyourguide.com/sydney-l200/the-sydney-opera-house-tour-t28787/",
+      "alt": "Sydney Opera House — activity photo from GetYourGuide"
+    },
+    "37483": {
+      "name": "Top of the Rock",
+      "asset": "137bde37ec9599259a923a6a8fc663294520125b84b3633e0d8701d1e6e46481.jpg",
+      "source": "https://www.getyourguide.com/new-york-city-l59/new-york-city-top-of-the-rock-observation-deck-ticket-t37483/",
+      "alt": "Top of the Rock — activity photo from GetYourGuide"
+    },
+    "49019": {
+      "name": "Burj Khalifa",
+      "asset": "efd3408a1c1cfb70521ee85f3169cd7b74262dcfcf1617f96d615343b90ace3c.jpg",
+      "source": "https://www.getyourguide.com/dubai-l173/dubai-burj-khalifa-levels-124-125-entry-ticket-options-t49019/",
+      "alt": "Burj Khalifa — activity photo from GetYourGuide"
+    },
+    "59772": {
+      "name": "Dubai Jet Ski Tour",
+      "asset": "95f6d5fef5b9f827f80c81ec4a527ca2005aa13cc3b524e3384efc5dd386ddf8.jpeg",
+      "source": "https://www.getyourguide.com/dubai-l173/dubai-jetski-to-burj-arab-atlantis-w-pic-video-icecream-t59772/",
+      "alt": "Dubai Jet Ski Tour — activity photo from GetYourGuide"
+    },
+    "62214": {
+      "name": "Vatican Museums",
+      "asset": "5f16d60b18470.jpeg",
+      "source": "https://www.getyourguide.com/rome-l33/skip-the-line-vatican-museums-sistine-chapel-ticket-t62214/",
+      "alt": "Vatican Museums — activity photo from GetYourGuide"
+    },
+    "66215": {
+      "name": "Sainte-Chapelle and Conciergerie",
+      "asset": "58e665f0027d0.jpeg",
+      "source": "https://www.getyourguide.com/paris-l16/sainte-chapelle-and-conciergerie-combined-ticket-t66215/",
+      "alt": "Sainte-Chapelle and Conciergerie — activity photo from GetYourGuide"
+    },
+    "67792": {
+      "name": "Dubai Desert Safari",
+      "asset": "620733cf78f74.jpeg",
+      "source": "https://www.getyourguide.com/dubai-l173/from-dubai-private-6-hour-desert-safari-dubai-w-bbq-t67792/",
+      "alt": "Dubai Desert Safari — activity photo from GetYourGuide"
+    },
+    "68762": {
+      "name": "Cape of Good Hope and Penguins Tour",
+      "asset": "64428b51c71a6.jpeg",
+      "source": "https://www.getyourguide.com/cape-town-l103/cape-town-cape-of-good-hope-penguins-day-tour-with-pickup-t68762/",
+      "alt": "Cape of Good Hope and Penguins Tour — activity photo from GetYourGuide"
+    },
+    "97437": {
+      "name": "Mount Batur Sunrise Hike",
+      "asset": "3a59e3fbcf6c148c.jpeg",
+      "source": "https://www.getyourguide.com/bali-l347/bali-sunrise-mount-batur-hike-with-breakfast-t97437/",
+      "alt": "Mount Batur Sunrise Hike — activity photo from GetYourGuide"
+    },
+    "109024": {
+      "name": "9/11 Memorial and Museum",
+      "asset": "f3b7550aa01e06ac.jpeg",
+      "source": "https://www.getyourguide.com/new-york-city-l59/911-memorial-museum-admission-skip-the-ticket-line-t109024/",
+      "alt": "9/11 Memorial and Museum — activity photo from GetYourGuide"
+    },
+    "109951": {
+      "name": "Shotover Jet",
+      "asset": "d55b5a10dfe2b69a77b62da955ece8113f7d132e6d89c7168e7eb423440779c1.jpg",
+      "source": "https://www.getyourguide.com/queenstown-l498/queenstown-shotover-river-extreme-jet-boat-experience-t109951/",
+      "alt": "Shotover Jet — activity photo from GetYourGuide"
+    },
+    "115647": {
+      "name": "Mitai Māori Village",
+      "asset": "596d73b2080c5.jpeg",
+      "source": "https://www.getyourguide.com/rotorua-l1398/from-rotorua-maori-village-3-hour-evening-cultural-tour-t115647/",
+      "alt": "Mitai Māori Village — activity photo from GetYourGuide"
+    },
+    "121914": {
+      "name": "Rotorua Canopy Tours",
+      "asset": "6f05cb9d12ff31dc36422bd780b340586c9d57bcac4acc2c55ec7c8310ff3c1e.png",
+      "source": "https://www.getyourguide.com/rotorua-l1398/rotorua-6-ziplines-swing-bridges-wildlife-encounters-t121914/",
+      "alt": "Rotorua Canopy Tours — activity photo from GetYourGuide"
+    },
+    "129952": {
+      "name": "Walter Peak BBQ Cruise",
+      "asset": "9f6b658a114a4f28d0e7ade8ccc8d6179d54993695cf0b1450b7bcb9508e2ad6.jpg",
+      "source": "https://www.getyourguide.com/queenstown-l498/queenstown-walter-peak-gourmet-bbq-lake-whakatipu-cruise-t129952/",
+      "alt": "Walter Peak BBQ Cruise — activity photo from GetYourGuide"
+    },
+    "178664": {
+      "name": "Kaituna River Rafting",
+      "asset": "5b7cab20d35a7.jpeg",
+      "source": "https://www.getyourguide.com/rotorua-l1398/rafting-rotorua-kaituna-river-white-water-experience-t178664/",
+      "alt": "Kaituna River Rafting — activity photo from GetYourGuide"
+    },
+    "188556": {
+      "name": "Milford Sound Coach and Cruise",
+      "asset": "61b7f70f2f5c9.jpeg",
+      "source": "https://www.getyourguide.com/queenstown-l498/queenstown-milford-sound-early-bird-coach-cruise-day-trip-t188556/",
+      "alt": "Milford Sound Coach and Cruise — activity photo from GetYourGuide"
+    },
+    "193940": {
+      "name": "Seine River Cruise",
+      "asset": "0df590a52b7317867beb7ebc2935e2fb019fbbac9d405608326c1f8a06d690be.jpg",
+      "source": "https://www.getyourguide.com/paris-l16/paris-1-hour-seine-cruise-departing-from-the-eiffel-tower-t193940/",
+      "alt": "Seine River Cruise — activity photo from GetYourGuide"
+    },
+    "195566": {
+      "name": "Colosseum Guided Tour",
+      "asset": "33cca66c19886c9f.jpeg",
+      "source": "https://www.getyourguide.com/rome-l33/colosseum-roman-forum-palatine-hill-guided-tour-t195566/",
+      "alt": "Colosseum Guided Tour — activity photo from GetYourGuide"
+    },
+    "229372": {
+      "name": "Polynesian Spa",
+      "asset": "9764ef0418a57095b769c99882bc7f2b64ee0c7c9953f3c5e27972c8ce586d0e.jpg",
+      "source": "https://www.getyourguide.com/rotorua-l1398/polynesian-spa-rotorua-deluxe-lake-spa-hot-spring-bathing-t229372/",
+      "alt": "Polynesian Spa — activity photo from GetYourGuide"
+    },
+    "260407": {
+      "name": "teamLab Planets Tokyo",
+      "asset": "60e5561c429f3.jpeg",
+      "source": "https://www.getyourguide.com/tokyo-l193/tokyo-teamlab-planets-tokyo-digital-art-museum-entry-ticket-t260407/",
+      "alt": "teamLab Planets Tokyo — activity photo from GetYourGuide"
+    },
+    "395320": {
+      "name": "Disneyland Paris",
+      "asset": "fea1f058382affdd2d631301246d665ee1005bb0b412acb3281a06f777f2191a.jpg",
+      "source": "https://www.getyourguide.com/paris-l16/disneyland-paris-2-parks-ticket-1-2-3-4-5-day-t395320/",
+      "alt": "Disneyland Paris — activity photo from GetYourGuide"
+    },
+    "401080": {
+      "name": "Rome Vespa Sidecar Tour",
+      "asset": "e8e29e7af89716878f18fc68310824d3fb79735b40c053047244599547ea4271.jpg",
+      "source": "https://www.getyourguide.com/rome-l33/rome-highlights-vespa-tour-with-coffee-and-gelato-t401080/",
+      "alt": "Rome Vespa Sidecar Tour — activity photo from GetYourGuide"
+    },
+    "404016": {
+      "name": "Edge Observation Deck",
+      "asset": "d08cb67a13a89ffaf56ddb08974edaebd8aa1719bced6fdf75dca51d3eba3569.jpg",
+      "source": "https://www.getyourguide.com/new-york-city-l59/nyc-edge-immersive-observation-deck-ticket-t404016/",
+      "alt": "Edge Observation Deck — activity photo from GetYourGuide"
+    },
+    "404501": {
+      "name": "SUMMIT One Vanderbilt",
+      "asset": "6196b4ee56519.jpeg",
+      "source": "https://www.getyourguide.com/new-york-city-l59/nyc-summit-one-vanderbilt-tickets-t404501/",
+      "alt": "SUMMIT One Vanderbilt — activity photo from GetYourGuide"
+    },
+    "427666": {
+      "name": "Te Pā Tū",
+      "asset": "62ea04b0111be.jpeg",
+      "source": "https://www.getyourguide.com/rotorua-l1398/rotorua-te-pa-tu-maori-cultural-experience-with-dinner-t427666/",
+      "alt": "Te Pā Tū — activity photo from GetYourGuide"
+    },
+    "432231": {
+      "name": "Dubai Luxury Yacht Cruise",
+      "asset": "d78a9e039bc88fa20683331c9cdc85ff24979a69bec1af4151686f099ac14baa.jpeg",
+      "source": "https://www.getyourguide.com/dubai-l173/dubai-the-luxury-yacht-tour-with-live-bbq-option-and-drinks-t432231/",
+      "alt": "Dubai Luxury Yacht Cruise — activity photo from GetYourGuide"
+    },
+    "466051": {
+      "name": "Atlantis Dunes Quad Biking",
+      "asset": "5686d1370f6e4084ab1a0c9f5426f88d69fea65c34f76a6533c9cd7599ba71b8.png",
+      "source": "https://www.getyourguide.com/cape-town-l103/cape-town-wildx-atlantis-quad-dune-adventure-and-photo-stop-t466051/",
+      "alt": "Atlantis Dunes Quad Biking — activity photo from GetYourGuide"
+    },
+    "489945": {
+      "name": "Ubud ATV and Ayung Rafting",
+      "asset": "2afe7caf59feeb0d.jpeg",
+      "source": "https://www.getyourguide.com/bali-l347/bali-ubud-gorilla-face-atv-ayung-river-rafting-with-lunch-t489945/",
+      "alt": "Ubud ATV and Ayung Rafting — activity photo from GetYourGuide"
+    },
+    "525102": {
+      "name": "Rome Evening Golf Cart Tour",
+      "asset": "0d848cfa5caca6c41bf076eeadf85e3ae81a6327c2db1f862b7af7ba1977d14d.jpg",
+      "source": "https://www.getyourguide.com/rome-l33/rome-nocturnal-golf-cart-tour-t525102/",
+      "alt": "Rome Evening Golf Cart Tour — activity photo from GetYourGuide"
+    },
+    "628481": {
+      "name": "Ubud Cooking Class",
+      "asset": "abab7048136c5ce9b52529ba472a5ba77cf4eb0e49049dbb9fb2feea9cdb3443.png",
+      "source": "https://www.getyourguide.com/ubud-l32246/ubud-cooking-class-with-optional-market-visit-t628481/",
+      "alt": "Ubud Cooking Class — activity photo from GetYourGuide"
+    },
+    "792363": {
+      "name": "Mount Fuji Day Trip from Tokyo",
+      "asset": "1d0a215a5b58a450ede839899f705bd166b31fe0dae24254e1e5265a52bc35de.jpg",
+      "source": "https://www.getyourguide.com/tokyo-l193/tokyo-mt-fujichureito-pagodalake-kawaguchioshino-hakkai-t792363/",
+      "alt": "Mount Fuji Day Trip from Tokyo — activity photo from GetYourGuide"
+    },
+    "831370": {
+      "name": "Sydney Harbour BridgeClimb",
+      "asset": "db309ebbb9f6031e482491ede567e61be965065ce2879704cfbc06df075f2d6d.jpg",
+      "source": "https://www.getyourguide.com/sydney-l200/sydney-guided-daytime-summit-climb-of-sydney-harbour-bridge-t831370/",
+      "alt": "Sydney Harbour BridgeClimb — activity photo from GetYourGuide"
+    },
+    "960134": {
+      "name": "Table Mountain",
+      "asset": "57179e71b451ec2e9e99fa23e59bc37309beb4c14b4e0a65632785e3eff58a37.jpg",
+      "source": "https://www.getyourguide.com/cape-town-l103/cape-town-table-mountain-cable-car-ticket-t960134/",
+      "alt": "Table Mountain — activity photo from GetYourGuide"
+    },
+    "975381": {
+      "name": "Warner Bros. Studio Tour Tokyo",
+      "asset": "17892e299bc5537e5c85758f98e0f4558a8a4c0b593f82455622e60d91a1c40d.jpg",
+      "source": "https://www.getyourguide.com/tokyo-l193/warner-bros-studio-tour-tokyo-the-making-of-harry-potter-t975381/",
+      "alt": "Warner Bros. Studio Tour Tokyo — activity photo from GetYourGuide"
+    },
+    "1053787": {
+      "name": "Kawarau Bridge Bungy",
+      "asset": "5d41221a238a0.jpeg",
+      "source": "https://www.getyourguide.com/queenstown-l498/queenstown-kawarau-bridge-bungy-world-s-first-bungy-t1053787/",
+      "alt": "Kawarau Bridge Bungy — activity photo from GetYourGuide"
+    },
+    "1088422": {
+      "name": "Uluwatu Kecak Fire Dance",
+      "asset": "f2f3bfcfc639c40d9c6ab97ee0133f3a331e2625736971b434329ae5ea7bb565.jpg",
+      "source": "https://www.getyourguide.com/bali-l347/bali-uluwatu-temple-kecak-fire-dance-show-ticket-t1088422/",
+      "alt": "Uluwatu Kecak Fire Dance — activity photo from GetYourGuide"
+    },
+    "1440210": {
+      "name": "Robben Island",
+      "asset": "4a7ab0eebb09f5ab61eae998cb005adfcbfd4361fa80c8ba6129ebd07fffad70.jpg",
+      "source": "https://www.getyourguide.com/cape-town-l103/cape-town-robben-island-museum-guided-tour-t1440210/",
+      "alt": "Robben Island — activity photo from GetYourGuide"
+    },
+    "1468531": {
+      "name": "Tokyo Sumo Show",
+      "asset": "9e9f6c33fe01c127ba161e32a746c3e5cdd67a2089d7b22a125bdfb23048e6aa.png",
+      "source": "https://www.getyourguide.com/tokyo-l193/tokyo-shinjuku-kabukicho-live-sumo-show-with-drink-photo-t1468531/",
+      "alt": "Tokyo Sumo Show — activity photo from GetYourGuide"
+    }
   }
 }
