@@ -27,3 +27,9 @@
   to = "https://www.getyourguide.com/s/?q=Queenstown+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
+
+[[redirects]]
+  from = "/go/milfordsound"
+  to = "https://www.getyourguide.com/s/?q=Milford+Sound+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
