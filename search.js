@@ -8,6 +8,9 @@
   const more = document.getElementById('search-more');
   let indexPromise, matches = [], shown = 0, sequence = 0;
   const load = () => indexPromise ||= fetch('/search-index.json').then(r => {if(!r.ok) throw new Error('Search index unavailable');return r.json();}).catch(e => {indexPromise = null;throw e;});
+  function broaderSearch(query) {
+    const link=document.createElement('a');link.href=TiptoeSearch.experienceUrl({name:query,type:'search'},mood.value);link.rel='noopener sponsored';link.className='search-cta';link.textContent='Search GetYourGuide for “'+query+'”';return link;
+  }
   function card(entry) {
     const article = document.createElement('article'); article.className = 'search-card';
     const link = document.createElement('a');link.href = TiptoeSearch.experienceUrl(entry,mood.value);link.rel = 'noopener sponsored';link.textContent = entry.name;
@@ -29,7 +32,8 @@
     if(updateURL){const url=new URL(location.href);q?url.searchParams.set('q',q):url.searchParams.delete('q');activity!=='all'?url.searchParams.set('activity',activity):url.searchParams.delete('activity');url.hash='search-results';history.pushState(null,'',url);window.dispatchEvent(new Event('hashchange'));}
     section.scrollIntoView({block:'start',behavior:'smooth'});
     try {const entries=await load();if(run!==sequence)return;matches=TiptoeSearch.search(entries,q,activity);shown=0;
-      status.textContent=matches.length?`${matches.length} results${q?' for “'+q+'”':''}${activity!=='all'?' · '+mood.selectedOptions[0].textContent:''}`:'No matching destinations or attractions. Try a different spelling, a nearby city, or All Travel Styles.';page();
+      status.textContent=matches.length?`${matches.length} results${q?' for “'+q+'”':''}${activity!=='all'?' · '+mood.selectedOptions[0].textContent:''}`:q?'This search is not in our selected directory. You can search available experiences directly.':'No matching destinations or attractions. Try another travel style.';page();
+      if(!matches.length&&q)list.append(broaderSearch(q));
     } catch {if(run!==sequence)return;status.textContent='Search could not load. Please try Search again, or browse destinations by region below.';}
   }
   // This replaces both legacy form handlers, which searched only featured cards.
@@ -40,7 +44,8 @@
     if(!q)return;
     timer=setTimeout(async()=>{
       try{const entries=await load();if(run!==suggestionRun)return;const found=TiptoeSearch.search(entries,q,mood.value);
-        const label=document.createElement('p');label.textContent=found.length?`${found.length} matching destinations and attractions`:'No matches. Try another name or travel style.';suggestions.append(label);
+        const label=document.createElement('p');label.textContent=found.length?`${found.length} matching destinations and attractions`:'Search beyond our selected directory';suggestions.append(label);
+        if(!found.length)suggestions.append(broaderSearch(q));
         found.slice(0,6).forEach(e=>{const a=document.createElement('a');a.href=TiptoeSearch.experienceUrl(e,mood.value);a.rel='noopener sponsored';a.className='block rounded-lg px-3 py-2 bg-sand hover:bg-stoneLine text-sm';a.textContent=e.name+' · '+(e.city?e.city+', ':'')+e.country;suggestions.append(a);});suggestions.classList.remove('hidden');
       }catch{if(run===suggestionRun){suggestions.textContent='Search could not load. Try Find Inspiration again.';suggestions.classList.remove('hidden');}}
     },150);

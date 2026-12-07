@@ -73,3 +73,11 @@ test('all visitor pages load the shared direct experience search exactly once',(
     assert.ok(html.includes('href="/search.css"'),file);count++;
   }}check(root);assert.ok(count>70);
 });
+test('Polynesian Spa and its alternative names open Rotorua experiences',()=>{
+  for(const query of ['polynesian spa','Polynesian Pools','Polynesian Hot Pools','Polynesian Spa Rotorua']){
+    const entry=core.search(entries,query)[0];assert.equal(entry?.name,'Polynesian Spa',query);
+    const url=new URL(core.experienceUrl(entry));assert.equal(url.searchParams.get('q'),'Polynesian Spa Rotorua New Zealand');assert.equal(url.searchParams.get('partner_id'),'MYN4RIJ');
+  }
+  const fallback=new URL(core.experienceUrl({name:'Unlisted thermal experience',type:'search'}));
+  assert.equal(fallback.searchParams.get('q'),'Unlisted thermal experience');
+});
