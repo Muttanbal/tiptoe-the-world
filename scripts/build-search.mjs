@@ -53,3 +53,20 @@ let sitemap = fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').replace(/<ur
 sitemap = sitemap.replace('</urlset>',attractions.map(a=>`<url><loc>https://tiptoetheworld.com${a.href}</loc></url>`).join('\n')+'\n</urlset>');
 fs.writeFileSync(path.join(root,'sitemap.xml'),sitemap);
 console.log(`Indexed ${entries.length} destinations/countries and ${attractions.length} attractions across ${groups.length} regions.`);
+// Apply the same search controls to every visitor page, including older layouts.
+function installSearch(directory) {
+  for (const item of fs.readdirSync(directory,{withFileTypes:true})) {
+    if (['.git','images','photo-review','scripts','tests','node_modules'].includes(item.name)) continue;
+    const file=path.join(directory,item.name);
+    if(item.isDirectory()){installSearch(file);continue;}
+    if(!item.name.endsWith('.html') || item.name==='photo-review.html')continue;
+    let page=fs.readFileSync(file,'utf8');
+    if(!page.includes('href="/search.css"'))page=page.includes('</head>')?page.replace('</head>','<link rel="stylesheet" href="/search.css"></head>'):page.replace('<style>','<link rel="stylesheet" href="/search.css"><style>');
+    // Keep script order deterministic and avoid duplicate listeners on rebuilds.
+    page=page.replace(/<script src="\/(?:site-search|search-core|search)\.js" defer><\/script>\s*/g,'');
+    const scripts='<script src="/search-core.js" defer></script><script src="/site-search.js" defer></script><script src="/search.js" defer></script>';
+    page=page.includes('</body>')?page.replace('</body>',scripts+'</body>'):page+scripts;
+    fs.writeFileSync(file,page);
+  }
+}
+installSearch(root);

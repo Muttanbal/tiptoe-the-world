@@ -62,3 +62,14 @@ test('search selections open relevant experiences directly with attribution',()=
   assert.equal(new URL(core.experienceUrl(core.search(entries,'Waiotapu')[0])).searchParams.get('q'),'Wai-O-Tapu Rotorua New Zealand');
   assert.equal(hobbiton.href,'/attractions/new-zealand/hobbiton-movie-set/');
 });
+test('all visitor pages load the shared direct experience search exactly once',()=>{
+  let count=0;
+  function check(dir){for(const item of fs.readdirSync(dir,{withFileTypes:true})){
+    if(['.git','images','photo-review','scripts','tests','node_modules'].includes(item.name))continue;
+    const file=path.join(dir,item.name);if(item.isDirectory()){check(file);continue;}
+    if(!item.name.endsWith('.html')||item.name==='photo-review.html')continue;
+    const html=fs.readFileSync(file,'utf8');
+    for(const script of ['search-core','site-search','search']) assert.equal(html.split('src="/'+script+'.js"').length-1,1,file+' '+script);
+    assert.ok(html.includes('href="/search.css"'),file);count++;
+  }}check(root);assert.ok(count>70);
+});
