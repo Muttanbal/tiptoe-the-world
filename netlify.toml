@@ -45,3 +45,9 @@
   to = "https://www.getyourguide.com/s/?q=Wellington+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
+
+[[redirects]]
+  from = "/go/christchurch"
+  to = "https://www.getyourguide.com/s/?q=Christchurch+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
