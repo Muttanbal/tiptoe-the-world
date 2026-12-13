@@ -1,5 +1,5 @@
 [build]
-  command = "node scripts/build-destinations.mjs && node scripts/build-search.mjs && node --test tests/search.test.cjs"
+  command = "node scripts/build-travel-style-counts.mjs && node scripts/build-destinations.mjs && node scripts/build-search.mjs && node --test tests/search.test.cjs"
   publish = "."
 
 [build.environment]
