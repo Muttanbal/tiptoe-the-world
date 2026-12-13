@@ -368,7 +368,7 @@
             How do you want this trip to feel?
           </h2>
           <p class="text-forest/75 text-sm sm:text-base">
-            Select a travel style below to filter our handpicked experiences by the kind of curiosity that moves you.
+            Choose a travel style to discover inspiring experiences around the world.
           </p>
         </div>
 
@@ -836,7 +836,7 @@
           const isSelected = activeMood === m.id;
           return `
           <button
-            onclick="selectMood('${m.id}')"
+            onclick="window.location.href='/travel-styles/${m.id}/'"
             class="text-left p-4 sm:p-5 rounded-2xl border transition-all duration-200 ${
               isSelected
                 ? 'bg-forest text-cream border-forest shadow-md -translate-y-0.5'
