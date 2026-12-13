@@ -11,55 +11,157 @@
     Cache-Control = "public, max-age=0, must-revalidate"
 
 [[redirects]]
+  from = "/go/hobbiton/*"
+  to = "https://www.getyourguide.com/s/?q=Hobbiton+Movie+Set+Matamata+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_hobbiton_:splat&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
+
+[[redirects]]
   from = "/go/hobbiton"
-  to = "https://www.getyourguide.com/s/?q=Hobbiton+Movie+Set+Matamata+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  to = "https://www.getyourguide.com/s/?q=Hobbiton+Movie+Set+Matamata+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_go_hobbiton&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/waitomo/*"
+  to = "https://www.getyourguide.com/s/?q=Waitomo+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_waitomo_:splat&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
 
 [[redirects]]
   from = "/go/waitomo"
-  to = "https://www.getyourguide.com/s/?q=Waitomo+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  to = "https://www.getyourguide.com/s/?q=Waitomo+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_go_waitomo&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/queenstown/*"
+  to = "https://www.getyourguide.com/s/?q=Queenstown+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_queenstown_:splat&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
 
 [[redirects]]
   from = "/go/queenstown"
-  to = "https://www.getyourguide.com/s/?q=Queenstown+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  to = "https://www.getyourguide.com/s/?q=Queenstown+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_go_queenstown&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/milfordsound/*"
+  to = "https://www.getyourguide.com/s/?q=Milford+Sound+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_milfordsound_:splat&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
 
 [[redirects]]
   from = "/go/milfordsound"
-  to = "https://www.getyourguide.com/s/?q=Milford+Sound+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  to = "https://www.getyourguide.com/s/?q=Milford+Sound+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_go_milfordsound&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/auckland/*"
+  to = "https://www.getyourguide.com/s/?q=Auckland+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_auckland_:splat&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
 
 [[redirects]]
   from = "/go/auckland"
-  to = "https://www.getyourguide.com/s/?q=Auckland+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  to = "https://www.getyourguide.com/s/?q=Auckland+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_go_auckland&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/wellington/*"
+  to = "https://www.getyourguide.com/s/?q=Wellington+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_wellington_:splat&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
 
 [[redirects]]
   from = "/go/wellington"
-  to = "https://www.getyourguide.com/s/?q=Wellington+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  to = "https://www.getyourguide.com/s/?q=Wellington+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_go_wellington&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/christchurch/*"
+  to = "https://www.getyourguide.com/s/?q=Christchurch+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_christchurch_:splat&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
 
 [[redirects]]
   from = "/go/christchurch"
-  to = "https://www.getyourguide.com/s/?q=Christchurch+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  to = "https://www.getyourguide.com/s/?q=Christchurch+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_go_christchurch&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/kaikoura/*"
+  to = "https://www.getyourguide.com/s/?q=Kaik%C5%8Dura+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_kaikoura_:splat&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
 
 [[redirects]]
   from = "/go/kaikoura"
-  to = "https://www.getyourguide.com/s/?q=Kaik%C5%8Dura+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  to = "https://www.getyourguide.com/s/?q=Kaik%C5%8Dura+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_go_kaikoura&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/sydney/*"
+  to = "https://www.getyourguide.com/s/?q=Sydney+Australia&partner_id=MYN4RIJ&cmp=tiptoe_sydney_:splat&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
 
 [[redirects]]
   from = "/go/sydney"
-  to = "https://www.getyourguide.com/s/?q=Sydney+Australia&partner_id=MYN4RIJ&cmp=tiptoe_search&utm_medium=travel_agent&travel_agent=1"
+  to = "https://www.getyourguide.com/s/?q=Sydney+Australia&partner_id=MYN4RIJ&cmp=tiptoe_go_sydney&utm_medium=travel_agent&travel_agent=1"
   status = 302
   force = true
+
+[[redirects]]
+  from = "/go/rotorua/*"
+  to = "https://www.getyourguide.com/s/?q=Rotorua+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_rotorua_:splat&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/rotorua"
+  to = "https://www.getyourguide.com/s/?q=Rotorua+New+Zealand&partner_id=MYN4RIJ&cmp=tiptoe_go_rotorua&utm_medium=travel_agent&travel_agent=1"
+  status = 302
+  force = true
+
+# Retired test and draft pages (removed 13 Dec 2026)
+[[redirects]]
+  from = "/test.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/original-homepage.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/homepage-preview.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/continent-map-test.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/iceland-reykjavik-preview.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/photo-review.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/80-countries.html"
+  to = "/"
+  status = 301
