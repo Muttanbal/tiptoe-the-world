@@ -1,0 +1,115 @@
+{
+  "city": "Queenstown",
+  "country": "New Zealand",
+  "slug": "queenstown",
+  "countrySlug": "new-zealand",
+  "intro": "On the shores of Lake Whakatipu, Queenstown pairs alpine landscapes with adventure, lakeside dining and easy access to historic gold-mining towns. You can spend a morning on the water and an afternoon above the town without needing to rush.",
+  "description": "Plan a Queenstown holiday with seasonal advice, one-, two- and three-day itineraries, six experiences and practical travel tips.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Long daylight hours suit lake cruises, cycling and walking. Book popular activities ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Golden foliage around Arrowtown and cooler walking weather."
+    ],
+    [
+      "Winter · June–August",
+      "Snow sports and mountain scenery; allow flexibility for road and weather conditions."
+    ],
+    [
+      "Spring · September–November",
+      "Blossoms, changing alpine conditions and quieter periods outside holidays."
+    ]
+  ],
+  "days": "Allow three to five days, especially if Milford Sound is on your list. Two days works for the town and nearby sights; one day is best kept local.",
+  "itineraries": [
+    [
+      "One day",
+      "Start at the waterfront and Queenstown Gardens, then ride the gondola if visibility is good. Finish with dinner overlooking the lake."
+    ],
+    [
+      "Two days",
+      "Follow day one, then spend your second day in Arrowtown and the Gibbston area, with a guided excursion if you prefer not to drive."
+    ],
+    [
+      "Three days",
+      "Add a full-day Milford Sound coach-and-cruise excursion. Keep the order flexible around weather and availability."
+    ]
+  ],
+  "experiences": [
+    [
+      "Skyline gondola",
+      "Enjoy elevated views over the town and lake.",
+      "Skyline gondola Queenstown"
+    ],
+    [
+      "Lake cruise",
+      "See the surrounding mountains from the water.",
+      "Queenstown Lake Whakatipu cruise"
+    ],
+    [
+      "Jet boating",
+      "Experience the region's river scenery on a guided jet boat trip.",
+      "Queenstown jet boat"
+    ],
+    [
+      "Arrowtown",
+      "Explore historic streets and gold-mining heritage.",
+      "Arrowtown guided tour"
+    ],
+    [
+      "Milford Sound",
+      "Set aside a full day for the journey and a fiord cruise.",
+      "Milford Sound coach cruise from Queenstown"
+    ],
+    [
+      "Gibbston",
+      "Explore vineyard landscapes with a guided outing.",
+      "Gibbston Queenstown guided tour"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "The central waterfront is walkable. Use buses, transfers or guided tours for outlying sights; allow extra time for winter driving."
+    ],
+    [
+      "Where to stay",
+      "Central Queenstown is convenient for restaurants and tour departures. Frankton offers airport access; Arrowtown suits a quieter stay."
+    ],
+    [
+      "Weather",
+      "Pack layers and check local forecasts and road conditions before mountain excursions."
+    ]
+  ],
+  "faq": [
+    [
+      "Do I need a car?",
+      "Not for a central Queenstown stay. Guided tours and local transport cover many popular excursions."
+    ],
+    [
+      "Can I visit Milford Sound in one day?",
+      "Yes, but it is a long day from Queenstown. A coach-and-cruise tour avoids the need to drive yourself."
+    ],
+    [
+      "Is Queenstown suitable for families?",
+      "Yes. Lakeside walks, cruises and gondola outings offer alternatives to high-adrenaline activities. Check age restrictions before booking."
+    ],
+    [
+      "Should I book ahead?",
+      "Reserve popular tours during summer, ski season and holiday periods, and check cancellation terms."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ]
+  ]
+}
