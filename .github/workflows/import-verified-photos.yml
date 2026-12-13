@@ -36,5 +36,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Import verified destination photographs"
-          git push --force origin HEAD:refs/heads/bot/photo-import
-          echo "Saved to branch bot/photo-import - open a pull request to preview." >> "$GITHUB_STEP_SUMMARY"
+          git push origin HEAD:refs/heads/bot/photo-import/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}
+          echo "Saved to branch bot/photo-import/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT} - open a pull request to preview." >> "$GITHUB_STEP_SUMMARY"
