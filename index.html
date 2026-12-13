@@ -1154,5 +1154,11 @@ syncDirectory();
  scan(document);new MutationObserver(records=>records.forEach(r=>{if(r.type==='attributes')tag(r.target);else r.addedNodes.forEach(scan);})).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
 })();
 </script>
-<script src="/analytics.js" defer></script><script src="/search-core.js" defer></script><script src="/site-search.js" defer></script><script src="/search.js" defer></script></body>
+<script src="/analytics.js" defer></script><script src="/search-core.js" defer></script><script src="/site-search.js" defer></script><script src="/search.js" defer></script><script>
+(function(){
+const regions=['oceania','africa','americas','asia','europe','north-america','south-america'];
+function scope(){const parts=location.hash.slice(1).split('/');return regions.includes(parts[0])?parts.slice(0,3).join('/'):''}
+document.addEventListener('click',function(e){const a=e.target.closest('a[href^="/travel-styles/"]');if(!a)return;const u=new URL(a.href);const current=scope();if(current){const style=u.pathname.split('/')[2];const terms={culture:'culture heritage tours',wildlife:'wildlife experiences',food:'food and drink tours',nature:'nature tours',city:'city walking tours',adventure:'outdoor adventure activities'};const parts=current.split('/');const place=parts.slice(1).join(' ')||parts[0];const target=new URL('https://www.getyourguide.com/s/');target.search=new URLSearchParams({q:(terms[style]||'things to do')+' '+place.replace(/-/g,' '),partner_id:'MYN4RIJ',cmp:'tiptoe_scoped_'+style,utm_medium:'travel_agent',travel_agent:'1'});a.href=target.href;a.rel='sponsored noopener';}else{u.searchParams.delete('scope');a.href=u.href;}},true);
+})();
+</script></body>
 </html>
