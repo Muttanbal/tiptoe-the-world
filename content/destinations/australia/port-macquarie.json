@@ -1,0 +1,107 @@
+{
+  "city": "Port Macquarie",
+  "country": "Australia",
+  "slug": "port-macquarie",
+  "countrySlug": "australia",
+  "intro": "Discover Port Macquarie through Coastal Walk and Tacking Point Lighthouse, then make time for Town Beach and Koala conservation. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Port Macquarie, Australia: explore Coastal Walk, Tacking Point Lighthouse and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Coastal Walk and Tacking Point Lighthouse. Allow extra time for Town Beach and Koala conservation, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Coastal Walk or Tacking Point Lighthouse as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Town Beach, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Koala conservation as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Coastal Walk",
+      "Explore available visits and guided experiences connected with Coastal Walk.",
+      "Coastal Walk Port Macquarie Australia"
+    ],
+    [
+      "Tacking Point Lighthouse",
+      "Explore available visits and guided experiences connected with Tacking Point Lighthouse.",
+      "Tacking Point Lighthouse Port Macquarie Australia"
+    ],
+    [
+      "Town Beach",
+      "Explore available visits and guided experiences connected with Town Beach.",
+      "Town Beach Port Macquarie Australia"
+    ],
+    [
+      "Koala conservation",
+      "Explore available visits and guided experiences connected with Koala conservation.",
+      "Koala conservation Port Macquarie Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Town Beach and Koala conservation before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Port Macquarie, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Port Macquarie?",
+      "Start with Coastal Walk and Tacking Point Lighthouse, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ],
+  "heroImage": "/images/oceania/australia/17933597-tacking-point-lighthouse-6610035_1920.jpg",
+  "heroAlt": "Port Macquarie destination photograph"
+}

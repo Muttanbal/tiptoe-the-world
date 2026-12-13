@@ -1,0 +1,107 @@
+{
+  "city": "Greymouth",
+  "country": "New Zealand",
+  "slug": "greymouth",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Greymouth through Grey River and Shantytown, then make time for Point Elizabeth Track and Punakaiki. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Greymouth, New Zealand: explore Grey River, Shantytown and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Grey River and Shantytown. Allow extra time for Point Elizabeth Track and Punakaiki, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Grey River or Shantytown as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Point Elizabeth Track, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Punakaiki as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Grey River",
+      "Explore available visits and guided experiences connected with Grey River.",
+      "Grey River Greymouth New Zealand"
+    ],
+    [
+      "Shantytown",
+      "Explore available visits and guided experiences connected with Shantytown.",
+      "Shantytown Greymouth New Zealand"
+    ],
+    [
+      "Point Elizabeth Track",
+      "Explore available visits and guided experiences connected with Point Elizabeth Track.",
+      "Point Elizabeth Track Greymouth New Zealand"
+    ],
+    [
+      "Punakaiki",
+      "Explore available visits and guided experiences connected with Punakaiki.",
+      "Punakaiki Greymouth New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Point Elizabeth Track and Punakaiki before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Greymouth, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Greymouth?",
+      "Start with Grey River and Shantytown, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ]
+  ],
+  "heroImage": "/images/oceania/new-zealand/greymouth.jpg",
+  "heroAlt": "Greymouth destination photograph"
+}

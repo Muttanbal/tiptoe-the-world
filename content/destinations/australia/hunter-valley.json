@@ -1,0 +1,105 @@
+{
+  "city": "Hunter Valley",
+  "country": "Australia",
+  "slug": "hunter-valley",
+  "countrySlug": "australia",
+  "intro": "Discover Hunter Valley through Vineyards and Hunter Valley Gardens, then make time for Pokolbin and Local food producers. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Hunter Valley, Australia: explore Vineyards, Hunter Valley Gardens and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Vineyards and Hunter Valley Gardens. Allow extra time for Pokolbin and Local food producers, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Vineyards or Hunter Valley Gardens as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Pokolbin, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Local food producers as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Vineyards",
+      "Explore available visits and guided experiences connected with Vineyards.",
+      "Vineyards Hunter Valley Australia"
+    ],
+    [
+      "Hunter Valley Gardens",
+      "Explore available visits and guided experiences connected with Hunter Valley Gardens.",
+      "Hunter Valley Gardens Hunter Valley Australia"
+    ],
+    [
+      "Pokolbin",
+      "Explore available visits and guided experiences connected with Pokolbin.",
+      "Pokolbin Hunter Valley Australia"
+    ],
+    [
+      "Local food producers",
+      "Explore available visits and guided experiences connected with Local food producers.",
+      "Local food producers Hunter Valley Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Pokolbin and Local food producers before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Hunter Valley, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Hunter Valley?",
+      "Start with Vineyards and Hunter Valley Gardens, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ]
+}

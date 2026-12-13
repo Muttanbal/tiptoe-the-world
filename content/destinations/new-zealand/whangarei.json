@@ -1,0 +1,105 @@
+{
+  "city": "Whangārei",
+  "country": "New Zealand",
+  "slug": "whangarei",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Whangārei through Town Basin and Hundertwasser Art Centre, then make time for Whangārei Falls and Whangārei Heads. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Whangārei, New Zealand: explore Town Basin, Hundertwasser Art Centre and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Town Basin and Hundertwasser Art Centre. Allow extra time for Whangārei Falls and Whangārei Heads, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Town Basin or Hundertwasser Art Centre as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Whangārei Falls, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Whangārei Heads as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Town Basin",
+      "Explore available visits and guided experiences connected with Town Basin.",
+      "Town Basin Whangārei New Zealand"
+    ],
+    [
+      "Hundertwasser Art Centre",
+      "Explore available visits and guided experiences connected with Hundertwasser Art Centre.",
+      "Hundertwasser Art Centre Whangārei New Zealand"
+    ],
+    [
+      "Whangārei Falls",
+      "Explore available visits and guided experiences connected with Whangārei Falls.",
+      "Whangārei Falls Whangārei New Zealand"
+    ],
+    [
+      "Whangārei Heads",
+      "Explore available visits and guided experiences connected with Whangārei Heads.",
+      "Whangārei Heads Whangārei New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Whangārei Falls and Whangārei Heads before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Whangārei, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Whangārei?",
+      "Start with Town Basin and Hundertwasser Art Centre, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ]
+  ]
+}

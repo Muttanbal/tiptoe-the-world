@@ -1,0 +1,107 @@
+{
+  "city": "Melbourne",
+  "country": "Australia",
+  "slug": "melbourne",
+  "countrySlug": "australia",
+  "intro": "Discover Melbourne through Laneways and National Gallery of Victoria, then make time for Queen Victoria Market and St Kilda. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Melbourne, Australia: explore Laneways, National Gallery of Victoria and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Laneways and National Gallery of Victoria. Allow extra time for Queen Victoria Market and St Kilda, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Laneways or National Gallery of Victoria as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Queen Victoria Market, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider St Kilda as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Laneways",
+      "Explore available visits and guided experiences connected with Laneways.",
+      "Laneways Melbourne Australia"
+    ],
+    [
+      "National Gallery of Victoria",
+      "Explore available visits and guided experiences connected with National Gallery of Victoria.",
+      "National Gallery of Victoria Melbourne Australia"
+    ],
+    [
+      "Queen Victoria Market",
+      "Explore available visits and guided experiences connected with Queen Victoria Market.",
+      "Queen Victoria Market Melbourne Australia"
+    ],
+    [
+      "St Kilda",
+      "Explore available visits and guided experiences connected with St Kilda.",
+      "St Kilda Melbourne Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Queen Victoria Market and St Kilda before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Melbourne, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Melbourne?",
+      "Start with Laneways and National Gallery of Victoria, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ],
+    [
+      "Perth",
+      "/destinations/australia/perth/"
+    ]
+  ],
+  "heroImage": "/images/oceania/australia/justalf-melbourne-2986345_1920.jpg",
+  "heroAlt": "Melbourne destination photograph"
+}

@@ -1,0 +1,107 @@
+{
+  "city": "Gold Coast",
+  "country": "Australia",
+  "slug": "gold-coast",
+  "countrySlug": "australia",
+  "intro": "Discover Gold Coast through Surfers Paradise and Burleigh Heads, then make time for Theme parks and Springbrook. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Gold Coast, Australia: explore Surfers Paradise, Burleigh Heads and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Surfers Paradise and Burleigh Heads. Allow extra time for Theme parks and Springbrook, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Surfers Paradise or Burleigh Heads as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Theme parks, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Springbrook as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Surfers Paradise",
+      "Explore available visits and guided experiences connected with Surfers Paradise.",
+      "Surfers Paradise Gold Coast Australia"
+    ],
+    [
+      "Burleigh Heads",
+      "Explore available visits and guided experiences connected with Burleigh Heads.",
+      "Burleigh Heads Gold Coast Australia"
+    ],
+    [
+      "Theme parks",
+      "Explore available visits and guided experiences connected with Theme parks.",
+      "Theme parks Gold Coast Australia"
+    ],
+    [
+      "Springbrook",
+      "Explore available visits and guided experiences connected with Springbrook.",
+      "Springbrook Gold Coast Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Theme parks and Springbrook before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Gold Coast, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Gold Coast?",
+      "Start with Surfers Paradise and Burleigh Heads, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ],
+  "heroImage": "/images/oceania/australia/sandid-gold-coast-5400353_1920.jpg",
+  "heroAlt": "Gold Coast destination photograph"
+}

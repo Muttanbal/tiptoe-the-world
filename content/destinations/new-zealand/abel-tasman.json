@@ -1,0 +1,105 @@
+{
+  "city": "Abel Tasman",
+  "country": "New Zealand",
+  "slug": "abel-tasman",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Abel Tasman through Coastal Track and Kaiteriteri, then make time for Sea kayaking and Water taxi. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Abel Tasman, New Zealand: explore Coastal Track, Kaiteriteri and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Coastal Track and Kaiteriteri. Allow extra time for Sea kayaking and Water taxi, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Coastal Track or Kaiteriteri as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Sea kayaking, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Water taxi as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Coastal Track",
+      "Explore available visits and guided experiences connected with Coastal Track.",
+      "Coastal Track Abel Tasman New Zealand"
+    ],
+    [
+      "Kaiteriteri",
+      "Explore available visits and guided experiences connected with Kaiteriteri.",
+      "Kaiteriteri Abel Tasman New Zealand"
+    ],
+    [
+      "Sea kayaking",
+      "Explore available visits and guided experiences connected with Sea kayaking.",
+      "Sea kayaking Abel Tasman New Zealand"
+    ],
+    [
+      "Water taxi",
+      "Explore available visits and guided experiences connected with Water taxi.",
+      "Water taxi Abel Tasman New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Sea kayaking and Water taxi before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Abel Tasman, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Abel Tasman?",
+      "Start with Coastal Track and Kaiteriteri, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ]
+  ]
+}

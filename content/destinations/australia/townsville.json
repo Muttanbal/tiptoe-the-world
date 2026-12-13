@@ -1,0 +1,99 @@
+{
+  "city": "Townsville",
+  "country": "Australia",
+  "slug": "townsville",
+  "countrySlug": "australia",
+  "intro": "Discover Townsville through The Strand and Castle Hill, then make time for Magnetic Island and Reef HQ area. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Townsville, Australia: explore The Strand, Castle Hill and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "May–September",
+      "Generally drier conditions make outdoor excursions appealing; reserve popular tours early."
+    ],
+    [
+      "October–April",
+      "Heat, humidity and seasonal rain can affect access. Check local conditions and operator advice."
+    ]
+  ],
+  "days": "Start with a day for The Strand and Castle Hill. Allow extra time for Magnetic Island and Reef HQ area, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose The Strand or Castle Hill as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Magnetic Island, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Reef HQ area as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "The Strand",
+      "Explore available visits and guided experiences connected with The Strand.",
+      "The Strand Townsville Australia"
+    ],
+    [
+      "Castle Hill",
+      "Explore available visits and guided experiences connected with Castle Hill.",
+      "Castle Hill Townsville Australia"
+    ],
+    [
+      "Magnetic Island",
+      "Explore available visits and guided experiences connected with Magnetic Island.",
+      "Magnetic Island Townsville Australia"
+    ],
+    [
+      "Reef HQ area",
+      "Explore available visits and guided experiences connected with Reef HQ area.",
+      "Reef HQ area Townsville Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Magnetic Island and Reef HQ area before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Townsville, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Townsville?",
+      "Start with The Strand and Castle Hill, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ],
+  "heroImage": "/images/oceania/australia/bangkokflame-townsville-2720612_1920.jpg",
+  "heroAlt": "Townsville destination photograph"
+}

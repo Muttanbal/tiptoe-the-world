@@ -1,0 +1,105 @@
+{
+  "city": "Invercargill",
+  "country": "New Zealand",
+  "slug": "invercargill",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Invercargill through Queens Park and Bill Richardson Transport World, then make time for Classic Motorcycle Mecca and Bluff. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Invercargill, New Zealand: explore Queens Park, Bill Richardson Transport World and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Queens Park and Bill Richardson Transport World. Allow extra time for Classic Motorcycle Mecca and Bluff, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Queens Park or Bill Richardson Transport World as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Classic Motorcycle Mecca, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Bluff as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Queens Park",
+      "Explore available visits and guided experiences connected with Queens Park.",
+      "Queens Park Invercargill New Zealand"
+    ],
+    [
+      "Bill Richardson Transport World",
+      "Explore available visits and guided experiences connected with Bill Richardson Transport World.",
+      "Bill Richardson Transport World Invercargill New Zealand"
+    ],
+    [
+      "Classic Motorcycle Mecca",
+      "Explore available visits and guided experiences connected with Classic Motorcycle Mecca.",
+      "Classic Motorcycle Mecca Invercargill New Zealand"
+    ],
+    [
+      "Bluff",
+      "Explore available visits and guided experiences connected with Bluff.",
+      "Bluff Invercargill New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Classic Motorcycle Mecca and Bluff before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Invercargill, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Invercargill?",
+      "Start with Queens Park and Bill Richardson Transport World, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ]
+  ]
+}

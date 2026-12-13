@@ -1,0 +1,105 @@
+{
+  "city": "Freycinet National Park",
+  "country": "Australia",
+  "slug": "freycinet-national-park",
+  "countrySlug": "australia",
+  "intro": "Discover Freycinet National Park through Wineglass Bay lookout and Honeymoon Bay, then make time for Cape Tourville and Coles Bay. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Freycinet National Park, Australia: explore Wineglass Bay lookout, Honeymoon Bay and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Wineglass Bay lookout and Honeymoon Bay. Allow extra time for Cape Tourville and Coles Bay, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Wineglass Bay lookout or Honeymoon Bay as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Cape Tourville, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Coles Bay as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Wineglass Bay lookout",
+      "Explore available visits and guided experiences connected with Wineglass Bay lookout.",
+      "Wineglass Bay lookout Freycinet National Park Australia"
+    ],
+    [
+      "Honeymoon Bay",
+      "Explore available visits and guided experiences connected with Honeymoon Bay.",
+      "Honeymoon Bay Freycinet National Park Australia"
+    ],
+    [
+      "Cape Tourville",
+      "Explore available visits and guided experiences connected with Cape Tourville.",
+      "Cape Tourville Freycinet National Park Australia"
+    ],
+    [
+      "Coles Bay",
+      "Explore available visits and guided experiences connected with Coles Bay.",
+      "Coles Bay Freycinet National Park Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Cape Tourville and Coles Bay before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Freycinet National Park, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Freycinet National Park?",
+      "Start with Wineglass Bay lookout and Honeymoon Bay, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ]
+}

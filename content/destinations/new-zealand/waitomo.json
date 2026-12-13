@@ -1,0 +1,105 @@
+{
+  "city": "Waitomo",
+  "country": "New Zealand",
+  "slug": "waitomo",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Waitomo through Glowworm Caves and Ruakuri Cave, then make time for Aranui Cave and Marokopa Falls. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Waitomo, New Zealand: explore Glowworm Caves, Ruakuri Cave and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Glowworm Caves and Ruakuri Cave. Allow extra time for Aranui Cave and Marokopa Falls, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Glowworm Caves or Ruakuri Cave as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Aranui Cave, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Marokopa Falls as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Glowworm Caves",
+      "Explore available visits and guided experiences connected with Glowworm Caves.",
+      "Glowworm Caves Waitomo New Zealand"
+    ],
+    [
+      "Ruakuri Cave",
+      "Explore available visits and guided experiences connected with Ruakuri Cave.",
+      "Ruakuri Cave Waitomo New Zealand"
+    ],
+    [
+      "Aranui Cave",
+      "Explore available visits and guided experiences connected with Aranui Cave.",
+      "Aranui Cave Waitomo New Zealand"
+    ],
+    [
+      "Marokopa Falls",
+      "Explore available visits and guided experiences connected with Marokopa Falls.",
+      "Marokopa Falls Waitomo New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Aranui Cave and Marokopa Falls before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Waitomo, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Waitomo?",
+      "Start with Glowworm Caves and Ruakuri Cave, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ]
+  ]
+}

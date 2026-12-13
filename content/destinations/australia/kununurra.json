@@ -1,0 +1,97 @@
+{
+  "city": "Kununurra",
+  "country": "Australia",
+  "slug": "kununurra",
+  "countrySlug": "australia",
+  "intro": "Discover Kununurra through Lake Kununurra and Mirima National Park, then make time for Ord River and Lake Argyle. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Kununurra, Australia: explore Lake Kununurra, Mirima National Park and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "May–September",
+      "Generally drier conditions make outdoor excursions appealing; reserve popular tours early."
+    ],
+    [
+      "October–April",
+      "Heat, humidity and seasonal rain can affect access. Check local conditions and operator advice."
+    ]
+  ],
+  "days": "Start with a day for Lake Kununurra and Mirima National Park. Allow extra time for Ord River and Lake Argyle, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Lake Kununurra or Mirima National Park as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Ord River, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Lake Argyle as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Lake Kununurra",
+      "Explore available visits and guided experiences connected with Lake Kununurra.",
+      "Lake Kununurra Kununurra Australia"
+    ],
+    [
+      "Mirima National Park",
+      "Explore available visits and guided experiences connected with Mirima National Park.",
+      "Mirima National Park Kununurra Australia"
+    ],
+    [
+      "Ord River",
+      "Explore available visits and guided experiences connected with Ord River.",
+      "Ord River Kununurra Australia"
+    ],
+    [
+      "Lake Argyle",
+      "Explore available visits and guided experiences connected with Lake Argyle.",
+      "Lake Argyle Kununurra Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Ord River and Lake Argyle before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Kununurra, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Kununurra?",
+      "Start with Lake Kununurra and Mirima National Park, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ]
+}

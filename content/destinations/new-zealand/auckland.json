@@ -1,0 +1,105 @@
+{
+  "city": "Auckland",
+  "country": "New Zealand",
+  "slug": "auckland",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Auckland through Waitematā Harbour and Auckland War Memorial Museum, then make time for Waiheke Island and Rangitoto Island. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Auckland, New Zealand: explore Waitematā Harbour, Auckland War Memorial Museum and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Waitematā Harbour and Auckland War Memorial Museum. Allow extra time for Waiheke Island and Rangitoto Island, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Waitematā Harbour or Auckland War Memorial Museum as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Waiheke Island, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Rangitoto Island as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Waitematā Harbour",
+      "Explore available visits and guided experiences connected with Waitematā Harbour.",
+      "Waitematā Harbour Auckland New Zealand"
+    ],
+    [
+      "Auckland War Memorial Museum",
+      "Explore available visits and guided experiences connected with Auckland War Memorial Museum.",
+      "Auckland War Memorial Museum Auckland New Zealand"
+    ],
+    [
+      "Waiheke Island",
+      "Explore available visits and guided experiences connected with Waiheke Island.",
+      "Waiheke Island Auckland New Zealand"
+    ],
+    [
+      "Rangitoto Island",
+      "Explore available visits and guided experiences connected with Rangitoto Island.",
+      "Rangitoto Island Auckland New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Waiheke Island and Rangitoto Island before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Auckland, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Auckland?",
+      "Start with Waitematā Harbour and Auckland War Memorial Museum, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ],
+    [
+      "Queenstown",
+      "/destinations/new-zealand/queenstown/"
+    ]
+  ]
+}

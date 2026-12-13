@@ -1,0 +1,107 @@
+{
+  "city": "Doubtful Sound",
+  "country": "New Zealand",
+  "slug": "doubtful-sound",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Doubtful Sound through Fiord cruise and Lake Manapouri, then make time for Wilmot Pass and Te Anau. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Doubtful Sound, New Zealand: explore Fiord cruise, Lake Manapouri and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Fiord cruise and Lake Manapouri. Allow extra time for Wilmot Pass and Te Anau, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Fiord cruise or Lake Manapouri as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Wilmot Pass, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Te Anau as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Fiord cruise",
+      "Explore available visits and guided experiences connected with Fiord cruise.",
+      "Fiord cruise Doubtful Sound New Zealand"
+    ],
+    [
+      "Lake Manapouri",
+      "Explore available visits and guided experiences connected with Lake Manapouri.",
+      "Lake Manapouri Doubtful Sound New Zealand"
+    ],
+    [
+      "Wilmot Pass",
+      "Explore available visits and guided experiences connected with Wilmot Pass.",
+      "Wilmot Pass Doubtful Sound New Zealand"
+    ],
+    [
+      "Te Anau",
+      "Explore available visits and guided experiences connected with Te Anau.",
+      "Te Anau Doubtful Sound New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Wilmot Pass and Te Anau before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Doubtful Sound, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Doubtful Sound?",
+      "Start with Fiord cruise and Lake Manapouri, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ]
+  ],
+  "heroImage": "/images/oceania/new-zealand/doubtful-sound.jpg",
+  "heroAlt": "Doubtful Sound destination photograph"
+}

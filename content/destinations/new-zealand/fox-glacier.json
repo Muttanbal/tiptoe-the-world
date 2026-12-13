@@ -1,0 +1,105 @@
+{
+  "city": "Fox Glacier",
+  "country": "New Zealand",
+  "slug": "fox-glacier",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Fox Glacier through Glacier valley and Lake Matheson, then make time for Scenic flight and Rainforest. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Fox Glacier, New Zealand: explore Glacier valley, Lake Matheson and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Glacier valley and Lake Matheson. Allow extra time for Scenic flight and Rainforest, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Glacier valley or Lake Matheson as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Scenic flight, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Rainforest as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Glacier valley",
+      "Explore available visits and guided experiences connected with Glacier valley.",
+      "Glacier valley Fox Glacier New Zealand"
+    ],
+    [
+      "Lake Matheson",
+      "Explore available visits and guided experiences connected with Lake Matheson.",
+      "Lake Matheson Fox Glacier New Zealand"
+    ],
+    [
+      "Scenic flight",
+      "Explore available visits and guided experiences connected with Scenic flight.",
+      "Scenic flight Fox Glacier New Zealand"
+    ],
+    [
+      "Rainforest",
+      "Explore available visits and guided experiences connected with Rainforest.",
+      "Rainforest Fox Glacier New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Scenic flight and Rainforest before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Fox Glacier, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Fox Glacier?",
+      "Start with Glacier valley and Lake Matheson, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ]
+  ]
+}
