@@ -1,0 +1,105 @@
+{
+  "city": "Ballarat",
+  "country": "Australia",
+  "slug": "ballarat",
+  "countrySlug": "australia",
+  "intro": "Discover Ballarat through Sovereign Hill and Lake Wendouree, then make time for Botanical Gardens and Art Gallery. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Ballarat, Australia: explore Sovereign Hill, Lake Wendouree and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Sovereign Hill and Lake Wendouree. Allow extra time for Botanical Gardens and Art Gallery, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Sovereign Hill or Lake Wendouree as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Botanical Gardens, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Art Gallery as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Sovereign Hill",
+      "Explore available visits and guided experiences connected with Sovereign Hill.",
+      "Sovereign Hill Ballarat Australia"
+    ],
+    [
+      "Lake Wendouree",
+      "Explore available visits and guided experiences connected with Lake Wendouree.",
+      "Lake Wendouree Ballarat Australia"
+    ],
+    [
+      "Botanical Gardens",
+      "Explore available visits and guided experiences connected with Botanical Gardens.",
+      "Botanical Gardens Ballarat Australia"
+    ],
+    [
+      "Art Gallery",
+      "Explore available visits and guided experiences connected with Art Gallery.",
+      "Art Gallery Ballarat Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Botanical Gardens and Art Gallery before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Ballarat, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Ballarat?",
+      "Start with Sovereign Hill and Lake Wendouree, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ]
+}

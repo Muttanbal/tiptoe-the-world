@@ -1,0 +1,105 @@
+{
+  "city": "Blenheim",
+  "country": "New Zealand",
+  "slug": "blenheim",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Blenheim through Marlborough vineyards and Omaka Aviation Heritage Centre, then make time for Pollard Park and Wairau Valley. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Blenheim, New Zealand: explore Marlborough vineyards, Omaka Aviation Heritage Centre and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Marlborough vineyards and Omaka Aviation Heritage Centre. Allow extra time for Pollard Park and Wairau Valley, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Marlborough vineyards or Omaka Aviation Heritage Centre as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Pollard Park, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Wairau Valley as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Marlborough vineyards",
+      "Explore available visits and guided experiences connected with Marlborough vineyards.",
+      "Marlborough vineyards Blenheim New Zealand"
+    ],
+    [
+      "Omaka Aviation Heritage Centre",
+      "Explore available visits and guided experiences connected with Omaka Aviation Heritage Centre.",
+      "Omaka Aviation Heritage Centre Blenheim New Zealand"
+    ],
+    [
+      "Pollard Park",
+      "Explore available visits and guided experiences connected with Pollard Park.",
+      "Pollard Park Blenheim New Zealand"
+    ],
+    [
+      "Wairau Valley",
+      "Explore available visits and guided experiences connected with Wairau Valley.",
+      "Wairau Valley Blenheim New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Pollard Park and Wairau Valley before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Blenheim, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Blenheim?",
+      "Start with Marlborough vineyards and Omaka Aviation Heritage Centre, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ]
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "city": "Alice Springs",
+  "country": "Australia",
+  "slug": "alice-springs",
+  "countrySlug": "australia",
+  "intro": "Discover Alice Springs through Desert Park and Telegraph Station, then make time for West MacDonnell Ranges and Araluen. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Alice Springs, Australia: explore Desert Park, Telegraph Station and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "April–September",
+      "Cooler conditions are generally more comfortable for outdoor sightseeing."
+    ],
+    [
+      "October–March",
+      "Plan outdoor activities for cooler hours and follow local heat and access warnings."
+    ]
+  ],
+  "days": "Start with a day for Desert Park and Telegraph Station. Allow extra time for West MacDonnell Ranges and Araluen, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Desert Park or Telegraph Station as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring West MacDonnell Ranges, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Araluen as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Desert Park",
+      "Explore available visits and guided experiences connected with Desert Park.",
+      "Desert Park Alice Springs Australia"
+    ],
+    [
+      "Telegraph Station",
+      "Explore available visits and guided experiences connected with Telegraph Station.",
+      "Telegraph Station Alice Springs Australia"
+    ],
+    [
+      "West MacDonnell Ranges",
+      "Explore available visits and guided experiences connected with West MacDonnell Ranges.",
+      "West MacDonnell Ranges Alice Springs Australia"
+    ],
+    [
+      "Araluen",
+      "Explore available visits and guided experiences connected with Araluen.",
+      "Araluen Alice Springs Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for West MacDonnell Ranges and Araluen before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Alice Springs, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Alice Springs?",
+      "Start with Desert Park and Telegraph Station, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ]
+}

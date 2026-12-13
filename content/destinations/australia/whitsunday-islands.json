@@ -1,0 +1,99 @@
+{
+  "city": "Whitsunday Islands",
+  "country": "Australia",
+  "slug": "whitsunday-islands",
+  "countrySlug": "australia",
+  "intro": "Discover Whitsunday Islands through Whitehaven Beach and Hill Inlet, then make time for Sailing and Reef snorkelling. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Whitsunday Islands, Australia: explore Whitehaven Beach, Hill Inlet and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "May–September",
+      "Generally drier conditions make outdoor excursions appealing; reserve popular tours early."
+    ],
+    [
+      "October–April",
+      "Heat, humidity and seasonal rain can affect access. Check local conditions and operator advice."
+    ]
+  ],
+  "days": "Start with a day for Whitehaven Beach and Hill Inlet. Allow extra time for Sailing and Reef snorkelling, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Whitehaven Beach or Hill Inlet as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Sailing, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Reef snorkelling as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Whitehaven Beach",
+      "Explore available visits and guided experiences connected with Whitehaven Beach.",
+      "Whitehaven Beach Whitsunday Islands Australia"
+    ],
+    [
+      "Hill Inlet",
+      "Explore available visits and guided experiences connected with Hill Inlet.",
+      "Hill Inlet Whitsunday Islands Australia"
+    ],
+    [
+      "Sailing",
+      "Explore available visits and guided experiences connected with Sailing.",
+      "Sailing Whitsunday Islands Australia"
+    ],
+    [
+      "Reef snorkelling",
+      "Explore available visits and guided experiences connected with Reef snorkelling.",
+      "Reef snorkelling Whitsunday Islands Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Sailing and Reef snorkelling before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Whitsunday Islands, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Whitsunday Islands?",
+      "Start with Whitehaven Beach and Hill Inlet, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ],
+  "heroImage": "/images/oceania/australia/eddyduck-whitsundays-australia-979934_1920.jpg",
+  "heroAlt": "Whitsunday Islands destination photograph"
+}

@@ -1,0 +1,97 @@
+{
+  "city": "Darwin",
+  "country": "Australia",
+  "slug": "darwin",
+  "countrySlug": "australia",
+  "intro": "Discover Darwin through Waterfront and Mindil Beach, then make time for Museum and Art Gallery and Litchfield. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Darwin, Australia: explore Waterfront, Mindil Beach and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "May–September",
+      "Generally drier conditions make outdoor excursions appealing; reserve popular tours early."
+    ],
+    [
+      "October–April",
+      "Heat, humidity and seasonal rain can affect access. Check local conditions and operator advice."
+    ]
+  ],
+  "days": "Start with a day for Waterfront and Mindil Beach. Allow extra time for Museum and Art Gallery and Litchfield, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Waterfront or Mindil Beach as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Museum and Art Gallery, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Litchfield as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Waterfront",
+      "Explore available visits and guided experiences connected with Waterfront.",
+      "Waterfront Darwin Australia"
+    ],
+    [
+      "Mindil Beach",
+      "Explore available visits and guided experiences connected with Mindil Beach.",
+      "Mindil Beach Darwin Australia"
+    ],
+    [
+      "Museum and Art Gallery",
+      "Explore available visits and guided experiences connected with Museum and Art Gallery.",
+      "Museum and Art Gallery Darwin Australia"
+    ],
+    [
+      "Litchfield",
+      "Explore available visits and guided experiences connected with Litchfield.",
+      "Litchfield Darwin Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Museum and Art Gallery and Litchfield before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Darwin, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Darwin?",
+      "Start with Waterfront and Mindil Beach, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ]
+}

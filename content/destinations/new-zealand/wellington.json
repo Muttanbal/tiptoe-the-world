@@ -1,0 +1,107 @@
+{
+  "city": "Wellington",
+  "country": "New Zealand",
+  "slug": "wellington",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Wellington through Te Papa and Cable Car, then make time for Zealandia and Oriental Bay. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Wellington, New Zealand: explore Te Papa, Cable Car and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Te Papa and Cable Car. Allow extra time for Zealandia and Oriental Bay, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Te Papa or Cable Car as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Zealandia, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Oriental Bay as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Te Papa",
+      "Explore available visits and guided experiences connected with Te Papa.",
+      "Te Papa Wellington New Zealand"
+    ],
+    [
+      "Cable Car",
+      "Explore available visits and guided experiences connected with Cable Car.",
+      "Cable Car Wellington New Zealand"
+    ],
+    [
+      "Zealandia",
+      "Explore available visits and guided experiences connected with Zealandia.",
+      "Zealandia Wellington New Zealand"
+    ],
+    [
+      "Oriental Bay",
+      "Explore available visits and guided experiences connected with Oriental Bay.",
+      "Oriental Bay Wellington New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Zealandia and Oriental Bay before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Wellington, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Wellington?",
+      "Start with Te Papa and Cable Car, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Queenstown",
+      "/destinations/new-zealand/queenstown/"
+    ]
+  ],
+  "heroImage": "/images/oceania/new-zealand/wellington.jpg",
+  "heroAlt": "Wellington destination photograph"
+}

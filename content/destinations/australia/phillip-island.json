@@ -1,0 +1,105 @@
+{
+  "city": "Phillip Island",
+  "country": "Australia",
+  "slug": "phillip-island",
+  "countrySlug": "australia",
+  "intro": "Discover Phillip Island through Penguin Parade and Nobbies, then make time for Koala Conservation Reserve and Cowes. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Phillip Island, Australia: explore Penguin Parade, Nobbies and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Penguin Parade and Nobbies. Allow extra time for Koala Conservation Reserve and Cowes, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Penguin Parade or Nobbies as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Koala Conservation Reserve, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Cowes as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Penguin Parade",
+      "Explore available visits and guided experiences connected with Penguin Parade.",
+      "Penguin Parade Phillip Island Australia"
+    ],
+    [
+      "Nobbies",
+      "Explore available visits and guided experiences connected with Nobbies.",
+      "Nobbies Phillip Island Australia"
+    ],
+    [
+      "Koala Conservation Reserve",
+      "Explore available visits and guided experiences connected with Koala Conservation Reserve.",
+      "Koala Conservation Reserve Phillip Island Australia"
+    ],
+    [
+      "Cowes",
+      "Explore available visits and guided experiences connected with Cowes.",
+      "Cowes Phillip Island Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Koala Conservation Reserve and Cowes before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Phillip Island, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Phillip Island?",
+      "Start with Penguin Parade and Nobbies, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ]
+}

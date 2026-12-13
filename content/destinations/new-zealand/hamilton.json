@@ -1,0 +1,105 @@
+{
+  "city": "Hamilton",
+  "country": "New Zealand",
+  "slug": "hamilton",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Hamilton through Hamilton Gardens and Waikato River, then make time for Waikato Museum and Lake Rotoroa. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Hamilton, New Zealand: explore Hamilton Gardens, Waikato River and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Hamilton Gardens and Waikato River. Allow extra time for Waikato Museum and Lake Rotoroa, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Hamilton Gardens or Waikato River as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Waikato Museum, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Lake Rotoroa as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Hamilton Gardens",
+      "Explore available visits and guided experiences connected with Hamilton Gardens.",
+      "Hamilton Gardens Hamilton New Zealand"
+    ],
+    [
+      "Waikato River",
+      "Explore available visits and guided experiences connected with Waikato River.",
+      "Waikato River Hamilton New Zealand"
+    ],
+    [
+      "Waikato Museum",
+      "Explore available visits and guided experiences connected with Waikato Museum.",
+      "Waikato Museum Hamilton New Zealand"
+    ],
+    [
+      "Lake Rotoroa",
+      "Explore available visits and guided experiences connected with Lake Rotoroa.",
+      "Lake Rotoroa Hamilton New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Waikato Museum and Lake Rotoroa before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Hamilton, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Hamilton?",
+      "Start with Hamilton Gardens and Waikato River, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ]
+  ]
+}

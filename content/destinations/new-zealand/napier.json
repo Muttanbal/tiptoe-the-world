@@ -1,0 +1,105 @@
+{
+  "city": "Napier",
+  "country": "New Zealand",
+  "slug": "napier",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Napier through Art Deco architecture and Marine Parade, then make time for National Aquarium and Cape Kidnappers. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Napier, New Zealand: explore Art Deco architecture, Marine Parade and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Art Deco architecture and Marine Parade. Allow extra time for National Aquarium and Cape Kidnappers, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Art Deco architecture or Marine Parade as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring National Aquarium, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Cape Kidnappers as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Art Deco architecture",
+      "Explore available visits and guided experiences connected with Art Deco architecture.",
+      "Art Deco architecture Napier New Zealand"
+    ],
+    [
+      "Marine Parade",
+      "Explore available visits and guided experiences connected with Marine Parade.",
+      "Marine Parade Napier New Zealand"
+    ],
+    [
+      "National Aquarium",
+      "Explore available visits and guided experiences connected with National Aquarium.",
+      "National Aquarium Napier New Zealand"
+    ],
+    [
+      "Cape Kidnappers",
+      "Explore available visits and guided experiences connected with Cape Kidnappers.",
+      "Cape Kidnappers Napier New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for National Aquarium and Cape Kidnappers before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Napier, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Napier?",
+      "Start with Art Deco architecture and Marine Parade, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ]
+  ]
+}

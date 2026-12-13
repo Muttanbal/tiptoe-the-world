@@ -1,0 +1,97 @@
+{
+  "city": "Exmouth",
+  "country": "Australia",
+  "slug": "exmouth",
+  "countrySlug": "australia",
+  "intro": "Discover Exmouth through Ningaloo Reef and Turquoise Bay, then make time for Cape Range National Park and Snorkelling. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Exmouth, Australia: explore Ningaloo Reef, Turquoise Bay and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "April–September",
+      "Cooler conditions are generally more comfortable for outdoor sightseeing."
+    ],
+    [
+      "October–March",
+      "Plan outdoor activities for cooler hours and follow local heat and access warnings."
+    ]
+  ],
+  "days": "Start with a day for Ningaloo Reef and Turquoise Bay. Allow extra time for Cape Range National Park and Snorkelling, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Ningaloo Reef or Turquoise Bay as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Cape Range National Park, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Snorkelling as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Ningaloo Reef",
+      "Explore available visits and guided experiences connected with Ningaloo Reef.",
+      "Ningaloo Reef Exmouth Australia"
+    ],
+    [
+      "Turquoise Bay",
+      "Explore available visits and guided experiences connected with Turquoise Bay.",
+      "Turquoise Bay Exmouth Australia"
+    ],
+    [
+      "Cape Range National Park",
+      "Explore available visits and guided experiences connected with Cape Range National Park.",
+      "Cape Range National Park Exmouth Australia"
+    ],
+    [
+      "Snorkelling",
+      "Explore available visits and guided experiences connected with Snorkelling.",
+      "Snorkelling Exmouth Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Cape Range National Park and Snorkelling before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Exmouth, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Exmouth?",
+      "Start with Ningaloo Reef and Turquoise Bay, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ]
+}

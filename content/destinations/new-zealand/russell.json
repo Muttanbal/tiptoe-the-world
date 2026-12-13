@@ -1,0 +1,105 @@
+{
+  "city": "Russell",
+  "country": "New Zealand",
+  "slug": "russell",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Russell through Historic waterfront and Christ Church, then make time for Flagstaff Hill and Bay of Islands. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Russell, New Zealand: explore Historic waterfront, Christ Church and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Historic waterfront and Christ Church. Allow extra time for Flagstaff Hill and Bay of Islands, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Historic waterfront or Christ Church as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Flagstaff Hill, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Bay of Islands as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Historic waterfront",
+      "Explore available visits and guided experiences connected with Historic waterfront.",
+      "Historic waterfront Russell New Zealand"
+    ],
+    [
+      "Christ Church",
+      "Explore available visits and guided experiences connected with Christ Church.",
+      "Christ Church Russell New Zealand"
+    ],
+    [
+      "Flagstaff Hill",
+      "Explore available visits and guided experiences connected with Flagstaff Hill.",
+      "Flagstaff Hill Russell New Zealand"
+    ],
+    [
+      "Bay of Islands",
+      "Explore available visits and guided experiences connected with Bay of Islands.",
+      "Bay of Islands Russell New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Flagstaff Hill and Bay of Islands before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Russell, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Russell?",
+      "Start with Historic waterfront and Christ Church, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ]
+  ]
+}

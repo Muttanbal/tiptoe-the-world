@@ -1,0 +1,105 @@
+{
+  "city": "Whanganui",
+  "country": "New Zealand",
+  "slug": "whanganui",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Whanganui through Whanganui River and Durie Hill, then make time for Sarjeant Gallery and Virginia Lake. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Whanganui, New Zealand: explore Whanganui River, Durie Hill and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Whanganui River and Durie Hill. Allow extra time for Sarjeant Gallery and Virginia Lake, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Whanganui River or Durie Hill as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Sarjeant Gallery, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Virginia Lake as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Whanganui River",
+      "Explore available visits and guided experiences connected with Whanganui River.",
+      "Whanganui River Whanganui New Zealand"
+    ],
+    [
+      "Durie Hill",
+      "Explore available visits and guided experiences connected with Durie Hill.",
+      "Durie Hill Whanganui New Zealand"
+    ],
+    [
+      "Sarjeant Gallery",
+      "Explore available visits and guided experiences connected with Sarjeant Gallery.",
+      "Sarjeant Gallery Whanganui New Zealand"
+    ],
+    [
+      "Virginia Lake",
+      "Explore available visits and guided experiences connected with Virginia Lake.",
+      "Virginia Lake Whanganui New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Sarjeant Gallery and Virginia Lake before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Whanganui, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Whanganui?",
+      "Start with Whanganui River and Durie Hill, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Rotorua",
+      "/destinations/new-zealand/rotorua/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ]
+  ]
+}

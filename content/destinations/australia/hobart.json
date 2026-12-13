@@ -1,0 +1,105 @@
+{
+  "city": "Hobart",
+  "country": "Australia",
+  "slug": "hobart",
+  "countrySlug": "australia",
+  "intro": "Discover Hobart through Salamanca Place and MONA, then make time for kunanyi Mount Wellington and Battery Point. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Hobart, Australia: explore Salamanca Place, MONA and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Salamanca Place and MONA. Allow extra time for kunanyi Mount Wellington and Battery Point, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Salamanca Place or MONA as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring kunanyi Mount Wellington, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Battery Point as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Salamanca Place",
+      "Explore available visits and guided experiences connected with Salamanca Place.",
+      "Salamanca Place Hobart Australia"
+    ],
+    [
+      "MONA",
+      "Explore available visits and guided experiences connected with MONA.",
+      "MONA Hobart Australia"
+    ],
+    [
+      "kunanyi Mount Wellington",
+      "Explore available visits and guided experiences connected with kunanyi Mount Wellington.",
+      "kunanyi Mount Wellington Hobart Australia"
+    ],
+    [
+      "Battery Point",
+      "Explore available visits and guided experiences connected with Battery Point.",
+      "Battery Point Hobart Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for kunanyi Mount Wellington and Battery Point before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Hobart, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Hobart?",
+      "Start with Salamanca Place and MONA, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ]
+}

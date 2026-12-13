@@ -1,0 +1,97 @@
+{
+  "city": "Mackay",
+  "country": "Australia",
+  "slug": "mackay",
+  "countrySlug": "australia",
+  "intro": "Discover Mackay through Bluewater Trail and Botanic Gardens, then make time for Eungella and Cape Hillsborough. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Mackay, Australia: explore Bluewater Trail, Botanic Gardens and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "May–September",
+      "Generally drier conditions make outdoor excursions appealing; reserve popular tours early."
+    ],
+    [
+      "October–April",
+      "Heat, humidity and seasonal rain can affect access. Check local conditions and operator advice."
+    ]
+  ],
+  "days": "Start with a day for Bluewater Trail and Botanic Gardens. Allow extra time for Eungella and Cape Hillsborough, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Bluewater Trail or Botanic Gardens as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Eungella, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Cape Hillsborough as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Bluewater Trail",
+      "Explore available visits and guided experiences connected with Bluewater Trail.",
+      "Bluewater Trail Mackay Australia"
+    ],
+    [
+      "Botanic Gardens",
+      "Explore available visits and guided experiences connected with Botanic Gardens.",
+      "Botanic Gardens Mackay Australia"
+    ],
+    [
+      "Eungella",
+      "Explore available visits and guided experiences connected with Eungella.",
+      "Eungella Mackay Australia"
+    ],
+    [
+      "Cape Hillsborough",
+      "Explore available visits and guided experiences connected with Cape Hillsborough.",
+      "Cape Hillsborough Mackay Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Eungella and Cape Hillsborough before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Mackay, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Mackay?",
+      "Start with Bluewater Trail and Botanic Gardens, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "city": "Great Ocean Road",
+  "country": "Australia",
+  "slug": "great-ocean-road",
+  "countrySlug": "australia",
+  "intro": "Discover Great Ocean Road through Twelve Apostles and Loch Ard Gorge, then make time for Apollo Bay and Otway rainforest. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Great Ocean Road, Australia: explore Twelve Apostles, Loch Ard Gorge and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Twelve Apostles and Loch Ard Gorge. Allow extra time for Apollo Bay and Otway rainforest, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Twelve Apostles or Loch Ard Gorge as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Apollo Bay, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Otway rainforest as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Twelve Apostles",
+      "Explore available visits and guided experiences connected with Twelve Apostles.",
+      "Twelve Apostles Great Ocean Road Australia"
+    ],
+    [
+      "Loch Ard Gorge",
+      "Explore available visits and guided experiences connected with Loch Ard Gorge.",
+      "Loch Ard Gorge Great Ocean Road Australia"
+    ],
+    [
+      "Apollo Bay",
+      "Explore available visits and guided experiences connected with Apollo Bay.",
+      "Apollo Bay Great Ocean Road Australia"
+    ],
+    [
+      "Otway rainforest",
+      "Explore available visits and guided experiences connected with Otway rainforest.",
+      "Otway rainforest Great Ocean Road Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Apollo Bay and Otway rainforest before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Great Ocean Road, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Great Ocean Road?",
+      "Start with Twelve Apostles and Loch Ard Gorge, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ]
+}

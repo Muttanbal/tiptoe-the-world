@@ -1,0 +1,107 @@
+{
+  "city": "Rotorua",
+  "country": "New Zealand",
+  "slug": "rotorua",
+  "countrySlug": "new-zealand",
+  "intro": "Discover Rotorua through Te Puia and Redwoods Forest, then make time for Wai-O-Tapu and Lake Rotorua. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Rotorua, New Zealand: explore Te Puia, Redwoods Forest and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Te Puia and Redwoods Forest. Allow extra time for Wai-O-Tapu and Lake Rotorua, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Te Puia or Redwoods Forest as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Wai-O-Tapu, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Lake Rotorua as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Te Puia",
+      "Explore available visits and guided experiences connected with Te Puia.",
+      "Te Puia Rotorua New Zealand"
+    ],
+    [
+      "Redwoods Forest",
+      "Explore available visits and guided experiences connected with Redwoods Forest.",
+      "Redwoods Forest Rotorua New Zealand"
+    ],
+    [
+      "Wai-O-Tapu",
+      "Explore available visits and guided experiences connected with Wai-O-Tapu.",
+      "Wai-O-Tapu Rotorua New Zealand"
+    ],
+    [
+      "Lake Rotorua",
+      "Explore available visits and guided experiences connected with Lake Rotorua.",
+      "Lake Rotorua Rotorua New Zealand"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Wai-O-Tapu and Lake Rotorua before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Rotorua, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Rotorua?",
+      "Start with Te Puia and Redwoods Forest, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Auckland",
+      "/destinations/new-zealand/auckland/"
+    ],
+    [
+      "Wellington",
+      "/destinations/new-zealand/wellington/"
+    ],
+    [
+      "Queenstown",
+      "/destinations/new-zealand/queenstown/"
+    ]
+  ],
+  "heroImage": "https://images.unsplash.com/photo-1759489754309-003b991ea656?w=1200&q=85&auto=format&fit=crop",
+  "heroAlt": "Rotorua destination photograph"
+}

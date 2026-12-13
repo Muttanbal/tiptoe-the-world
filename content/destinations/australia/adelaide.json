@@ -1,0 +1,105 @@
+{
+  "city": "Adelaide",
+  "country": "Australia",
+  "slug": "adelaide",
+  "countrySlug": "australia",
+  "intro": "Discover Adelaide through Central Market and Botanic Garden, then make time for Glenelg and Adelaide Hills. Build your visit around the sights that interest you most rather than trying to fit everything into a single outing.",
+  "description": "Plan a visit to Adelaide, Australia: explore Central Market, Botanic Garden and nearby highlights with practical itinerary ideas.",
+  "seasons": [
+    [
+      "Summer · December–February",
+      "Longer daylight for sightseeing; reserve popular experiences ahead."
+    ],
+    [
+      "Autumn · March–May",
+      "Consider outdoor outings in milder weather."
+    ],
+    [
+      "Winter · June–August",
+      "Check daylight, weather and seasonal opening arrangements."
+    ],
+    [
+      "Spring · September–November",
+      "Keep outdoor plans flexible as weather changes."
+    ]
+  ],
+  "days": "Start with a day for Central Market and Botanic Garden. Allow extra time for Glenelg and Adelaide Hills, especially where transport or guided excursions are required.",
+  "itineraries": [
+    [
+      "One day",
+      "Choose Central Market or Botanic Garden as your main outing; add the other only if travel and opening times permit."
+    ],
+    [
+      "Two days",
+      "Spend the second day exploring Glenelg, allowing time for transfers and breaks."
+    ],
+    [
+      "Three days",
+      "Consider Adelaide Hills as a separate outing, or use the day for an experience missed because of weather."
+    ]
+  ],
+  "experiences": [
+    [
+      "Central Market",
+      "Explore available visits and guided experiences connected with Central Market.",
+      "Central Market Adelaide Australia"
+    ],
+    [
+      "Botanic Garden",
+      "Explore available visits and guided experiences connected with Botanic Garden.",
+      "Botanic Garden Adelaide Australia"
+    ],
+    [
+      "Glenelg",
+      "Explore available visits and guided experiences connected with Glenelg.",
+      "Glenelg Adelaide Australia"
+    ],
+    [
+      "Adelaide Hills",
+      "Explore available visits and guided experiences connected with Adelaide Hills.",
+      "Adelaide Hills Adelaide Australia"
+    ]
+  ],
+  "tips": [
+    [
+      "Getting around",
+      "Check transport options for Glenelg and Adelaide Hills before booking; some attractions require a separate excursion."
+    ],
+    [
+      "Where to stay",
+      "Choose accommodation with convenient access to your first planned activity in Adelaide, or near your tour pickup point."
+    ],
+    [
+      "Planning ahead",
+      "Check operator schedules, accessibility, local closures and cancellation terms before travel."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I prioritise in Adelaide?",
+      "Start with Central Market and Botanic Garden, then choose other sights based on your interests."
+    ],
+    [
+      "Do I need to book ahead?",
+      "For guided experiences, check availability and reserve early during busy travel periods."
+    ],
+    [
+      "What if the weather changes?",
+      "Keep a flexible schedule and check local operator advice before setting out."
+    ]
+  ],
+  "related": [
+    [
+      "Sydney",
+      "/destinations/australia/sydney/"
+    ],
+    [
+      "Melbourne",
+      "/destinations/australia/melbourne/"
+    ],
+    [
+      "Brisbane",
+      "/destinations/australia/brisbane/"
+    ]
+  ]
+}
