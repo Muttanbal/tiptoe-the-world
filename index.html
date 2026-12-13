@@ -1176,7 +1176,7 @@ section.querySelectorAll('a[href^="/travel-styles/"]').forEach(a=>{const style=n
 const cta=[...directory.querySelectorAll('a[href*="getyourguide.com"]')].find(a=>a.textContent.trim().startsWith('Explore '));
 section.className='mt-8 pt-6 border-t border-stoneLine';
 const inner=section.firstElementChild;inner.className='w-full';
-if(cta){cta.after(section);}else{const more=[...directory.querySelectorAll('h3')].find(h=>h.textContent.trim().startsWith('Explore more of '));if(more){section.classList.add('col-span-full');more.before(section);}else directory.append(section);}
+if(cta){section.classList.add('mb-8');cta.before(section);}else{const more=[...directory.querySelectorAll('h3')].find(h=>h.textContent.trim().startsWith('Explore more of '));if(more){section.classList.add('col-span-full');more.before(section);}else directory.append(section);}
 }
 window.addEventListener('hashchange',sync);sync();
 })();
