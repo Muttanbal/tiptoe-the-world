@@ -10,7 +10,11 @@ for(const item of entries){
  if(locations.has(loc))errors.push('Duplicate destination: '+loc);
  keys.add(item.key);locations.add(loc);
  if(item.status==='verified' && !/^https:\/\//.test(item.url||''))errors.push('Verified without HTTPS URL: '+loc);
- if(item.url && !/^https:\/\//.test(item.url))errors.push('Invalid URL: '+loc);
+ if(item.url && /^\.\//.test(item.url)){
+  // Photos stored in the site itself: the file must exist (URL-encoded names such as %20 are decoded).
+  let rel=item.url; try{rel=decodeURIComponent(item.url)}catch{}
+  if(!fs.existsSync(new URL('../'+rel.slice(2),import.meta.url)))errors.push('Missing local photo file: '+loc+' ('+item.url+')');
+ } else if(item.url && !/^https:\/\//.test(item.url))errors.push('Invalid URL: '+loc);
 }
 const statuses={};
 for(const x of entries)statuses[x.status]=(statuses[x.status]||0)+1;

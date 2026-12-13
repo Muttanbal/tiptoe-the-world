@@ -1,12 +1,8 @@
+# Results go to a review branch, never straight to main (main is the live site).
+# Open a pull request from that branch to get a Netlify preview before publishing.
 name: Prepare destination photo review
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/prepare-photo-review.yml'
-      - 'city-photo-manifest.json'
-      - 'scripts/prepare-photo-review.mjs'
 permissions:
   contents: write
 jobs:
@@ -36,5 +32,5 @@ jobs:
             find photo-review -type f -name '*.jpg' -print0 | xargs -0 -r git add
             find photo-review -type f -name '*.png' -print0 | xargs -0 -r git add
             find photo-review -type f -name '*.webp' -print0 | xargs -0 -r git add
-            git diff --cached --quiet || (git commit -m "Update photo review summary" && git push)
+            git diff --cached --quiet || (git commit -m "Update photo review summary" && git push --force origin HEAD:refs/heads/bot/photo-review && echo "Saved to branch bot/photo-review - open a pull request to preview." >> "$GITHUB_STEP_SUMMARY")
           fi

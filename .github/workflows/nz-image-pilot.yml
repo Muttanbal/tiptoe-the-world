@@ -1,14 +1,12 @@
+# Results go to a review branch, never straight to main (main is the live site).
+# Open a pull request from that branch to get a Netlify preview before publishing.
 name: NZ image pilot
 on:
-  push:
-    branches: [homepage-v2]
-    paths: ['.github/workflows/nz-image-pilot.yml']
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   candidates:
-    if: github.ref == 'refs/heads/homepage-v2'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -22,4 +20,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add images/oceania/new-zealand
-          git diff --cached --quiet || (git commit -m "Collect NZ image candidates for review" && git push origin HEAD:homepage-v2)
+          git diff --cached --quiet || (git commit -m "Collect NZ image candidates for review" && git push --force origin HEAD:refs/heads/bot/nz-image-candidates)

@@ -1,3 +1,5 @@
+# Results go to a review branch, never straight to main (main is the live site).
+# Open a pull request from that branch to get a Netlify preview before publishing.
 name: Import verified destination photographs
 
 on:
@@ -34,4 +36,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Import verified destination photographs"
-          git push
+          git push --force origin HEAD:refs/heads/bot/photo-import
+          echo "Saved to branch bot/photo-import - open a pull request to preview." >> "$GITHUB_STEP_SUMMARY"
