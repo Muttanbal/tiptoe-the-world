@@ -1173,7 +1173,8 @@ section.querySelector('#moodCardsGrid').id='cityMoodCardsGrid';
 section.querySelector('h2').textContent='How do you want your trip to '+name+' to feel?';
 section.querySelector('p').textContent='Choose a travel style to explore experiences in '+name+'.';
 section.querySelectorAll('a[href^="/travel-styles/"]').forEach(a=>{const style=new URL(a.href).pathname.split('/')[2];const u=new URL('https://www.getyourguide.com/s/');u.search=new URLSearchParams({q:terms[style]+' '+name+' '+country.replace(/-/g,' '),partner_id:'MYN4RIJ',cmp:'tiptoe_city_'+style,utm_medium:'travel_agent',travel_agent:'1'});a.href=u.href;a.rel='sponsored noopener';const label=a.querySelector('span.block');if(label)label.textContent='Explore '+name+' →';});
-directory.append(section);
+const more=[...directory.querySelectorAll('h3')].find(h=>h.textContent.trim().startsWith('Explore more of '));
+if(more){section.classList.add('col-span-full');more.before(section);}else{directory.append(section);}
 }
 window.addEventListener('hashchange',sync);sync();
 })();
