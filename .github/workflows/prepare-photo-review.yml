@@ -32,5 +32,5 @@ jobs:
             find photo-review -type f -name '*.jpg' -print0 | xargs -0 -r git add
             find photo-review -type f -name '*.png' -print0 | xargs -0 -r git add
             find photo-review -type f -name '*.webp' -print0 | xargs -0 -r git add
-            git diff --cached --quiet || (git commit -m "Update photo review summary" && git push --force origin HEAD:refs/heads/bot/photo-review && echo "Saved to branch bot/photo-review - open a pull request to preview." >> "$GITHUB_STEP_SUMMARY")
+            git diff --cached --quiet || (git commit -m "Update photo review summary" && git push origin HEAD:refs/heads/bot/photo-review/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT} && echo "Saved to branch bot/photo-review/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT} - open a pull request to preview." >> "$GITHUB_STEP_SUMMARY")
           fi
