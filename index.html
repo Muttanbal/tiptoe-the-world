@@ -81,6 +81,15 @@
       -ms-overflow-style: none;
       scrollbar-width: none;
     }
+
+    /* Kit newsletter signup form */
+    .kit-input:focus { outline: none; border-color: #C86D51; box-shadow: 0 0 0 3px rgba(200, 109, 81, 0.25); }
+    .kit-check { display: flex; align-items: center; gap: 0.625rem; font-size: 0.875rem; color: #1E2421; cursor: pointer; min-height: 1.75rem; }
+    .kit-check input { width: 1.125rem; height: 1.125rem; flex-shrink: 0; accent-color: #C86D51; cursor: pointer; }
+    .kit-check input:focus-visible { outline: 2px solid #C86D51; outline-offset: 2px; }
+    .kit-button:focus-visible { outline: 2px solid #1E2421; outline-offset: 3px; }
+    .kit-button:disabled { opacity: 0.7; cursor: wait; }
+    #newsletterMessage:focus { outline: none; }
   </style>
   <link rel="canonical" href="https://tiptoetheworld.com/" />
   <meta property="og:type" content="website" />
@@ -506,37 +515,70 @@
     <!-- ===================================================================== -->
     <!-- 9. NEWSLETTER / SLOW TRAVEL DISPATCHES                                -->
     <!-- ===================================================================== -->
-    <section id="newsletter" hidden class="py-16 sm:py-20">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="rounded-3xl bg-sand border border-stoneLine p-8 sm:p-12 text-center">
-          <span class="inline-block px-3.5 py-1 rounded-full bg-moss/15 text-moss text-xs font-semibold uppercase tracking-widest mb-4">
-            Sunday Dispatches
-          </span>
-          <h2 class="font-editorial text-2xl sm:text-4xl text-forest mb-3">
-            Thoughtful destination dispatches.
-          </h2>
-          <p class="text-forest/75 text-sm sm:text-base max-w-xl mx-auto mb-7 leading-relaxed">
-            No noisy flash sales or daily spam—just one slow itinerary idea, a responsible travel tip, and three standout local experiences worth saving.
-          </p>
+    <section id="newsletter" class="py-16 sm:py-20" aria-labelledby="newsletterHeading">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-sand border border-stoneLine p-6 sm:p-10 lg:p-12">
+          <div class="text-center">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-moss/15 text-moss text-xs font-semibold uppercase tracking-widest mb-4">
+              Sunday Dispatches
+            </span>
+            <h2 id="newsletterHeading" class="font-editorial text-2xl sm:text-4xl text-forest mb-3">
+              Join the Tiptoe the World mailing list
+            </h2>
+            <p class="text-forest/75 text-sm sm:text-base max-w-xl mx-auto mb-8 leading-relaxed">
+              Travel inspiration, hidden gems and our City of the Month, straight to your inbox.
+            </p>
+          </div>
 
-          <form hidden id="newsletterForm" class="hidden flex-col sm:flex-row gap-3 max-w-md mx-auto">
-            <label for="newsletterEmail" class="sr-only">Email address</label>
-            <input
-              id="newsletterEmail"
-              type="email"
-              required
-              placeholder="you@example.com"
-              class="flex-1 px-5 py-3.5 rounded-full bg-cream border border-stoneLine text-sm text-forest placeholder-forest/45 focus:outline-none focus:border-terracotta"
-            />
-            <button type="submit" class="px-7 py-3.5 rounded-full bg-terracotta hover:bg-terracottaDark text-cream text-sm font-semibold transition-colors shrink-0">
-              Preview signup
-            </button>
+          <!-- Kit (kit.com) form 10353744. Plain HTML POST works without JavaScript; the script near the end of the page enhances it with fetch. -->
+          <form id="newsletterForm" class="kit-form max-w-3xl mx-auto" action="https://app.kit.com/forms/10353744/subscriptions" method="post">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+              <div>
+                <label for="newsletterFirstName" class="block text-sm font-semibold text-forest mb-1.5">First name <span class="font-normal text-forest/60">(optional)</span></label>
+                <input id="newsletterFirstName" name="fields[first_name]" type="text" autocomplete="given-name"
+                  class="kit-input w-full px-5 py-3.5 rounded-full bg-cream border border-stoneLine text-sm text-forest placeholder-forest/45" />
+              </div>
+              <div>
+                <label for="newsletterEmail" class="block text-sm font-semibold text-forest mb-1.5">Email address <span class="font-normal text-forest/60">(required)</span></label>
+                <input id="newsletterEmail" name="email_address" type="email" required autocomplete="email" placeholder="you@example.com"
+                  class="kit-input w-full px-5 py-3.5 rounded-full bg-cream border border-stoneLine text-sm text-forest placeholder-forest/45" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-7">
+              <fieldset class="rounded-2xl bg-cream border border-stoneLine p-5 sm:p-6">
+                <legend class="font-editorial text-lg text-forest px-1">Where would you like to go?</legend>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2 gap-x-4 gap-y-2.5 mt-2">
+                  <label class="kit-check"><input type="checkbox" name="tags[]" value="27558098" /> <span>Oceania</span></label>
+                  <label class="kit-check"><input type="checkbox" name="tags[]" value="27558100" /> <span>Asia</span></label>
+                  <label class="kit-check"><input type="checkbox" name="tags[]" value="27558102" /> <span>Europe</span></label>
+                  <label class="kit-check"><input type="checkbox" name="tags[]" value="27558106" /> <span>Americas</span></label>
+                  <label class="kit-check"><input type="checkbox" name="tags[]" value="27558108" /> <span>Africa</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="rounded-2xl bg-cream border border-stoneLine p-5 sm:p-6">
+                <legend class="font-editorial text-lg text-forest px-1">What kind of travel do you enjoy?</legend>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2 gap-x-4 gap-y-2.5 mt-2">
+                  <label class="kit-check"><input type="checkbox" name="tags[]" value="27558117" /> <span>Culture &amp; Heritage</span></label>
+                  <label class="kit-check"><input type="checkbox" name="tags[]" value="27558118" /> <span>Food &amp; Drink</span></label>
+                  <label class="kit-check"><input type="checkbox" name="tags[]" value="27558119" /> <span>Ethical Wildlife</span></label>
+                  <label class="kit-check"><input type="checkbox" name="tags[]" value="27558121" /> <span>Slow Nature</span></label>
+                  <label class="kit-check"><input type="checkbox" name="tags[]" value="27558123" /> <span>Active Adventure</span></label>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="text-center">
+              <button type="submit" class="kit-button w-full sm:w-auto px-10 py-3.5 rounded-full bg-terracotta hover:bg-terracottaDark text-cream text-sm font-semibold transition-colors">
+                Subscribe
+              </button>
+              <p class="mt-4 text-xs sm:text-sm text-forest/70">
+                We'll only email you travel inspiration from Tiptoe the World. Unsubscribe any time.
+              </p>
+            </div>
           </form>
 
-          <p class="text-sm text-forest/75">Newsletter subscriptions are coming soon.</p>
-          <p id="newsletterSuccess" class="hidden mt-4 text-sm font-medium text-moss">
-            Preview only — no email address has been collected.
-          </p>
+          <p id="newsletterMessage" class="hidden mt-6 text-center text-sm sm:text-base font-medium" role="status" aria-live="polite" tabindex="-1"></p>
         </div>
       </div>
     </section>
@@ -981,12 +1023,44 @@
     });
 
     // Hero Quick Search Form
-    // Newsletter Form
-    document.getElementById('newsletterForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      document.getElementById('newsletterForm').classList.add('hidden');
-      document.getElementById('newsletterSuccess').classList.remove('hidden');
-    });
+    // Newsletter Form (Kit). Without JavaScript the form posts straight to Kit.
+    (() => {
+      const form = document.getElementById('newsletterForm');
+      const message = document.getElementById('newsletterMessage');
+      if (!form || !message || !window.fetch || !window.FormData) return;
+      const button = form.querySelector('button[type="submit"]');
+      const showMessage = (text, ok) => {
+        message.textContent = text;
+        message.classList.remove('hidden', 'text-moss', 'text-terracottaDark');
+        message.classList.add(ok ? 'text-moss' : 'text-terracottaDark');
+        message.focus();
+      };
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (button) button.disabled = true;
+        let response;
+        try {
+          response = await fetch(form.action, {
+            method: 'POST',
+            body: new FormData(form),
+            headers: { Accept: 'application/json' },
+          });
+        } catch (err) {
+          // Network or CORS failure: fall back to a normal form submission.
+          form.submit();
+          return;
+        }
+        let data = {};
+        try { data = await response.json(); } catch (err) { /* non-JSON reply */ }
+        if (response.ok && (!data.status || data.status === 'success')) {
+          form.classList.add('hidden');
+          showMessage('Thanks! Check your inbox and click the link to confirm your subscription.', true);
+        } else {
+          if (button) button.disabled = false;
+          showMessage('Sorry, something went wrong. Please try again.', false);
+        }
+      });
+    })();
 
     // Mobile Menu Toggle
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
