@@ -9,7 +9,7 @@ for(const item of entries){
  if(keys.has(item.key))errors.push('Duplicate key: '+item.key);
  if(locations.has(loc))errors.push('Duplicate destination: '+loc);
  keys.add(item.key);locations.add(loc);
- if(item.status==='verified' && !/^https:\/\//.test(item.url||''))errors.push('Verified without HTTPS URL: '+loc);
+ if(item.status==='verified' && !/^(https:\/\/|\.\/)/.test(item.url||''))errors.push('Verified without HTTPS or local photo URL: '+loc);
  if(item.url && /^\.\//.test(item.url)){
   // Photos stored in the site itself: the file must exist (URL-encoded names such as %20 are decoded).
   let rel=item.url; try{rel=decodeURIComponent(item.url)}catch{}
@@ -21,7 +21,7 @@ for(const x of entries)statuses[x.status]=(statuses[x.status]||0)+1;
 console.log(JSON.stringify({total:entries.length,missingUrl:entries.filter(x=>!x.url).length,statuses,errors},null,2));
 
 if(process.argv.includes('--check-remote')){
- const verified=entries.filter(x=>x.url);
+ const verified=entries.filter(x=>/^https:\/\//.test(x.url||''));
  const remote=[];
  // Check images concurrently to keep the scheduled audit practical as the manifest grows.
  const concurrency=8;
