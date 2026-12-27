@@ -1,5 +1,5 @@
 [build]
-  command = "node scripts/build-destinations.mjs && node scripts/build-search.mjs && node scripts/build-activity-catalogue.mjs && node --test tests/search.test.cjs"
+  command = "node scripts/build-destinations.mjs && node scripts/build-search.mjs && node scripts/build-activity-catalogue.mjs && node --test tests/search.test.cjs tests/catalogue-photos.test.mjs"
   publish = "."
 
 [build.environment]
@@ -165,3 +165,4 @@
   from = "/80-countries.html"
   to = "/"
   status = 301
+

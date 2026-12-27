@@ -56,7 +56,7 @@ export function build(root,records,selected,full=true){
  fs.writeFileSync(path.join(root,'activity-catalogue.json'),JSON.stringify([...records,...selected],null,2)+'\n');
  run(node,['scripts/build-search.mjs'],root);
  run(node,['scripts/build-activity-catalogue.mjs'],root);
- run(node,['--test','tests/search.test.cjs'],root);
+ run(node,['--test','tests/search.test.cjs',...(fs.existsSync(path.join(root,'tests/catalogue-photos.test.mjs'))?['tests/catalogue-photos.test.mjs']:[])],root);
  const feed=read(path.join(root,'catalogue-media-feed.json'));
  const idx=read(path.join(root,'search-index.json'));
  assert.equal(feed.length,records.length+selected.length);
@@ -75,10 +75,11 @@ export function build(root,records,selected,full=true){
  }
  return feed.length;
 }
-async function verifyLive(ids){
+async function verifyLive(ids,images=[]){
  for(let i=0;i<12;i++){
   try{const res=await fetch('https://tiptoetheworld.com/catalogue-media-feed.json?check='+Date.now(),{signal:AbortSignal.timeout(20000)});if(!res.ok)throw Error('HTTP '+res.status);
    const feed=await res.json();const relevant=feed.filter(r=>ids.includes(r.id));
+   for(const id of images){const row=feed.find(r=>r.id===id);if(!row?.image?.path?.startsWith('/images/catalogue/'+id+'-'))throw Error('Photo feed pending');const photo=await fetch('https://tiptoetheworld.com'+row.image.path,{signal:AbortSignal.timeout(20000)});if(!photo.ok||!photo.headers.get('content-type')?.includes('image/webp'))throw Error('Photo pending');for(const style of row.activities){const slug=x=>normalize(x).replace(/ /g,'-');const page=await fetch('https://tiptoetheworld.com/activities/'+slug(row.country)+'/'+slug(row.city)+'/'+style+'/',{signal:AbortSignal.timeout(20000)});if(!page.ok||!(await page.text()).includes(row.image.path))throw Error('Photo card pending');}}
    if(relevant.length!==ids.length||!relevant.every(r=>new URL(r.bookingUrl).searchParams.get('partner_id')==='MYN4RIJ'))throw Error('Feed pending');
    const idxResp=await fetch('https://tiptoetheworld.com/search-index.json?check='+Date.now(),{signal:AbortSignal.timeout(20000)});
    if(!idxResp.ok)throw Error('Index pending');
@@ -106,8 +107,8 @@ async function main(){
  const config=JSON.parse(git(['show','origin/main:ops/catalogue-publisher.json'],repo,true));
  const pending=path.join(root,'pending-deploy.json');
  if(config.publisher==='kiwimedia'&&fs.existsSync(pending)){
-  const ids=read(pending);
-  if(await verifyLive(ids)){fs.unlinkSync(pending);console.log('LIVE_OK previous batch '+ids.length);}
+  const previous=read(pending),ids=Array.isArray(previous)?previous:previous.ids,images=Array.isArray(previous)?[]:previous.images;
+  if(await verifyLive(ids,images)){fs.unlinkSync(pending);console.log('LIVE_OK previous batch '+ids.length);}
   else{console.log('DEPLOY_PENDING previous batch; holding further publishes');return;}
  }
  const work=fs.mkdtempSync(path.join(root,'build-'));let added=false;
@@ -122,21 +123,41 @@ async function main(){
   const {selected,rejected,remaining}=select(current,popular,index,inbox,max,today);
   for(const r of rejected)console.log('REJECT',JSON.stringify(r));
   console.log('New candidates:',selected.length,'international:',selected.filter(r=>!local(r)).length,'remaining:',remaining);
+  let images=[];
+  if(fs.existsSync(path.join(root,'enable-images.flag'))&&fs.existsSync(path.join(work,'ops','activity-image-import.py'))){
+   try{
+    const seed=read(path.join(work,'ops','activity-image-seed.json'));
+    const exists=git(['ls-tree','origin/catalogue-inbox','--','ops/activity-image-inbox.json'],repo,true);
+    const queue=exists?JSON.parse(git(['show','origin/catalogue-inbox:ops/activity-image-inbox.json'],repo,true)):[];
+    if(!Array.isArray(queue))throw Error('Invalid photo inbox');
+    fs.writeFileSync(path.join(work,'activity-catalogue.json'),JSON.stringify([...current,...selected],null,2)+'\n');
+    const input=path.join(work,'photo-queue.tmp.json');fs.writeFileSync(input,JSON.stringify([...seed,...queue]));
+    const python='C:/KiwiMedia/.venv/Scripts/python.exe';
+    const imported=spawnSync(python,[path.join(work,'ops','activity-image-import.py'),work,input],{cwd:work,encoding:'utf8',timeout:240000,maxBuffer:1024*1024});
+    if(imported.stderr?.trim())console.log(imported.stderr.trim());
+    if(imported.error||imported.status!==0)throw Error('Image importer failed');
+    images=JSON.parse(imported.stdout);
+    fs.rmSync(input,{force:true});
+    console.log('IMAGE_IMPORT_OK '+images.length);
+   }catch(e){console.log('IMAGE_IMPORT_HOLD '+e.message);images=[];git(['restore','--','activity-photo-manifest.json'],work);for(const f of (fs.existsSync(path.join(work,'images','catalogue'))?fs.readdirSync(path.join(work,'images','catalogue'),{withFileTypes:true}):[]).filter(x=>x.isFile())){const relative='images/catalogue/'+f.name;if(!git(['ls-files','--',relative],work,true))fs.rmSync(path.join(work,relative),{force:true});}}
+  }
   const total=build(work,current,selected);
   console.log('BUILD_OK total='+total);
   if(config.publisher!=='kiwimedia'||!fs.existsSync(path.join(root,'enable-publishing.flag'))){console.log('DRY_RUN_ONLY cloud remains current publisher');return;}
-  if(!selected.length){console.log('NO_NEW_RECORDS');return;}
+  if(!selected.length&&!images.length){console.log('NO_NEW_RECORDS');return;}
   // Only the source catalogue is committed, not generated output.
   git(['add','--','activity-catalogue.json'],work);
-  git(['-c','user.name=KiwiMedia Catalogue','-c','user.email=Muttanbal@users.noreply.github.com','commit','-m','Catalogue: add '+selected.length+' reviewed activities'],work);
+  if(images.length){const photos=read(path.join(work,'activity-photo-manifest.json'));git(['add','--','activity-photo-manifest.json',...images.map(id=>photos[id].path.slice(1))],work);}
+  git(['-c','user.name=KiwiMedia Catalogue','-c','user.email=Muttanbal@users.noreply.github.com','commit','-m','Catalogue: add '+selected.length+' reviewed activities and '+images.length+' photos'],work);
   // Recheck cloud/local coordination and exact main head immediately before pushing.
   git(['fetch','--no-tags','origin','main']);
   if(git(['rev-parse','origin/main'],repo,true)!==head)throw Error('Main changed; retry next scheduled run without forcing');
   git(['push','origin','HEAD:refs/heads/main'],work);
   console.log('PUSH_OK '+selected.length);
-  fs.writeFileSync(pending,JSON.stringify(selected.map(r=>r.id)));
-  if(await verifyLive(selected.map(r=>r.id))){fs.unlinkSync(pending);console.log('LIVE_OK '+selected.length);}
+  fs.writeFileSync(pending,JSON.stringify({ids:selected.map(r=>r.id),images}));
+  if(await verifyLive(selected.map(r=>r.id),images)){fs.unlinkSync(pending);console.log('LIVE_OK '+selected.length+' activities, '+images.length+' photos');}
   else{console.log('DEPLOY_PENDING: commit accepted; check live feed on next run; do not republish');}
  }finally{if(added)git(['worktree','remove','--force',work]);else fs.rmSync(work,{recursive:true,force:true});}
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))main().catch(e=>{console.error(e.message);process.exitCode=1;});
+
