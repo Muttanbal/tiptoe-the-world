@@ -138,3 +138,36 @@ test('activity photos match exact product IDs without destination fallbacks',()=
   }
   assert.equal(new Set(['115647','427666','178664'].map(id=>register.activities[id].asset)).size,3);
 });
+
+test('Christchurch Gondola and Taieri Gorge are indexed with relevant affiliate links',()=>{
+  for(const [query,name,city] of [
+    ['Christchurch Gondola','Christchurch Gondola','Christchurch'],
+    ['Christchurch cable car','Christchurch Gondola','Christchurch'],
+    ['Taieri Gorge','Taieri Gorge Railway','Dunedin'],
+    ['Dunedin railway','Taieri Gorge Railway','Dunedin']
+  ]){
+    const entry=core.search(entries,query)[0];assert.equal(entry?.name,name,query);assert.equal(entry.city,city);
+    const url=new URL(core.experienceUrl(entry));assert.equal(url.hostname,'www.getyourguide.com');
+    assert.equal(url.searchParams.get('partner_id'),'MYN4RIJ');assert.equal(url.searchParams.get('q'),name+' '+city+' New Zealand',query);
+  }
+});
+test('shared search presents usable links for both indexed and unlisted attractions',async()=>{
+  const vm=require('node:vm');
+  function element(tag='div'){return {tag,children:[],handlers:{},value:'',hidden:false,options:[],selectedOptions:[],classList:{hidden:true,add(){this.hidden=true},remove(){this.hidden=false}},append(...children){this.children.push(...children)},replaceChildren(){this.children=[]},setAttribute(k,v){this[k]=v},scrollIntoView(){},addEventListener(n,f){this.handlers[n]=f}}}
+  const ids=Object.fromEntries(['quickSearchForm','quickDestInput','quickMoodSelect','directorySearchResults','search-results','search-result-list','search-status','search-more','clear-search'].map(x=>[x,element()]));
+  const mood=ids.quickMoodSelect;mood.options=[{value:'all',textContent:'All Travel Styles'}];mood.selectedOptions=mood.options;
+  const location={href:'https://tiptoetheworld.com/',hash:'',search:''};let pending;
+  const sandbox={document:{getElementById:id=>ids[id],createElement:element},location,history:{pushState(_a,_b,url){location.href=url.href;location.hash=url.hash}},window:{addEventListener(){},dispatchEvent(){}},Event:class{},URL,TiptoeSearch:core,fetch:async()=>({ok:true,json:async()=>entries}),setTimeout:f=>{pending=f;return 1},clearTimeout(){pending=null}};
+  vm.runInNewContext(fs.readFileSync(path.join(root,'search.js'),'utf8'),sandbox);
+  async function type(q){ids.quickDestInput.value=q;ids.quickDestInput.handlers.input();await pending();}
+  async function submit(){ids.quickSearchForm.handlers.submit({preventDefault(){},stopImmediatePropagation(){}});await new Promise(resolve=>setImmediate(resolve));}
+  for(const query of ['Christchurch Gondola','Hobbiton','Polynesian Spa','Eiffel Tower','Table Mountain','Tokyo Skytree']){
+    await type(query);
+    const a=ids.directorySearchResults.children[1];assert.equal(a.tag,'a',query);assert.ok(!a.className.includes('search-fallback'),query);
+    const url=new URL(a.href);assert.equal(url.searchParams.get('partner_id'),'MYN4RIJ',query);
+    await submit();const b=ids['search-result-list'].children[0].children[0].children[0];assert.equal(b.href,a.href,query);
+  }
+  const unlisted='zzzz unlisted excursion';
+  await type(unlisted);const a=ids.directorySearchResults.children[1];assert.equal(a.tag,'a');assert.ok(a.className.includes('search-fallback'));assert.equal(a.target,'_blank');assert.equal(new URL(a.href).searchParams.get('q'),unlisted);assert.equal(new URL(a.href).searchParams.get('partner_id'),'MYN4RIJ');
+  await submit();const b=ids['search-result-list'].children[0];assert.equal(b.href,a.href);assert.equal(b.target,'_blank');
+});

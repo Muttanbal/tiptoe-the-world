@@ -13,6 +13,8 @@
 @media(min-width:960px){.popular-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:1240px){.popular-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.popular-card{padding:1.2rem}.popular-card>.activity-photo{margin:-1.2rem -1.2rem 1rem}.popular-card>.activity-photo figcaption{padding:.6rem 1.2rem}.popular-card h2{font-size:1.5rem}}
 
-/* External search is a secondary action, displayed only after a submitted no-match search. */
-#search-result-list > .search-fallback{justify-self:start;max-width:100%;box-sizing:border-box;background:#294538;color:#fff;text-decoration:none;font-weight:600;line-height:1.5;white-space:normal;overflow-wrap:anywhere}
-#search-result-list > .search-fallback:hover{background:#1e2421;color:#fff;text-decoration:underline;text-underline-offset:3px}
+/* Compact secondary affiliate action for unlisted searches; never a full-width bar. */
+#directorySearchResults > a.search-fallback,#search-result-list > a.search-fallback{justify-self:start;max-width:100%;box-sizing:border-box;background:#294538;color:#fff;text-decoration:none;font-weight:600;line-height:1.5;white-space:normal;overflow-wrap:anywhere}
+#directorySearchResults > a.search-fallback:hover,#search-result-list > a.search-fallback:hover{background:#1e2421;color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+#directorySearchResults > a.search-fallback{display:inline-block;width:fit-content;margin:.25rem 0 .35rem;padding:.65rem 1rem;font-size:.875rem;border-radius:.75rem;text-align:left}
