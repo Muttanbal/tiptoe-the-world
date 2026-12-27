@@ -1,0 +1,1 @@
+{"publisher":"cloud","inboxBranch":"catalogue-inbox","note":"Switch to kiwimedia only after the scheduled dry-run authenticates and passes all tests; cloud task must stop main writes before enabling the local flag."}

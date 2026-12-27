@@ -2,7 +2,7 @@
 [CmdletBinding()]
 param([switch]$ConfirmKiwiMedia)
 $ErrorActionPreference = 'Stop'
-if (-not $ConfirmKiwiMedia -or $env:COMPUTERNAME -match 'KiwiOps|KiwiThunder') { throw 'Run ONLY on KiwiMedia and explicitly pass -ConfirmKiwiMedia. KiwiOps and KiwiThunder must not be altered.' }
+if (-not $ConfirmKiwiMedia -or $env:COMPUTERNAME -ne 'KiwiMedia') { throw 'Run ONLY on KiwiMedia and explicitly pass -ConfirmKiwiMedia. KiwiOps and KiwiThunder must not be altered.' }
 $root = 'C:\KiwiMedia\TTW-Catalogue'
 New-Item -ItemType Directory -Force -Path $root | Out-Null
 $worker = Join-Path $root 'Sync-Catalogue.ps1'
@@ -19,7 +19,8 @@ try {
   $ErrorActionPreference = 'Stop'
   [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
   Invoke-WebRequest -UseBasicParsing -Uri 'https://tiptoetheworld.com/catalogue-media-feed.json' -OutFile $tmp -TimeoutSec 90
-  $rows = @(Get-Content -Raw -LiteralPath $tmp | ConvertFrom-Json)
+  $parsed = Get-Content -Raw -LiteralPath $tmp | ConvertFrom-Json
+  $rows = @($parsed)
   if ($rows.Count -eq 0) { throw 'Empty feed rejected' }
   $ids = @{}
   foreach ($r in $rows) {

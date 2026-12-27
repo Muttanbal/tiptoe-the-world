@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {select} from './catalogue-expand.mjs';
+const base={id:'1234',name:'A guided walk in the city',city:'Paris',country:'France',activities:['culture'],description:'Spend time exploring the historic streets with a local guide.',sourceUrl:'https://www.getyourguide.com/paris-l16/city-walk-t1234/',reviewedOn:'2026-12-28',verification:'reviewed-public-listing'};
+const index=[{type:'destination',name:'Paris',country:'France'}],popular={destinations:[]};
+const pick=(rows,current=[],p=popular)=>select(current,p,index,rows,25,'2026-12-28');
+test('accept exact reviewed records and strip staging metadata',()=>{const r=pick([base]);assert.equal(r.selected.length,1);assert.equal(r.selected[0].verification,undefined);});
+test('suppress identical provider IDs across inbox, catalogue and popular collection',()=>{assert.equal(pick([base,base]).selected.length,1);assert.equal(pick([base],[base]).selected.length,0);assert.equal(pick([base],[],{destinations:[{country:'France',city:'Paris',activities:[['walk','culture',[],'paris-l16/city-walk-t1234/']]}]}).selected.length,0);});
+test('reject wrong id, host, query and wrong destination',()=>{for(const change of [{id:'1235'},{sourceUrl:'https://untrusted.example/t1234/'},{sourceUrl:base.sourceUrl+'?partner_id=wrong'},{city:'Not present'}])assert.equal(pick([{...base,...change}]).selected.length,0);});
+test('reject stale, malformed, unreviewed and invalid styles',()=>{for(const change of [{reviewedOn:'2026-10-01'},{reviewedOn:'2026-12-32'},{verification:'unreviewed'},{activities:['family']},{description:'short'},{name:'<script>'}])assert.equal(pick([{...base,...change}]).selected.length,0);});
+test('same title different ID is held',()=>{const b={...base,id:'5678',sourceUrl:'https://www.getyourguide.com/paris-l16/city-walk-t5678/'};assert.equal(pick([base,b]).selected.length,1);});
