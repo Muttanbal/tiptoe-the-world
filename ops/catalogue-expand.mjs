@@ -18,6 +18,8 @@ const run=(exe,args,cwd,quiet=false)=>{
  if(!quiet&&r.stdout.trim())console.log(r.stdout.trim());
  return r.stdout.trim();
 };
+export const DAILY_TARGET=400, INTERNATIONAL_TARGET=.85, BATCH_LIMIT=25;
+export const remainingDaily=(current,today=day())=>Math.max(0,DAILY_TARGET-current.filter(r=>(r.publishedOn||r.reviewedOn)===today).length);
 export function select(current,popular,index,inbox,limit=25,today=day()){
  if(!Array.isArray(inbox)||!Array.isArray(current))throw Error('Catalogue and inbox must be arrays');
  const ids=new Set(current.map(x=>x.id));
@@ -44,7 +46,9 @@ export function select(current,popular,index,inbox,limit=25,today=day()){
   }catch(e){rejected.push({id:typeof r?.id==='string'?r.id:'?',reason:e.message});}
  }
  const intl=eligible.filter(r=>!local(r)),dom=eligible.filter(local);
- const count=Math.max(0,Math.min(limit,25)),target=Math.round(count*.7);
+ const count=Math.max(0,Math.min(limit,BATCH_LIMIT,eligible.length));
+ const published=current.filter(r=>(r.publishedOn||r.reviewedOn)===today);
+ const target=Math.max(0,Math.min(count,Math.round((published.length+count)*INTERNATIONAL_TARGET)-published.filter(r=>!local(r)).length));
  const selected=[...intl.splice(0,target),...dom.splice(0,count-target)];
  selected.push(...intl.splice(0,count-selected.length));selected.push(...dom.splice(0,count-selected.length));
  return {selected,rejected,remaining:eligible.length-selected.length};
@@ -76,20 +80,22 @@ export function build(root,records,selected,full=true){
  return feed.length;
 }
 async function verifyLive(ids,images=[]){
- for(let i=0;i<12;i++){
-  try{const res=await fetch('https://tiptoetheworld.com/catalogue-media-feed.json?check='+Date.now(),{signal:AbortSignal.timeout(20000)});if(!res.ok)throw Error('HTTP '+res.status);
+ const deadline=Date.now()+180000;
+ const get=url=>{const ms=deadline-Date.now();if(ms<=0)throw Error("Verification budget exhausted");return fetch(url,{signal:AbortSignal.timeout(Math.min(20000,ms))});};
+ for(let i=0;i<12&&Date.now()<deadline;i++){
+  try{const res=await get('https://tiptoetheworld.com/catalogue-media-feed.json?check='+Date.now());if(!res.ok)throw Error('HTTP '+res.status);
    const feed=await res.json();const relevant=feed.filter(r=>ids.includes(r.id));
-   for(const id of images){const row=feed.find(r=>r.id===id);if(!row?.image?.path?.startsWith('/images/catalogue/'+id+'-'))throw Error('Photo feed pending');const photo=await fetch('https://tiptoetheworld.com'+row.image.path,{signal:AbortSignal.timeout(20000)});if(!photo.ok||!photo.headers.get('content-type')?.includes('image/webp'))throw Error('Photo pending');for(const style of row.activities){const slug=x=>normalize(x).replace(/ /g,'-');const page=await fetch('https://tiptoetheworld.com/activities/'+slug(row.country)+'/'+slug(row.city)+'/'+style+'/',{signal:AbortSignal.timeout(20000)});if(!page.ok||!(await page.text()).includes(row.image.path))throw Error('Photo card pending');}}
+   for(const id of images){const row=feed.find(r=>r.id===id);if(!row||new URL(row.bookingUrl).searchParams.get('partner_id')!=='MYN4RIJ'||!row.image?.path?.startsWith('/images/catalogue/'+id+'-'))throw Error('Photo feed pending');const photo=await get('https://tiptoetheworld.com'+row.image.path);if(!photo.ok||!photo.headers.get('content-type')?.includes('image/webp'))throw Error('Photo pending');for(const style of row.activities){const slug=x=>normalize(x).replace(/ /g,'-');const page=await get('https://tiptoetheworld.com/activities/'+slug(row.country)+'/'+slug(row.city)+'/'+style+'/');if(!page.ok||!(await page.text()).includes(row.image.path))throw Error('Photo card pending');}}
    if(relevant.length!==ids.length||!relevant.every(r=>new URL(r.bookingUrl).searchParams.get('partner_id')==='MYN4RIJ'))throw Error('Feed pending');
-   const idxResp=await fetch('https://tiptoetheworld.com/search-index.json?check='+Date.now(),{signal:AbortSignal.timeout(20000)});
+   const idxResp=await get('https://tiptoetheworld.com/search-index.json?check='+Date.now());
    if(!idxResp.ok)throw Error('Index pending');
    const idx=await idxResp.json();if(!ids.every(id=>idx.some(r=>r.productId===id)))throw Error('Index pending');
    const pages=new Map();
    for(const row of relevant)for(const style of row.activities){const slug=x=>normalize(x).replace(/ /g,'-');const url='https://tiptoetheworld.com/activities/'+slug(row.country)+'/'+slug(row.city)+'/'+style+'/';if(!pages.has(url))pages.set(url,[]);pages.get(url).push(row.id);}
-   for(const [url,products] of pages){const page=await fetch(url,{signal:AbortSignal.timeout(20000)});if(!page.ok)throw Error('Category pending');const html=await page.text();if(!html.includes('partner_id=MYN4RIJ')||!products.every(id=>html.includes('t'+id+'/')))throw Error('Category pending');}
+   for(const [url,products] of pages){const page=await get(url);if(!page.ok)throw Error('Category pending');const html=await page.text();if(!html.includes('partner_id=MYN4RIJ')||!products.every(id=>html.includes('t'+id+'/')))throw Error('Category pending');}
    return true;
   }catch{}
-  if(i<11)await new Promise(r=>setTimeout(r,10000));
+  if(i<11&&Date.now()<deadline)await new Promise(r=>setTimeout(r,Math.min(10000,deadline-Date.now())));
  }
  return false;
 }
@@ -119,8 +125,10 @@ async function main(){
   run(process.execPath,['scripts/build-search.mjs'],work);
   const index=read(path.join(work,'search-index.json'));
   const today=day();
-  const max=Math.max(0,100-current.filter(r=>r.reviewedOn===today).length);
+  const max=remainingDaily(current,today);
   const {selected,rejected,remaining}=select(current,popular,index,inbox,max,today);
+  for(const r of selected)r.publishedOn=today;
+  console.log('DAILY_CAPACITY remaining='+max+' target='+DAILY_TARGET);
   for(const r of rejected)console.log('REJECT',JSON.stringify(r));
   console.log('New candidates:',selected.length,'international:',selected.filter(r=>!local(r)).length,'remaining:',remaining);
   let images=[];
