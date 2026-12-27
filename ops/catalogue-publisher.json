@@ -1,1 +1,1 @@
-{"publisher":"cloud","inboxBranch":"catalogue-inbox","note":"Switch to kiwimedia only after the scheduled dry-run authenticates and passes all tests; cloud task must stop main writes before enabling the local flag."}
+{"publisher":"kiwimedia","inboxBranch":"catalogue-inbox","note":"Stage 13: cloud automation is research-only; KiwiMedia is sole automated catalogue publisher. Local enable-publishing.flag required after scheduled authentication and regression tests."}
