@@ -12,3 +12,7 @@
 @media(min-width:640px){.popular-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:960px){.popular-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:1240px){.popular-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.popular-card{padding:1.2rem}.popular-card>.activity-photo{margin:-1.2rem -1.2rem 1rem}.popular-card>.activity-photo figcaption{padding:.6rem 1.2rem}.popular-card h2{font-size:1.5rem}}
+
+/* External search is a secondary action, displayed only after a submitted no-match search. */
+#search-result-list > .search-fallback{justify-self:start;max-width:100%;box-sizing:border-box;background:#294538;color:#fff;text-decoration:none;font-weight:600;line-height:1.5;white-space:normal;overflow-wrap:anywhere}
+#search-result-list > .search-fallback:hover{background:#1e2421;color:#fff;text-decoration:underline;text-underline-offset:3px}
