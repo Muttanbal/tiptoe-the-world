@@ -1,0 +1,245 @@
+[
+  {
+    "id": "53125",
+    "name": "Whale and dolphin cruise",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "wildlife",
+      "nature",
+      "scenic"
+    ],
+    "description": "Look for marine mammals and seabirds while crossing the Hauraki Gulf with a local crew.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/auckland-whale-dolphin-safari-t53125/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "525716",
+    "name": "Hobbiton movie set day trip with lunch",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "culture",
+      "scenic"
+    ],
+    "description": "Travel from Auckland into the Waikato for a guided film-location visit and a themed lunch.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/auckland-hobbiton-movie-set-day-trip-with-festive-lunch-t525716/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "168473",
+    "name": "Hobbiton and Waitomo glowworm caves day tour",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "culture",
+      "nature",
+      "scenic"
+    ],
+    "description": "Combine a movie-set visit with an underground glowworm experience on a full-day excursion from Auckland.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/from-auckland-hobbiton-waitomo-caves-small-group-day-tour-t168473/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "190895",
+    "name": "Waiheke island vineyard tour",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "food",
+      "scenic"
+    ],
+    "description": "Spend a day sampling island wines and enjoying the landscape of Waiheke's vineyard country.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/waiheke-island-scenic-island-wine-tour-tasting-local-wines-t190895/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "175173",
+    "name": "America’s Cup sailing experience",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "adventure",
+      "scenic"
+    ],
+    "description": "Experience Auckland from the water aboard a racing yacht, with a chance to participate in sailing.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/america-s-cup-2-hour-sailing-experience-waitemata-harbour-t175173/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "101216",
+    "name": "Auckland tandem skydive",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "adventure"
+    ],
+    "description": "See the Auckland region from above on a tandem jump with a trained instructor; check weather and suitability requirements.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/auckland-13000ft-tandem-skydive-t101216/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "354740",
+    "name": "Goat Island guided beginner snorkelling",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "nature",
+      "adventure",
+      "wildlife"
+    ],
+    "description": "Explore the marine reserve near Leigh with guidance suited to people new to snorkelling.",
+    "sourceUrl": "https://www.getyourguide.com/leigh-l158510/goat-island-guided-snorkelling-tour-for-beginners-t354740/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "175176",
+    "name": "Harbour dinner sailing cruise",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "food",
+      "scenic"
+    ],
+    "description": "Pair a meal with views of Auckland's waterfront during a sailing outing on the harbour.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/auckland-harbour-sailing-cruise-with-3-course-dinner-t175176/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "680786",
+    "name": "Tāwharanui wild kiwi spotting",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "wildlife",
+      "nature"
+    ],
+    "description": "Join an evening search for kiwi in their natural habitat. Wildlife sightings are never guaranteed.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/tawharanui-kiwi-spotting-stargazing-tour-w-optional-stay-t680786/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "444356",
+    "name": "Auckland hop-on hop-off sightseeing bus",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "city",
+      "culture",
+      "scenic"
+    ],
+    "description": "Explore city neighbourhoods and visitor sights at your own pace using a sightseeing bus pass.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/auckland-hop-on-hop-off-explorer-bus-ticket-t444356/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "1446989",
+    "name": "Waiheke Island e-bike experience",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "adventure",
+      "nature",
+      "scenic"
+    ],
+    "description": "Discover Waiheke by electric bicycle and plan stops along the way to suit your interests.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/waiheke-island-premium-eride-ebike-experience-t1446989/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "731204",
+    "name": "West Coast discovery tour",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "nature",
+      "scenic"
+    ],
+    "description": "Leave central Auckland for a guided outing exploring the rugged western landscapes.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/auckland-west-coast-discovery-t731204/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "483931",
+    "name": "Waiheke wine tastings and beachfront lunch",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "food",
+      "scenic"
+    ],
+    "description": "Explore island wineries and enjoy a lunch stop near the coast on a guided day outing.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/waiheke-island-wine-tour-lunch-at-award-winning-venue-t483931/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "718964",
+    "name": "Spellbound Waitomo glowworm caves excursion",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "nature",
+      "scenic"
+    ],
+    "description": "Take a small-group trip from Auckland to Waitomo to discover limestone caves and their glowworms.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/auckland-waitomo-glowworm-caves-explorer-small-group-tour-t718964/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "1141331",
+    "name": "Auckland sunset harbour cruise",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "city",
+      "scenic"
+    ],
+    "description": "Watch the city skyline and harbour change as evening approaches, aboard a sightseeing boat.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/auckland-sunset-harbour-cruise-t1141331/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "1114208",
+    "name": "Wai Ariki hot springs and Rotorua redwoods day trip",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "wellness",
+      "nature",
+      "scenic"
+    ],
+    "description": "Journey from Auckland to Rotorua for a forest outing and time at a geothermal spa; check the day's inclusions.",
+    "sourceUrl": "https://www.getyourguide.com/en-au/auckland-l822/auckland-wai-ariki-hot-springs-rotorua-redwoods-tour-t1114208/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "1012795",
+    "name": "Wild West Coast and black sand beaches",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "nature",
+      "wildlife",
+      "food",
+      "scenic"
+    ],
+    "description": "Explore Muriwai's coastal scenery and Devonport with a guide and a lunch stop; bird sightings vary by season.",
+    "sourceUrl": "https://www.getyourguide.com/kumeu-l144616/auckland-wild-west-coast-black-sand-beaches-tour-inc-lunch-t1012795/",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "1171417",
+    "name": "Auckland volcanic landscapes and heritage",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "activities": [
+      "culture",
+      "nature",
+      "city",
+      "scenic"
+    ],
+    "description": "Learn about Auckland's volcanic history while exploring its north shore landscapes and harbour viewpoints.",
+    "sourceUrl": "https://www.getyourguide.com/auckland-l822/volcanoes-coast-secret-spots-afternoon-tour-from-auckland-t1171417/",
+    "reviewedOn": "2026-12-28"
+  }
+]

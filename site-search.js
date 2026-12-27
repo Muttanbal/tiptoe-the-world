@@ -20,7 +20,7 @@
   }
   const select = document.getElementById('quickMoodSelect');
   {
-    for (const [value,text] of [['all','All Travel Styles'],['culture','Culture & Heritage'],['wildlife','Ethical Wildlife'],['food','Food & Drink'],['nature','Slow Nature'],['adventure','Active Adventure'],['wellness','Wellness & Spas'],['family','Family Activities']]) {
+    for (const [value,text] of [['all','All Travel Styles'],['culture','Culture & Heritage'],['wildlife','Ethical Wildlife'],['food','Food & Drink'],['nature','Slow Nature'],['adventure','Active Adventure'],['wellness','Wellness & Spas'],['family','Family Activities'],['city','Off-Beat City Trips'],['scenic','Scenic Journeys']]) {
       if([...select.options].some(option=>option.value===value))continue;
       const option = document.createElement('option');option.value=value;option.textContent=text;select.append(option);
     }

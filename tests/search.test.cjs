@@ -171,3 +171,19 @@ test('shared search presents usable links for both indexed and unlisted attracti
   await type(unlisted);const a=ids.directorySearchResults.children[1];assert.equal(a.tag,'a');assert.ok(a.className.includes('search-fallback'));assert.equal(a.target,'_blank');assert.equal(new URL(a.href).searchParams.get('q'),unlisted);assert.equal(new URL(a.href).searchParams.get('partner_id'),'MYN4RIJ');
   await submit();const b=ids['search-result-list'].children[0];assert.equal(b.href,a.href);assert.equal(b.target,'_blank');
 });
+
+test('activity catalogue has unique product IDs, search records and eight Auckland pages',()=>{
+ const records=JSON.parse(fs.readFileSync(path.join(root,'activity-catalogue.json'),'utf8'));
+ const feed=JSON.parse(fs.readFileSync(path.join(root,'catalogue-media-feed.json'),'utf8'));
+ assert.equal(new Set(records.map(r=>r.id)).size,records.length);
+ assert.equal(feed.length,records.length);
+ for(const r of records){const entry=entries.find(e=>e.productId===r.id);assert.ok(entry,r.name);assert.equal(entry.catalogue,true);assert.equal(new URL(core.experienceUrl(entry)).searchParams.get('partner_id'),'MYN4RIJ');assert.ok(core.search(entries,r.name).some(e=>e.productId===r.id));}
+ for(const style of ['culture','wildlife','food','nature','city','adventure','wellness','scenic']){
+  const page=fs.readFileSync(path.join(root,'activities/new-zealand/auckland',style,'index.html'),'utf8');
+  assert.ok(page.includes('aria-current="page"'));assert.ok(page.includes('View booking options'));
+  assert.ok(page.includes('partner_id=MYN4RIJ'));assert.ok(page.includes('Browse all Auckland'));
+ }
+ const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
+ assert.ok(home.includes('src="/catalogue-cities.js"'));assert.ok(home.includes('window.tiptoeCatalogueCities'));
+ assert.ok(fs.readFileSync(path.join(root,'catalogue-cities.js'),'utf8').includes('oceania/new-zealand/auckland'));
+});
