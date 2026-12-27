@@ -19,6 +19,7 @@ $report = & {
     Copy-Item (Join-Path $PSScriptRoot 'catalogue-expand.mjs') $engine -Force
     $test = Join-Path $root 'catalogue-expand.test.mjs'
     Copy-Item (Join-Path $PSScriptRoot 'catalogue-expand.test.mjs') $test -Force
+    Copy-Item (Join-Path $PSScriptRoot 'catalogue-dashboard.mjs') (Join-Path $root 'catalogue-dashboard.mjs') -Force
     & $node --test $test
     if ($LASTEXITCODE -ne 0) { throw 'Validator tests failed' }
     # Fail closed until the cloud task is coordinated and user explicitly enables local publishing.
@@ -49,6 +50,7 @@ try {
   $tmp = "$resultFile.tmp"
   $result | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath $tmp -Encoding UTF8
   Move-Item $tmp $resultFile -Force
+  & $node (Join-Path $root 'catalogue-dashboard.mjs') $root | Out-Null
   exit $code
 } finally { if ($lock) { $lock.Dispose() } }
 '@
@@ -76,6 +78,7 @@ try {
     Write-Output "DRY RUN: $($result.dryRun)"
     Write-Output $result.output
     if ($result.exitCode -ne 0 -or !$result.unattendedAuth -or !$result.buildPassed -or !$result.dryRun) { throw 'Scheduled acceptance test not passed. Publishing remains off.' }
+    Write-Output ('DASHBOARD: '+(Join-Path $root 'dashboard.html'))
     Write-Output 'INSTALLATION VALIDATED — PUBLISHING DISABLED'
   } catch { Write-Output "ERROR: $($_.Exception.Message)" }
 } 2>&1 | Out-String -Width 200
