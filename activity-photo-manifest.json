@@ -1,1 +1,16 @@
-{}
+{
+  "205102": {
+    "activityUrl": "https://www.getyourguide.com/en-gb/tokyo-l193/tokyo-nikko-toshogu-shrine-and-kegon-waterfall-tour-t205102/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japan,_Tochigi,_Nikko_-_Kegon_falls,_juni_taki_2012.jpg",
+    "credit": "ContributorQ",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "subject": "Kegon Falls",
+    "path": "/images/catalogue/205102-bffe9656af3c.webp",
+    "width": 840,
+    "height": 960,
+    "sha256": "bffe9656af3ccf41604c8d8ae5f8840e50edc0b1053980819d1c8238d5c0b904",
+    "kind": "landmark",
+    "changes": "Resized and converted to WebP"
+  }
+}
