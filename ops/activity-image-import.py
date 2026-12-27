@@ -68,7 +68,8 @@ def authorize(candidate, info):
     credit = val("Artist")
     if not credit or not contains(credit, candidate["credit"]):
         raise ValueError("author mismatch")
-    if not contains(val("ImageDescription") + " " + candidate["fileTitle"], candidate["subject"]):
+    description = val("ImageDescription")
+    if not description or not contains(description + " " + candidate["fileTitle"], candidate["subject"]):
         raise ValueError("Commons description does not match named landmark")
     source = info["descriptionurl"]
     u = urlsplit(source)

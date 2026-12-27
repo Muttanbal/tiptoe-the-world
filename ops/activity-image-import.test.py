@@ -28,6 +28,18 @@ class TestImport(unittest.TestCase):
         self.info["extmetadata"]["LicenseShortName"]["value"]="CC BY-NC 4.0";self.assertEqual(self.process(),[])
     def test_unverified_description(self):
         self.info["extmetadata"]["ImageDescription"]["value"]="Different waterfall";self.assertEqual(self.process(),[])
+    def test_missing_description_even_with_matching_filename(self):
+        self.c["fileTitle"]="File:Kegon falls.jpg"
+        del self.info["extmetadata"]["ImageDescription"]
+        self.assertEqual(self.process(),[])
+    def test_replacement_commons_metadata(self):
+        self.c.update(fileTitle="File:Japan, Tochigi, Nikko - Kegon falls, juni taki 2012.jpg",credit="ContributorQ",license="CC BY 3.0")
+        self.info["extmetadata"].update({k:{"value":v} for k,v in dict(LicenseShortName="CC BY 3.0",Copyrighted="True",Artist='<a href="//commons.wikimedia.org/wiki/User:ContributorQ">ContributorQ</a>',ImageDescription="Japan: Kegon waterfall in Nikkō (Tochigi prefecture).",Restrictions="",LicenseUrl="https://creativecommons.org/licenses/by/3.0").items()})
+        self.info["descriptionurl"]="https://commons.wikimedia.org/wiki/File:Japan,_Tochigi,_Nikko_-_Kegon_falls,_juni_taki_2012.jpg"
+        self.assertEqual(self.process(),["205102"])
+        p=json.loads((self.root/"activity-photo-manifest.json").read_text())["205102"]
+        self.assertEqual(p["credit"],"ContributorQ")
+        self.assertEqual(p["licenseUrl"],"https://creativecommons.org/licenses/by/3.0/")
     def test_wrong_credit(self):
         self.info["extmetadata"]["Artist"]["value"]="Different creator";self.assertEqual(self.process(),[])
     def test_invalid_bytes(self):
