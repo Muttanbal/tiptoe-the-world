@@ -282,5 +282,74 @@
     "description": "Travel north from Auckland on a one-way journey to Paihia, visiting the kauri forests and Waitangi Treaty Grounds along the way.",
     "sourceUrl": "https://www.getyourguide.com/en-gb/auckland-l822/auckland-to-paihia-via-west-coast-small-group-tour-one-way-t978067/",
     "reviewedOn": "2026-12-28"
+  },
+  {
+    "id": "70627",
+    "name": "Les Invalides military museum and Napoleon's tomb",
+    "city": "Paris",
+    "country": "France",
+    "activities": [
+      "culture"
+    ],
+    "description": "Visit Les Invalides at your own pace, taking in the Army Museum collections and the domed church where Napoleon is buried.",
+    "sourceUrl": "https://www.getyourguide.com/en-gb/paris-l16/paris-full-day-military-history-art-collection-tour-t70627/",
+    "reviewedOn": "2026-12-28",
+    "publishedOn": "2026-12-28"
+  },
+  {
+    "id": "400466",
+    "name": "Hôtel de la Marine museum admission",
+    "city": "Paris",
+    "country": "France",
+    "activities": [
+      "culture",
+      "city"
+    ],
+    "description": "Explore the Hôtel de la Marine on Place de la Concorde, with an audio headset and a choice of historic rooms or art collection depending on your ticket.",
+    "sourceUrl": "https://www.getyourguide.com/paris-l16/paris-hotel-de-la-marine-entry-ticket-t400466/",
+    "reviewedOn": "2026-12-28",
+    "publishedOn": "2026-12-28"
+  },
+  {
+    "id": "611231",
+    "name": "Private electric tuk-tuk sightseeing in Paris",
+    "city": "Paris",
+    "country": "France",
+    "activities": [
+      "city",
+      "scenic"
+    ],
+    "description": "Travel between Paris landmarks in a private electric tuk-tuk, with a local driver and opportunities to pause for photographs.",
+    "sourceUrl": "https://www.getyourguide.com/paris-l16/best-of-paris-in-2-hours-by-private-electric-tuktuk-t611231/",
+    "reviewedOn": "2026-12-28",
+    "publishedOn": "2026-12-28"
+  },
+  {
+    "id": "1017197",
+    "name": "Early morning Trevi Fountain and historic Rome walk",
+    "city": "Rome",
+    "country": "Italy",
+    "activities": [
+      "culture",
+      "city"
+    ],
+    "description": "Walk through central Rome with a guide in the morning, stopping at the Spanish Steps, Trevi Fountain, the exterior of the Pantheon and Piazza Navona.",
+    "sourceUrl": "https://www.getyourguide.com/rome-l33/rome-no-crowd-early-morning-tour-with-trevi-fountain-t1017197/",
+    "reviewedOn": "2026-12-28",
+    "publishedOn": "2026-12-28"
+  },
+  {
+    "id": "1030333",
+    "name": "Mount Fuji and Hakone ropeway day excursion",
+    "city": "Tokyo",
+    "country": "Japan",
+    "activities": [
+      "nature",
+      "scenic"
+    ],
+    "description": "Head from Tokyo to the Mount Fuji and Hakone region for mountain scenery and a ropeway ride, with Lake Ashi cruise options depending on the booking.",
+    "sourceUrl": "https://www.getyourguide.com/en-au/tokyo-l193/mtfuji-hakone-day-tour-with-lake-ashi-cruise-free-ropeway-t1030333/",
+    "reviewedOn": "2026-12-28",
+    "publishedOn": "2026-12-28"
   }
 ]

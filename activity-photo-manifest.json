@@ -12,5 +12,47 @@
     "sha256": "bffe9656af3ccf41604c8d8ae5f8840e50edc0b1053980819d1c8238d5c0b904",
     "kind": "landmark",
     "changes": "Resized and converted to WebP"
+  },
+  "70627": {
+    "activityUrl": "https://www.getyourguide.com/en-gb/paris-l16/paris-full-day-military-history-art-collection-tour-t70627/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_Invalides_Paris_Aug_2026_01.jpg",
+    "credit": "Heidi Meudt",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "subject": "Les Invalides",
+    "path": "/images/catalogue/70627-94fe114ebe47.webp",
+    "width": 720,
+    "height": 960,
+    "sha256": "94fe114ebe479fc2752a51841325533c9351864a38692a47c96317aaaa56e62a",
+    "kind": "landmark",
+    "changes": "Resized and converted to WebP"
+  },
+  "400466": {
+    "activityUrl": "https://www.getyourguide.com/paris-l16/paris-hotel-de-la-marine-entry-ticket-t400466/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CF0059_Paris_8e_hotel_de_la_Marine_rwk.jpg",
+    "credit": "Mbzt",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "subject": "Hôtel de la Marine",
+    "path": "/images/catalogue/400466-d79afb95de3e.webp",
+    "width": 661,
+    "height": 960,
+    "sha256": "d79afb95de3e8b7f0bceab811ad4c646eaeefc7f321dc43a35f22e8147bb34c4",
+    "kind": "landmark",
+    "changes": "Resized and converted to WebP"
+  },
+  "1030333": {
+    "activityUrl": "https://www.getyourguide.com/en-au/tokyo-l193/mtfuji-hakone-day-tour-with-lake-ashi-cruise-free-ropeway-t1030333/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Ashi_2024_10_24_various_00_03_12_261000.jpeg",
+    "credit": "Nesnad",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "subject": "Lake Ashi",
+    "path": "/images/catalogue/1030333-2e01c7ad46d1.webp",
+    "width": 960,
+    "height": 720,
+    "sha256": "2e01c7ad46d1798cab7f366b8a74604507756d277cf8516c7d1eff7ee94f9092",
+    "kind": "landmark",
+    "changes": "Resized and converted to WebP"
   }
 }
